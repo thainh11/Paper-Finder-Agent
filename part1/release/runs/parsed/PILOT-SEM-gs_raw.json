@@ -1,0 +1,189 @@
+{
+ "system": "gs",
+ "results": [
+  {
+   "rank": 1,
+   "title": "Evaluation of retrieval-augmented generation: A survey",
+   "url": "https://link.springer.com/chapter/10.1007/978-981-96-1024-2_8",
+   "authors": "H Yu , A Gan, K Zhang, S Tong , Q Liu , Z Liu",
+   "year": 2024,
+   "venue": "CCF Conference on Big Data",
+   "snippet": "… Evaluation Process of RAG (Auepora) and aim to provide a comprehensive overview of the evaluation and benchmarks of RAG systems … the Retrieval and Generation components, such …"
+  },
+  {
+   "rank": 2,
+   "title": "Crud-rag: A comprehensive chinese benchmark for retrieval-augmented generation of large language models",
+   "url": "https://dl.acm.org/doi/abs/10.1145/3701228",
+   "authors": "Y Lyu , Z Li, S Niu , F Xiong , B Tang , W Wang …",
+   "year": 2025,
+   "venue": "… on Information Systems",
+   "snippet": "… to evaluate the performance of RAG systems . We also analyze the effects of various components of the RAG system , such … evaluate the RAG system ’s performance on our CRUD-RAG …"
+  },
+  {
+   "rank": 3,
+   "title": "Benchmarking large language models in retrieval-augmented generation",
+   "url": "https://ojs.aaai.org/index.php/AAAI/article/view/29728",
+   "authors": "J Chen , H Lin , X Han , L Sun",
+   "year": 2024,
+   "venue": "Proceedings of the AAAI conference on …",
+   "snippet": "… Retrieval - Augmented Generation Benchmark In this section, we first introduce the specific retrieval augmented generation abilities we aim to evaluate … the RAG benchmark for evaluation . …"
+  },
+  {
+   "rank": 4,
+   "title": "mtRAG: A Multi-Turn Conversational Benchmark for Evaluating Retrieval-Augmented Generation Systems",
+   "url": "https://direct.mit.edu/tacl/article/doi/10.1162/TACL.a.19/132114",
+   "authors": "Y Katsis , S Rosenthal , K Fadnis …",
+   "year": 2025,
+   "venue": "Transactions of the …",
+   "snippet": "… We evaluate our mtRAG benchmark on the retrieval and generation components of RAG systems . We examine retrieval performance of lexical, sparse and dense retrieval under two …"
+  },
+  {
+   "rank": 5,
+   "title": "Fact, fetch, and reason: A unified evaluation of retrieval-augmented generation",
+   "url": "https://aclanthology.org/2025.naacl-long.243/",
+   "authors": "S Krishna , K Krishna , A Mohananey …",
+   "year": 2025,
+   "venue": "Proceedings of the …",
+   "snippet": "… importance of addressing potential ethical considerations in retrieval - augmented generation (RAG) research. Researchers using this benchmark should be mindful of possible biases in …"
+  },
+  {
+   "rank": 6,
+   "title": "Ragbench: Explainable benchmark for retrieval-augmented generation systems",
+   "url": "https://arxiv.org/abs/2407.11005",
+   "authors": "R Friel, M Belyi , A Sanyal",
+   "year": 2024,
+   "venue": "arXiv preprint arXiv:2407.11005",
+   "snippet": "… Further, we formalize the TRACe evaluation framework: a set of … labels facilitate holistic evaluation of RAG systems , enabling … benchmarking , we find that LLM-based RAG evaluation …"
+  },
+  {
+   "rank": 7,
+   "title": "Retrieval augmented generation evaluation in the era of large language models: A comprehensive survey",
+   "url": "https://arxiv.org/abs/2504.14891",
+   "authors": "A Gan, H Yu , K Zhang, Q Liu , W Yan, Z Huang …",
+   "year": 2025,
+   "venue": "arXiv preprint arXiv …",
+   "snippet": "… combines retrieval and gen eration components, … evaluation methods and frameworks, systematically reviewing traditional and emerging evaluation approaches, for system performance , …"
+  },
+  {
+   "rank": 8,
+   "title": "BERGEN: A benchmarking library for retrieval-augmented generation",
+   "url": "https://aclanthology.org/2024.findings-emnlp.449/",
+   "authors": "D Rau , H Déjean , N Chirkova , T Formal …",
+   "year": 2024,
+   "venue": "Findings of the …",
+   "snippet": "… –short for BEnchmark on Retrieval augmented - GENeration – a … , we conduct a comprehensive study benchmarking stateof-the-… We evaluate what we found to be a strong RAG system 8, …"
+  },
+  {
+   "rank": 9,
+   "title": "MEMERAG: A multilingual end-to-end meta-evaluation benchmark for retrieval augmented generation",
+   "url": "https://aclanthology.org/2025.acl-long.1101/",
+   "authors": "MAC Blandón , J Talur , B Charron , D Liu …",
+   "year": 2025,
+   "venue": "Proceedings of the …",
+   "snippet": "… evaluation of retrieval augmented generation (RAG) systems … Meta- evaluation benchmarks support the development of … However, existing benchmarks predominantly focus on English …"
+  },
+  {
+   "rank": 10,
+   "title": "Benchmarking of retrieval augmented generation: A comprehensive systematic literature review on evaluation dimensions, evaluation metrics and datasets",
+   "url": "https://www.scitepress.org/Papers/2024/130657/130657.pdf",
+   "authors": "S Knollmeyer , O Caymazer, L Koval …",
+   "year": 2024,
+   "venue": "Proceedings of the …",
+   "snippet": "… Models (LLM), traditional benchmarks have proven to be inadequate for assessing the performance of Retrieval Augmented Generation (RAG) systems . Therefore, this paper presents a …"
+  },
+  {
+   "rank": 11,
+   "title": "Multimodal retrieval augmented generation evaluation benchmark",
+   "url": "https://ieeexplore.ieee.org/abstract/document/10683437/",
+   "authors": "T Sun , A Somalwar , H Chan",
+   "year": 2024,
+   "venue": "2024 Ieee 99th vehicular …",
+   "snippet": "… our Retrieval Augmented Generation (RAG) evaluation system is designed to assess the performance … Users interact with the system by specifying the endpoint of the RAG model under …"
+  },
+  {
+   "rank": 12,
+   "title": "Domainrag: A chinese benchmark for evaluating domain-specific retrieval-augmented generation",
+   "url": "https://arxiv.org/abs/2406.05654",
+   "authors": "S Wang , J Liu , S Song, J Cheng, Y Fu, P Guo …",
+   "year": 2024,
+   "venue": "arXiv preprint arXiv …",
+   "snippet": "… Retrieval - Augmented Generation (RAG), which involves retrieving external information from Information Retrieval (IR) systems to provide reliable knowledge, is a promising and widely …"
+  },
+  {
+   "rank": 13,
+   "title": "RAGPerf: An End-to-End Benchmarking Framework for Retrieval-Augmented Generation Systems",
+   "url": "https://arxiv.org/abs/2603.10765",
+   "authors": "S Li , Y Zhou , Y Xu, K Chen, D Waddington …",
+   "year": 2026,
+   "venue": "arXiv preprint arXiv …",
+   "snippet": "… We evaluate the performance of the RAG pipeline with different CPU, host memory, and GPU memory configurations. We present the end-to-end throughput (QPS) in Figure 10. First, …"
+  },
+  {
+   "rank": 14,
+   "title": "Evaluating Retrieval-Augmented Generation for Question Answering with Large Language Models.",
+   "url": "https://iris.cnr.it/retrieve/5b673a72-40a9-4ea5-ad4f-4083fe1cecf1/495.pdf",
+   "authors": "E Oro , FM Granata , A Lanza, A Bachir, L De Grandis…",
+   "year": 2024,
+   "venue": "Ital-IA",
+   "snippet": "… metrics from the perspective of end-users, our study diverges from the conventional approach of optimizing technical performance alone. Instead, we strive to bridge the gap between …"
+  },
+  {
+   "rank": 15,
+   "title": "Ares: An automated evaluation framework for retrieval-augmented generation systems",
+   "url": "https://aclanthology.org/2024.naacl-long.20/",
+   "authors": "J Saad-Falcon , O Khattab , C Potts …",
+   "year": 2024,
+   "venue": "Proceedings of the 2024 …",
+   "snippet": "… By averaging the individual predicted labels for each in-domain triple, we calculate the RAG system performance across each of the three metrics. In principle, we could simply report …"
+  },
+  {
+   "rank": 16,
+   "title": "Benchmarking retrieval-augmented generation for medicine",
+   "url": "https://aclanthology.org/2024.findings-acl.372/",
+   "authors": "G Xiong , Q Jin , Z Lu , A Zhang",
+   "year": 2024,
+   "venue": "Findings of the Association for …",
+   "snippet": "… As the tasks in MIRAGE are all composed of multi-choice questions, we evaluate a given RAG system by testing its performance in predicting the correct answer choices. For each …"
+  },
+  {
+   "rank": 17,
+   "title": "Evaluation of Large Language Models Enhanced with Retrieval-Augmented Generation: A literature review",
+   "url": "https://ieeexplore.ieee.org/abstract/document/11420463/",
+   "authors": "D Patrik, BDK Eszter, TG Viktória…",
+   "year": 2026,
+   "venue": "2026 IEEE 24th World …",
+   "snippet": "… practices have evolved and propose a synthesis of best practices for the development of future benchmarking methodologies. Moreover, the paper emphasizes that, similar to other …"
+  },
+  {
+   "rank": 18,
+   "title": "Enhancing retrieval-augmented generation: a study of best practices",
+   "url": "https://aclanthology.org/2025.coling-main.449/",
+   "authors": "S Li , L Stenzel, C Eickhoff …",
+   "year": 2025,
+   "venue": "Proceedings of the 31st …",
+   "snippet": "… To identify effective setups for optimizing the RAG system , we evaluate the performance of different RAG variants across 3 aspects: relevance evaluation, factuality assessment, and …"
+  },
+  {
+   "rank": 19,
+   "title": "Evaluating retrieval quality in retrieval-augmented generation",
+   "url": "https://dl.acm.org/doi/abs/10.1145/3626772.3657957",
+   "authors": "A Salemi , H Zamani",
+   "year": 2024,
+   "venue": "Proceedings of the 47th International ACM SIGIR …",
+   "snippet": "… with the RAG system ’s downstream performance . We propose a novel evaluation approach, … language model within the RAG system . The output generated for each document is then …"
+  },
+  {
+   "rank": 20,
+   "title": "Beyond benchmarks: Evaluating embedding model similarity for retrieval augmented generation systems",
+   "url": "https://arxiv.org/abs/2407.08275",
+   "authors": "L Caspari , KG Dastidar , S Zerhoudi , J Mitrovic …",
+   "year": 2024,
+   "venue": "arXiv preprint arXiv …",
+   "snippet": "… Additionally, we evaluate model similarity specifically in terms of their functional impact on RAG systems ie we look at how similar the retrieved results are. Our evaluation focuses on …"
+  }
+ ],
+ "system_messages": [],
+ "trace": [],
+ "warnings": [],
+ "total_text": null
+}

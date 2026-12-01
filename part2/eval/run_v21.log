@@ -1,0 +1,623 @@
+50 sampled, 50 to run -> /raid/hayden_all/findpaper/part2/eval/runs/complit-setting_unmet-fast-s2-v2.1
+ok unmet-0033 2 papers 51s credits_left=9730
+ok unmet-0157 0 papers 77s credits_left=9730
+ok unmet-0001 3 papers 102s credits_left=9730
+ok unmet-0247 29 papers 106s credits_left=9460
+ok unmet-0245 13 papers 93s credits_left=9460
+ok unmet-0112 2 papers 145s credits_left=9460
+ok unmet-0261 1 papers 60s credits_left=9210
+ok unmet-0269 6 papers 117s credits_left=9210
+ok unmet-0045 6 papers 192s credits_left=9210
+ok unmet-0006 1 papers 118s credits_left=8980
+ok unmet-0190 0 papers 76s credits_left=8980
+ok unmet-0244 36 papers 146s credits_left=8980
+ok unmet-0293 1 papers 106s credits_left=8710
+ok unmet-0227 1 papers 102s credits_left=8710
+ok unmet-0152 12 papers 96s credits_left=8710
+ok unmet-0193 1 papers 79s credits_left=8450
+ok unmet-0118 2 papers 78s credits_left=8450
+ok unmet-0057 1 papers 152s credits_left=8450
+ok unmet-0086 6 papers 105s credits_left=8220
+ok unmet-0078 38 papers 84s credits_left=8220
+ok unmet-0207 6 papers 138s credits_left=8220
+ok unmet-0184 1 papers 110s credits_left=7950
+ok unmet-0138 0 papers 105s credits_left=7950
+ok unmet-0139 0 papers 105s credits_left=7950
+ok unmet-0058 0 papers 103s credits_left=7700
+ok unmet-0275 0 papers 71s credits_left=7700
+ok unmet-0252 2 papers 128s credits_left=7700
+ok unmet-0221 9 papers 82s credits_left=7450
+ok unmet-0032 0 papers 132s credits_left=7450
+ok unmet-0277 6 papers 110s credits_left=7450
+ok unmet-0213 0 papers 74s credits_left=7180
+ok unmet-0067 2 papers 125s credits_left=7180
+ok unmet-0192 19 papers 103s credits_left=7180
+ok unmet-0225 1 papers 109s credits_left=6910
+ok unmet-0044 0 papers 111s credits_left=6910
+ok unmet-0155 21 papers 107s credits_left=6910
+ok unmet-0215 4 papers 43s credits_left=6660
+ok unmet-0178 6 papers 105s credits_left=6660
+ok unmet-0201 4 papers 149s credits_left=6660
+ok unmet-0060 12 papers 76s credits_left=6410
+ok unmet-0059 29 papers 141s credits_left=6410
+ok unmet-0288 2 papers 109s credits_left=6410
+ok unmet-0149 7 papers 112s credits_left=6160
+ok unmet-0284 1 papers 102s credits_left=6160
+ok unmet-0141 3 papers 106s credits_left=6160
+ok unmet-0270 5 papers 102s credits_left=5900
+ok unmet-0114 1 papers 104s credits_left=5900
+ok unmet-0267 7 papers 118s credits_left=5900
+ok unmet-0237 9 papers 88s credits_left=5710
+ok unmet-0137 2 papers 134s credits_left=5710
+finished: 50/50 saved
+50 sampled, 50 to run -> /raid/hayden_all/findpaper/part2/eval/runs/complit-setting_standard-fast-s2-v2.1
+ok standard-0087 4 papers 39s credits_left=5470
+ok standard-0253 5 papers 64s credits_left=5470
+ok standard-0292 1 papers 82s credits_left=5470
+ok standard-0309 5 papers 63s credits_left=5200
+ok standard-0121 10 papers 69s credits_left=5200
+ok standard-0246 2 papers 138s credits_left=5200
+ok standard-0062 7 papers 75s credits_left=4940
+ok standard-0242 2 papers 74s credits_left=4940
+ok standard-0218 3 papers 147s credits_left=4940
+ok standard-0333 2 papers 100s credits_left=4670
+ok standard-0349 33 papers 80s credits_left=4670
+ok standard-0083 28 papers 135s credits_left=4670
+ok standard-0184 1 papers 110s credits_left=4400
+ok standard-0108 13 papers 80s credits_left=4400
+ok standard-0042 1 papers 132s credits_left=4400
+ok standard-0234 2 papers 102s credits_left=4140
+ok standard-0171 20 papers 97s credits_left=4140
+ok standard-0202 16 papers 112s credits_left=4140
+ok standard-0157 0 papers 106s credits_left=3870
+ok standard-0167 3 papers 97s credits_left=3870
+ok standard-0081 18 papers 98s credits_left=3870
+ok standard-0161 32 papers 74s credits_left=3640
+ok standard-0331 5 papers 61s credits_left=3640
+ok standard-0261 30 papers 144s credits_left=3640
+ok standard-0041 2 papers 96s credits_left=3390
+ok standard-0001 23 papers 69s credits_left=3390
+ok standard-0027 1 papers 119s credits_left=3390
+ok standard-0332 2 papers 39s credits_left=3140
+ok standard-0050 2 papers 114s credits_left=3140
+ok standard-0252 1 papers 116s credits_left=3140
+ok standard-0179 32 papers 47s credits_left=2860
+ok standard-0020 4 papers 111s credits_left=2860
+ok standard-0168 10 papers 160s credits_left=2860
+ok standard-0329 26 papers 68s credits_left=2590
+ok standard-0088 17 papers 72s credits_left=2590
+ok standard-0039 28 papers 157s credits_left=2590
+ok standard-0106 36 papers 102s credits_left=2350
+ok standard-0007 0 papers 72s credits_left=2350
+ok standard-0241 31 papers 129s credits_left=2350
+ok standard-0009 2 papers 66s credits_left=2080
+ok standard-0299 1 papers 118s credits_left=2080
+ok standard-0152 1 papers 88s credits_left=2080
+ok standard-0026 1 papers 69s credits_left=1820
+ok standard-0288 28 papers 81s credits_left=1820
+ok standard-0114 2 papers 152s credits_left=1820
+ok standard-0110 13 papers 72s credits_left=1580
+ok standard-0004 40 papers 82s credits_left=1580
+ok standard-0348 2 papers 156s credits_left=1580
+ok standard-0075 1 papers 65s credits_left=1400
+ok standard-0216 2 papers 119s credits_left=1400
+finished: 50/50 saved
+50 to verify -> eval/runs/complit-setting_unmet-fast-s2-v2.1+verify
+ok unmet-0032 unchecked 0.0s
+ok unmet-0033 none 23.09s
+ok unmet-0044 unchecked 0.0s
+ok unmet-0006 none 45.81s
+ok unmet-0001 none 47.5s
+ok unmet-0058 unchecked 0.0s
+ok unmet-0045 none 35.25s
+ok unmet-0057 none 34.73s
+ok unmet-0059 none 67.52s
+ok unmet-0067 none 79.14s
+ok unmet-0060 none 108.62s
+ok unmet-0112 none 50.08s
+ok unmet-0078 none 105.1s
+ok unmet-0086 found 60.91s
+ok unmet-0114 none 3.65s
+ok unmet-0138 unchecked 0.0s
+ok unmet-0139 unchecked 0.0s
+ok unmet-0118 none 29.96s
+ok unmet-0141 none 52.98s
+ok unmet-0137 none 53.1s
+ok unmet-0149 none 65.72s
+ok unmet-0157 unchecked 0.0s
+ok unmet-0152 none 87.62s
+ok unmet-0155 none 139.29s
+ok unmet-0190 unchecked 0.0s
+ok unmet-0178 none 114.27s
+ok unmet-0184 none 69.62s
+ok unmet-0192 found 58.54s
+ok unmet-0201 none 47.59s
+ok unmet-0213 unchecked 0.0s
+ok unmet-0207 found 14.12s
+ok unmet-0193 none 56.66s
+ok unmet-0221 none 54.37s
+ok unmet-0225 none 62.8s
+ok unmet-0227 none 33.28s
+ok unmet-0215 none 130.94s
+ok unmet-0237 none 78.36s
+ok unmet-0247 none 172.7s
+ok unmet-0244 none 243.43s
+ok unmet-0252 none 22.55s
+ok unmet-0261 none 63.18s
+ok unmet-0269 none 84.15s
+ok unmet-0245 none 356.21s
+ok unmet-0275 unchecked 0.0s
+ok unmet-0267 none 143.09s
+ok unmet-0270 none 59.66s
+ok unmet-0284 none 61.25s
+ok unmet-0277 none 63.03s
+ok unmet-0288 none 27.7s
+ok unmet-0293 none 24.45s
+50 to verify -> eval/runs/complit-setting_unmet-fast-s2-v2.1+verify2
+ok unmet-0032 unchecked 25.24s
+ok unmet-0001 none 39.08s
+ok unmet-0006 none 41.49s
+ok unmet-0044 unchecked 6.98s
+ok unmet-0033 none 22.69s
+ok unmet-0058 unchecked 29.9s
+ok unmet-0057 none 38.21s
+ok unmet-0045 none 54.05s
+ok unmet-0059 none 87.88s
+ok unmet-0060 none 83.75s
+ok unmet-0067 none 112.8s
+ok unmet-0112 none 68.47s
+ok unmet-0078 none 119.16s
+ok unmet-0086 found 119.11s
+ok unmet-0114 none 12.96s
+ok unmet-0138 unchecked 19.15s
+ok unmet-0118 none 27.19s
+ok unmet-0139 unchecked 7.7s
+ok unmet-0137 none 31.06s
+ok unmet-0141 none 105.46s
+ok unmet-0149 none 174.43s
+ok unmet-0152 none 176.7s
+ok unmet-0157 unchecked 13.5s
+FAIL unmet-0155: LengthFinishReasonError: Could not parse response content as the length limit was reached - CompletionUsage(completion_tokens=1200, prompt_tokens=972, total_tokens=2172, completion_tokens_details=None, prompt_tokens_details=None)
+ok unmet-0178 none 50.59s
+ok unmet-0190 unchecked 8.34s
+ok unmet-0184 none 47.01s
+ok unmet-0192 none 78.21s
+ok unmet-0201 none 73.89s
+ok unmet-0193 none 77.57s
+ok unmet-0213 unchecked 15.16s
+ok unmet-0215 none 23.55s
+ok unmet-0207 none 88.57s
+ok unmet-0221 none 75.25s
+ok unmet-0225 none 83.85s
+ok unmet-0227 none 60.17s
+ok unmet-0237 none 124.11s
+ok unmet-0245 none 231.87s
+ok unmet-0244 found 273.35s
+ok unmet-0247 none 173.57s
+ok unmet-0252 none 50.93s
+ok unmet-0261 none 71.48s
+ok unmet-0270 none 120.14s
+ok unmet-0269 none 148.21s
+ok unmet-0275 unchecked 9.32s
+ok unmet-0267 none 195.18s
+ok unmet-0284 none 63.05s
+ok unmet-0277 none 71.11s
+ok unmet-0288 none 72.86s
+ok unmet-0293 none 22.62s
+50 to verify -> eval/runs/complit-setting_standard-fast-s2-v2.1+verify
+ok standard-0007 unchecked 0.0s
+ok standard-0001 none 59.5s
+ok standard-0009 none 103.49s
+ok standard-0004 none 126.92s
+ok standard-0026 none 30.8s
+ok standard-0027 found 11.63s
+ok standard-0020 none 79.72s
+ok standard-0041 none 20.19s
+ok standard-0042 none 20.63s
+ok standard-0039 none 25.69s
+ok standard-0075 none 50.31s
+ok standard-0050 found 53.6s
+ok standard-0081 none 80.7s
+ok standard-0083 none 99.33s
+ok standard-0087 none 41.0s
+ok standard-0062 none 174.11s
+ok standard-0088 none 62.87s
+ok standard-0106 found 103.48s
+ok standard-0110 found 93.67s
+ok standard-0114 none 33.16s
+ok standard-0108 found 164.42s
+ok standard-0157 unchecked 0.0s
+ok standard-0152 found 58.97s
+ok standard-0167 found 26.09s
+ok standard-0161 found 55.7s
+ok standard-0121 none 99.62s
+ok standard-0168 found 46.46s
+ok standard-0171 found 100.27s
+ok standard-0179 found 98.4s
+ok standard-0184 none 68.4s
+ok standard-0202 none 70.12s
+ok standard-0216 none 59.67s
+ok standard-0218 found 61.08s
+ok standard-0241 none 27.6s
+ok standard-0234 none 30.16s
+ok standard-0252 none 18.55s
+ok standard-0246 none 51.99s
+ok standard-0253 found 33.59s
+ok standard-0261 found 55.57s
+ok standard-0242 none 151.95s
+ok standard-0292 found 22.34s
+ok standard-0288 found 77.41s
+ok standard-0299 none 18.78s
+ok standard-0309 none 51.11s
+ok standard-0331 none 85.48s
+ok standard-0329 found 108.7s
+ok standard-0332 none 58.86s
+ok standard-0348 none 9.22s
+ok standard-0333 found 25.92s
+ok standard-0349 found 95.67s
+50 to verify -> eval/runs/complit-setting_standard-fast-s2-v2.1+verify2
+ok standard-0007 unchecked 4.55s
+ok standard-0009 none 101.51s
+ok standard-0001 none 109.46s
+FAIL standard-0004: LengthFinishReasonError: Could not parse response content as the length limit was reached - CompletionUsage(completion_tokens=600, prompt_tokens=584, total_tokens=1184, completion_tokens_details=None, prompt_tokens_details=None)
+ok standard-0026 found 52.85s
+ok standard-0020 none 57.75s
+ok standard-0027 found 70.09s
+ok standard-0039 found 38.35s
+ok standard-0041 none 39.25s
+ok standard-0042 none 32.3s
+ok standard-0050 found 75.29s
+ok standard-0075 none 65.0s
+ok standard-0062 found 77.88s
+ok standard-0081 found 111.82s
+ok standard-0087 none 114.03s
+ok standard-0083 none 132.45s
+ok standard-0088 none 153.92s
+ok standard-0106 none 193.71s
+ok standard-0108 none 178.22s
+ok standard-0110 none 74.69s
+ok standard-0121 none 75.27s
+ok standard-0114 none 78.21s
+ok standard-0152 none 61.76s
+ok standard-0157 unchecked 13.13s
+ok standard-0161 found 58.17s
+ok standard-0167 found 74.0s
+ok standard-0168 found 74.06s
+ok standard-0171 found 64.55s
+ok standard-0184 none 70.23s
+ok standard-0179 none 73.18s
+ok standard-0202 none 129.43s
+ok standard-0218 found 95.48s
+ok standard-0216 none 98.82s
+ok standard-0242 found 41.46s
+ok standard-0234 none 49.05s
+ok standard-0241 none 61.46s
+ok standard-0246 found 60.41s
+ok standard-0252 none 75.41s
+ok standard-0253 none 88.01s
+ok standard-0261 found 96.79s
+ok standard-0299 none 11.7s
+ok standard-0288 found 91.38s
+ok standard-0292 found 65.61s
+ok standard-0329 found 109.55s
+ok standard-0309 none 113.05s
+ok standard-0331 found 134.99s
+ok standard-0332 found 30.17s
+ok standard-0333 none 46.31s
+ok standard-0348 none 22.03s
+ok standard-0349 found 33.67s
+50 sampled, 50 to run -> /raid/hayden_all/findpaper/part2/eval/runs/complit-setting_unmet-fast-s1-v2.1
+ok unmet-0298 0 papers 1s credits_left=None
+ok unmet-0183 0 papers 1s credits_left=None
+ok unmet-0248 6 papers 1s credits_left=None
+ok unmet-0076 9 papers 0s credits_left=None
+ok unmet-0148 3 papers 0s credits_left=None
+ok unmet-0015 0 papers 0s credits_left=None
+ok unmet-0093 2 papers 0s credits_left=None
+ok unmet-0048 4 papers 0s credits_left=None
+ok unmet-0095 47 papers 0s credits_left=None
+ok unmet-0233 9 papers 0s credits_left=None
+ok unmet-0232 0 papers 0s credits_left=None
+ok unmet-0034 16 papers 0s credits_left=None
+ok unmet-0285 38 papers 0s credits_left=None
+ok unmet-0204 0 papers 0s credits_left=None
+ok unmet-0047 0 papers 0s credits_left=None
+ok unmet-0022 4 papers 0s credits_left=None
+ok unmet-0041 32 papers 0s credits_left=None
+ok unmet-0186 6 papers 0s credits_left=None
+ok unmet-0115 2 papers 0s credits_left=None
+ok unmet-0205 0 papers 0s credits_left=None
+ok unmet-0053 4 papers 0s credits_left=None
+ok unmet-0129 0 papers 0s credits_left=None
+ok unmet-0050 7 papers 0s credits_left=None
+ok unmet-0027 37 papers 0s credits_left=None
+ok unmet-0209 0 papers 0s credits_left=None
+ok unmet-0273 2 papers 0s credits_left=None
+ok unmet-0243 2 papers 0s credits_left=None
+ok unmet-0125 0 papers 0s credits_left=None
+ok unmet-0187 0 papers 0s credits_left=None
+ok unmet-0089 5 papers 0s credits_left=None
+ok unmet-0108 1 papers 0s credits_left=None
+ok unmet-0029 1 papers 0s credits_left=1390
+ok unmet-0020 5 papers 0s credits_left=1390
+ok unmet-0250 20 papers 0s credits_left=1390
+ok unmet-0295 0 papers 0s credits_left=1390
+ok unmet-0017 1 papers 0s credits_left=1390
+ok unmet-0223 2 papers 0s credits_left=1390
+ok unmet-0082 7 papers 0s credits_left=1390
+ok unmet-0156 4 papers 0s credits_left=1390
+ok unmet-0030 0 papers 0s credits_left=1390
+ok unmet-0294 0 papers 0s credits_left=1380
+ok unmet-0208 6 papers 0s credits_left=1380
+ok unmet-0083 0 papers 36s credits_left=1290
+ok unmet-0061 2 papers 0s credits_left=1290
+ok unmet-0212 0 papers 0s credits_left=1290
+ok unmet-0126 3 papers 0s credits_left=1290
+ok unmet-0055 0 papers 0s credits_left=1290
+ok unmet-0259 0 papers 0s credits_left=1290
+ok unmet-0154 0 papers 51s credits_left=1290
+ok unmet-0197 0 papers 72s credits_left=1290
+finished: 50/50 saved
+50 to verify -> eval/runs/complit-setting_unmet-fast-s1-v2.1+verify
+ok unmet-0015 unchecked 0.0s
+ok unmet-0017 none 0.02s
+ok unmet-0020 none 0.02s
+ok unmet-0022 found 0.02s
+ok unmet-0030 unchecked 0.0s
+ok unmet-0027 found 0.04s
+ok unmet-0029 none 0.04s
+ok unmet-0047 unchecked 0.0s
+ok unmet-0034 none 0.02s
+ok unmet-0041 none 0.06s
+ok unmet-0048 none 0.05s
+ok unmet-0050 none 0.05s
+ok unmet-0055 unchecked 0.0s
+ok unmet-0053 found 0.03s
+ok unmet-0061 none 0.03s
+ok unmet-0076 none 0.04s
+ok unmet-0083 unchecked 0.0s
+ok unmet-0082 none 0.02s
+ok unmet-0089 none 0.02s
+ok unmet-0093 none 0.02s
+ok unmet-0095 none 0.01s
+ok unmet-0125 unchecked 0.0s
+ok unmet-0108 found 0.01s
+ok unmet-0115 none 0.01s
+ok unmet-0129 unchecked 0.0s
+ok unmet-0154 unchecked 0.0s
+ok unmet-0126 none 0.02s
+ok unmet-0183 unchecked 0.0s
+ok unmet-0148 none 0.03s
+ok unmet-0187 unchecked 0.0s
+ok unmet-0156 none 0.04s
+ok unmet-0197 unchecked 0.0s
+ok unmet-0204 unchecked 0.0s
+ok unmet-0205 unchecked 0.0s
+ok unmet-0186 none 0.02s
+ok unmet-0209 unchecked 0.0s
+ok unmet-0212 unchecked 0.0s
+ok unmet-0232 unchecked 0.0s
+ok unmet-0208 none 0.03s
+ok unmet-0223 none 0.05s
+ok unmet-0233 none 0.05s
+ok unmet-0243 none 0.03s
+ok unmet-0259 unchecked 0.0s
+ok unmet-0248 none 0.08s
+ok unmet-0250 none 0.06s
+ok unmet-0294 unchecked 0.0s
+ok unmet-0295 unchecked 0.0s
+ok unmet-0273 none 0.05s
+ok unmet-0285 found 0.05s
+ok unmet-0298 unchecked 0.0s
+50 sampled, 50 to run -> /raid/hayden_all/findpaper/part2/eval/runs/complit-setting_standard-fast-s1-v2.1
+ok standard-0268 49 papers 0s credits_left=None
+ok standard-0069 2 papers 0s credits_left=None
+ok standard-0066 43 papers 0s credits_left=None
+ok standard-0248 9 papers 0s credits_left=None
+ok standard-0130 37 papers 0s credits_left=None
+ok standard-0265 0 papers 0s credits_left=None
+ok standard-0263 28 papers 0s credits_left=None
+ok standard-0067 5 papers 0s credits_left=None
+ok standard-0074 1 papers 0s credits_left=None
+ok standard-0024 16 papers 34s credits_left=1180
+ok standard-0104 14 papers 57s credits_left=1180
+ok standard-0264 3 papers 0s credits_left=1180
+ok standard-0337 8 papers 0s credits_left=1180
+ok standard-0021 3 papers 0s credits_left=1180
+ok standard-0247 0 papers 0s credits_left=1180
+ok standard-0217 2 papers 36s credits_left=1150
+ok standard-0214 0 papers 0s credits_left=1150
+ok standard-0071 4 papers 0s credits_left=1150
+ok standard-0206 3 papers 72s credits_left=1150
+ok standard-0160 4 papers 22s credits_left=1090
+ok standard-0282 0 papers 32s credits_left=1030
+ok standard-0303 3 papers 48s credits_left=990
+ok standard-0079 4 papers 57s credits_left=950
+ok standard-0109 3 papers 51s credits_left=910
+ok standard-0233 1 papers 0s credits_left=910
+ok standard-0146 39 papers 54s credits_left=870
+ok standard-0139 2 papers 51s credits_left=830
+ok standard-0023 1 papers 0s credits_left=830
+ok standard-0289 0 papers 53s credits_left=790
+ok standard-0326 19 papers 0s credits_left=790
+ok standard-0033 4 papers 0s credits_left=790
+ok standard-0185 2 papers 53s credits_left=750
+ok standard-0133 9 papers 0s credits_left=750
+ok standard-0249 1 papers 0s credits_left=750
+ok standard-0212 1 papers 56s credits_left=720
+ok standard-0101 49 papers 50s credits_left=680
+ok standard-0058 5 papers 48s credits_left=650
+ok standard-0035 0 papers 47s credits_left=610
+ok standard-0164 1 papers 45s credits_left=610
+ok standard-0177 5 papers 20s credits_left=570
+ok standard-0254 18 papers 35s credits_left=570
+ok standard-0124 1 papers 22s credits_left=500
+ok standard-0190 46 papers 0s credits_left=500
+ok standard-0019 12 papers 0s credits_left=500
+ok standard-0294 31 papers 0s credits_left=500
+ok standard-0030 0 papers 0s credits_left=500
+ok standard-0150 7 papers 32s credits_left=450
+ok standard-0060 0 papers 51s credits_left=410
+ok standard-0188 4 papers 46s credits_left=410
+ok standard-0149 0 papers 46s credits_left=410
+finished: 50/50 saved
+50 to verify -> eval/runs/complit-setting_standard-fast-s1-v2.1+verify
+ok standard-0019 none 0.06s
+ok standard-0021 none 0.06s
+ok standard-0023 none 0.06s
+ok standard-0030 unchecked 0.0s
+ok standard-0035 unchecked 0.0s
+ok standard-0033 none 0.07s
+ok standard-0060 unchecked 0.0s
+ok standard-0066 found 0.04s
+ok standard-0067 none 0.02s
+ok standard-0069 none 0.01s
+ok standard-0071 none 0.01s
+ok standard-0074 none 0.0s
+ok standard-0079 found 30.25s
+ok standard-0058 found 30.68s
+ok standard-0101 found 24.44s
+ok standard-0104 found 25.61s
+ok standard-0124 none 0.01s
+ok standard-0130 none 0.07s
+ok standard-0133 found 0.02s
+ok standard-0109 none 6.35s
+ok standard-0139 found 9.36s
+ok standard-0149 unchecked 0.0s
+ok standard-0146 none 7.21s
+ok standard-0160 found 0.01s
+ok standard-0164 found 0.01s
+ok standard-0177 found 0.01s
+ok standard-0185 none 0.01s
+ok standard-0188 none 0.02s
+ok standard-0190 none 0.04s
+ok standard-0206 none 20.64s
+ok standard-0212 none 0.04s
+ok standard-0214 unchecked 0.0s
+ok standard-0217 found 0.02s
+ok standard-0233 none 0.0s
+ok standard-0247 unchecked 0.0s
+ok standard-0248 none 0.01s
+ok standard-0249 none 0.0s
+ok standard-0254 found 0.03s
+ok standard-0263 found 0.03s
+ok standard-0264 found 0.01s
+ok standard-0265 unchecked 0.0s
+ok standard-0268 found 0.03s
+ok standard-0282 unchecked 0.0s
+ok standard-0289 unchecked 0.0s
+ok standard-0294 none 0.03s
+ok standard-0303 none 0.01s
+ok standard-0326 none 0.05s
+ok standard-0337 none 0.04s
+ok standard-0150 found 23.71s
+ok standard-0024 found 94.93s
+100 sampled, 51 to run -> /raid/hayden_all/findpaper/part2/eval/runs/litsearch-fast-v2
+ok litsearch-235 60 papers 8s credits_left=None
+ok litsearch-199 28 papers 8s credits_left=None
+ok litsearch-073 58 papers 47s credits_left=320
+ok litsearch-208 22 papers 40s credits_left=320
+ok litsearch-164 17 papers 66s credits_left=320
+finished: 54/100 saved (stopped: OpenAlex budget)
+=== seed 2: verifier v1 vs v2 (same pool)
+
+### complit-setting_unmet-fast-s2-v2.1+verify (n = 50)
+
+| policy | accuracy [95% CI] | accuracy, target in top 20 | abstain rate | answered the near-miss |
+|---|---|---|---|---|
+| always | 0.180 [0.08, 0.28] | 0/30 | 0.180 | 26/50 |
+| asta_rule | 1.000 [1.00, 1.00] | 30/30 | 1.000 | - |
+| verified | 0.940 [0.86, 1.00] | 27/30 | 0.940 | 3/50 |
+| not_refuted | 0.460 [0.32, 0.60] | 10/30 | 0.460 | 13/50 |
+| answer | 0.940 [0.86, 1.00] | 27/30 | 0.940 | 3/50 |
+
+target (gold or CompLit near-miss) in baseline top-20: 0.600; target verification status: {'not_returned': 20, 'refuted': 17, 'verified': 3, 'uncertain': 10}
+abstentions that name the near-miss: 9/50
+median latency: search 105s + verify 54s
+
+### complit-setting_standard-fast-s2-v2.1+verify (n = 50)
+
+| policy | accuracy [95% CI] | accuracy, target in top 20 | abstain rate | answered the near-miss |
+|---|---|---|---|---|
+| always | 0.380 [0.24, 0.50] | 19/32 | 0.040 | - |
+| asta_rule | 0.040 [0.00, 0.10] | 2/32 | 0.920 | - |
+| verified | 0.260 [0.14, 0.38] | 13/32 | 0.620 | - |
+| not_refuted | 0.400 [0.26, 0.54] | 20/32 | 0.140 | - |
+| answer | 0.260 [0.14, 0.38] | 13/32 | 0.620 | - |
+
+target (gold or CompLit near-miss) in baseline top-20: 0.640; target verification status: {'refuted': 4, 'not_returned': 18, 'uncertain': 11, 'verified': 16, 'None': 1}
+median latency: search 96s + verify 57s
+
+### complit-setting_unmet-fast-s2-v2.1+verify2 (n = 49)
+
+| policy | accuracy [95% CI] | accuracy, target in top 20 | abstain rate | answered the near-miss |
+|---|---|---|---|---|
+| always | 0.184 [0.08, 0.31] | 0/29 | 0.184 | 25/49 |
+| asta_rule | 1.000 [1.00, 1.00] | 29/29 | 1.000 | - |
+| verified | 1.000 [1.00, 1.00] | 29/29 | 1.000 | - |
+| not_refuted | 0.510 [0.39, 0.65] | 11/29 | 0.510 | 6/49 |
+| answer | 0.959 [0.90, 1.00] | 27/29 | 0.959 | 2/49 |
+
+target (gold or CompLit near-miss) in baseline top-20: 0.592; target verification status: {'not_returned': 20, 'refuted': 23, 'likely': 2, 'uncertain': 4}
+abstentions that name the near-miss: 6/49
+median latency: search 105s + verify 68s
+
+### complit-setting_standard-fast-s2-v2.1+verify2 (n = 49)
+
+| policy | accuracy [95% CI] | accuracy, target in top 20 | abstain rate | answered the near-miss |
+|---|---|---|---|---|
+| always | 0.388 [0.24, 0.51] | 19/32 | 0.041 | - |
+| asta_rule | 0.041 [0.00, 0.10] | 2/32 | 0.918 | - |
+| verified | 0.143 [0.06, 0.24] | 7/32 | 0.837 | - |
+| not_refuted | 0.408 [0.27, 0.55] | 20/32 | 0.143 | - |
+| answer | 0.286 [0.16, 0.41] | 14/32 | 0.592 | - |
+
+target (gold or CompLit near-miss) in baseline top-20: 0.653; target verification status: {'refuted': 7, 'not_returned': 17, 'likely': 9, 'verified': 7, 'uncertain': 8, 'None': 1}
+median latency: search 97s + verify 74s
+=== seed 1: v2.1 sensitivity (verifier v1)
+
+### complit-setting_unmet-fast-s1-v2.1+verify (n = 50)
+
+| policy | accuracy [95% CI] | accuracy, target in top 20 | abstain rate | answered the near-miss |
+|---|---|---|---|---|
+| always | 0.400 [0.26, 0.54] | 0/24 | 0.400 | 16/50 |
+| asta_rule | 0.980 [0.94, 1.00] | 23/24 | 0.980 | 1/50 |
+| verified | 0.900 [0.80, 0.98] | 19/24 | 0.900 | 5/50 |
+| not_refuted | 0.560 [0.42, 0.68] | 8/24 | 0.560 | 9/50 |
+| answer | 0.900 [0.80, 0.98] | 19/24 | 0.900 | 5/50 |
+
+target (gold or CompLit near-miss) in baseline top-20: 0.480; target verification status: {'not_returned': 26, 'refuted': 13, 'verified': 5, 'uncertain': 6}
+abstentions that name the near-miss: 8/50
+median latency: search 0s + verify 0s
+
+### complit-setting_standard-fast-s1-v2.1+verify (n = 50)
+
+| policy | accuracy [95% CI] | accuracy, target in top 20 | abstain rate | answered the near-miss |
+|---|---|---|---|---|
+| always | 0.340 [0.22, 0.46] | 17/28 | 0.180 | - |
+| asta_rule | 0.020 [0.00, 0.06] | 1/28 | 0.940 | - |
+| verified | 0.240 [0.12, 0.36] | 12/28 | 0.660 | - |
+| not_refuted | 0.380 [0.24, 0.52] | 19/28 | 0.300 | - |
+| answer | 0.240 [0.12, 0.36] | 12/28 | 0.660 | - |
+
+target (gold or CompLit near-miss) in baseline top-20: 0.560; target verification status: {'not_returned': 21, 'uncertain': 12, 'verified': 13, 'refuted': 3, 'None': 1}
+median latency: search 10s + verify 0s
+| run | n | R@5 | R@20 | R@100 | S@20 | pool_recall | judged_recall | any_perfect | latency s | LLM calls | tokens in/out | OA credits |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| complit-setting_standard-fast-s1-v2 | 50 | 0.500 | 0.540 [0.40, 0.68] | 0.560 [0.42, 0.70] | 0.540 | 0.820 | 0.800 | 0.060 | 103 | 61 | 41k/6.2k | 75 |
+| complit-setting_standard-fast-s1-v2.1 | 50 | 0.500 | 0.560 [0.42, 0.70] | 0.580 [0.44, 0.70] | 0.560 | 0.840 | 0.820 | 0.060 | 10 | 61 | 39k/6.2k | 90 |
+| complit-setting_standard-fast-s2-v2.1 | 50 | 0.560 | 0.640 [0.50, 0.76] | 0.640 [0.50, 0.76] | 0.640 | 0.880 | 0.860 | 0.080 | 96 | 61 | 37k/6.0k | 90 |
+
+latency, LLM calls, tokens and credits are medians per query; R@k is mean recall of gold in the top-k returned papers with 95% bootstrap CI; S@20 = any gold in top 20; pool_recall = gold anywhere among retrieved candidates; any_perfect = query has >= 1 paper judged perfectly relevant.
+=== LitSearch
+| run | n | R@5 | R@20 | R@100 | S@20 | pool_recall | judged_recall | any_perfect | latency s | LLM calls | tokens in/out | OA credits |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| litsearch-fast | 54 | 0.426 | 0.593 [0.46, 0.72] | 0.648 [0.53, 0.77] | 0.611 | 0.750 | 0.667 | 0.759 | 107 | 61 | 34k/6.5k | 70 |
+| litsearch-fast-v2 | 54 | 0.407 | 0.648 [0.53, 0.77] | 0.741 [0.63, 0.85] | 0.667 | 0.815 | 0.741 | 0.852 | 61 | 61 | 35k/7.0k | 70 |
+
+latency, LLM calls, tokens and credits are medians per query; R@k is mean recall of gold in the top-k returned papers with 95% bootstrap CI; S@20 = any gold in top 20; pool_recall = gold anywhere among retrieved candidates; any_perfect = query has >= 1 paper judged perfectly relevant.
+| run | n | R@5 | R@20 | R@100 | S@20 | pool_recall | judged_recall | any_perfect | latency s | LLM calls | tokens in/out | OA credits |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| litsearch-fast-v2 | 54 | 0.407 | 0.648 [0.53, 0.77] | 0.741 [0.63, 0.85] | 0.667 | 0.815 | 0.741 | 0.852 | 61 | 61 | 35k/7.0k | 70 |
+
+latency, LLM calls, tokens and credits are medians per query; R@k is mean recall of gold in the top-k returned papers with 95% bootstrap CI; S@20 = any gold in top 20; pool_recall = gold anywhere among retrieved candidates; any_perfect = query has >= 1 paper judged perfectly relevant.

@@ -1,0 +1,28 @@
+{
+  "run_id": "PILOT-UNMET-gs_raw",
+  "condition": "gs_raw",
+  "query_text": "I'm verifying experiments on how gradient norms behave across different fractional bit widths, and I need the original source on stochastic-rounding quantization in reduced-precision backpropagation. I need the sought paper to show that round-to-nearest methods converge and maintain high accuracy across all batch sizes. My results show gradient norms decreasing as batch size increases across the tested quantization precisions, so I want the study that reports this trend. I'm specifically looking for work whose key finding differs from FP4 All the Way: Fully Quantized Training of LLMs, which uses stochastic rounding in the backward and update passes and round-to-nearest in the forward pass for stability.",
+  "started_at": "2026-11-25T08:40:15.058Z",
+  "latency_s": 1.713,
+  "account": "google-signed-in",
+  "share_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0,5&q=I%27m%20verifying%20experiments%20on%20how%20gradient%20norms%20behave%20across%20different%20fractional%20bit%20widths%2C%20and%20I%20need%20the%20original%20source%20on%20stochastic-rounding%20quantization%20in%20reduced-precision%20backpropagation.%20I%20need%20the%20sought%20paper%20to%20show%20that%20round-to-nearest%20methods%20converge%20and%20maintain%20high%20accuracy%20across%20all%20batch%20sizes.%20My%20results%20show%20gradient%20norms%20decreasing%20as%20batch%20size%20increases%20across%20the%20tested%20quantization%20precisions%2C%20so%20I%20want%20the%20study%20that%20reports%20this%20trend.%20I%27m%20specifically%20looking%20for%20work%20whose%20key%20finding%20differs%20from%20FP4%20All%20the%20Way%3A%20Fully%20Quantized%20Training%20of%20LLMs%2C%20which%20uses%20stochastic%20rounding%20in%20the%20backward%20and%20update%20passes%20and%20round-to-nearest%20in%20the%20forward%20pass%20for%20stability.&btnG=",
+  "raw_capture": [
+    "runs/raw/PILOT-UNMET-gs_raw.html"
+  ],
+  "system_messages": [],
+  "trace": [],
+  "clarification_reply": null,
+  "results": [
+    {
+      "rank": 1,
+      "title": "Low-Precision Accelerators for Efficient Deep Learning Training",
+      "url": "https://theses.hal.science/tel-05452584/",
+      "authors": "SB Ali",
+      "year": 2025,
+      "venue": "theses.hal.science",
+      "system_relevance": null,
+      "system_explanation": "… By varying stochastic rounding parameters and analyzing … Although denormalized values provide reduced precision, they … Round to Nearest minimizes rounding errors by rounding to …"
+    }
+  ],
+  "notes": "English UI. The search box held the full 712-character query; Scholar returned 1 result. latency_s is navigation domContentLoaded of the results URL. HTML saved: runs/raw/PILOT-UNMET-gs_raw.html. Result list only, scripts/styles/images removed."
+}

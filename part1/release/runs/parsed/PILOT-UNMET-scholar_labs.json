@@ -1,0 +1,114 @@
+{
+ "system": "scholar_labs",
+ "results": [
+  {
+   "rank": 1,
+   "title": "Deep learning with limited numerical precision",
+   "url": "https://proceedings.mlr.press/v37/gupta15.html",
+   "authors": "S Gupta , A Agrawal …",
+   "year": 2015,
+   "venue": "International …",
+   "system_explanation": "Finds that deep neural networks can be trained using low-precision fixed-point arithmetic if stochastic rounding is applied while operating on fixed-point numbers. Round-to-Nearest Drawbacks: Reports that the use of a round-to-nearest scheme at reduced fractional precision causes most parameter updates to be rounded down to zero, impeding gradient descent, and potentially introducing instabilities. 16-Bit Fixed-Point Accuracy: Achieves convergence and high classification accuracy using only 16-bit wide fixed-point numbers with stochastic rounding, showing little to no degradation in accuracy.",
+   "snippet": null
+  },
+  {
+   "rank": 2,
+   "title": "Training quantized nets: A deeper understanding",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/7163-training-quantized-nets-a-deeper-understanding",
+   "authors": "H Li , S De , Z Xu , C Studer , H Samet …",
+   "year": 2017,
+   "venue": "Advances in neural …",
+   "system_explanation": "Presents a convergence analysis proving that classical stochastic rounding (SR) methods are capable of solving convex discrete problems up to an accuracy level that depends on the quantization level. SR Method Analysis: Provides a theoretical analysis to better understand the Stochastic Rounding (SR) method for training quantized networks and derives convergence results that predict an accuracy bound dependent on the coarseness of discretization. Batch Size Effects on SR: Reports that the larger the batch size, the better the performance of the Stochastic Rounding method, which was verified by testing different batch sizes including 128, 256, 512, and 1024.",
+   "snippet": null
+  },
+  {
+   "rank": 3,
+   "title": "Training with Fewer Bits: Unlocking Edge LLMs Training with Stochastic Rounding.",
+   "url": "https://aclanthology.org/anthology-files/pdf/findings/2025.findings-emnlp.784.pdf",
+   "authors": "T Liu , M Andronic , D Gündüz …",
+   "year": 2025,
+   "venue": "EMNLP (Findings)",
+   "system_explanation": "Presents a theoretical analysis of mini-batch stochastic gradient descent (SGD) with Stochastic Rounding (SR) and shows that increased batch sizes can compensate for reduced precision during backpropagation. Variance Decay with Batch Size: Reports that the variance introduced by SR in activation and gradient quantization decays inversely with batch size, which mathematically supports the trend of decreasing gradient variance (and thus likely norm) as batch size increases. SR Superiority Over RTN: Demonstrates that SR consistently outperforms deterministic Round-to-Nearest (RTN), especially under aggressive quantization, and notes that RTN can fail where SR maintains stability and performance, directly addressing the requirement for a paper whose finding differs from the specified contrasting work.",
+   "snippet": null
+  },
+  {
+   "rank": 4,
+   "title": "A Metric Driven Approach to Mixed Precision Training",
+   "url": "https://arxiv.org/abs/2408.02897",
+   "authors": "M Rasquinha , G Tabak",
+   "year": 2024,
+   "venue": "arXiv preprint arXiv:2408.02897",
+   "system_explanation": "Studies the impact of two rounding functions, round-to-nearest-even (RTNE) and stochastic rounding, on quantization for low-precision training, focusing on 8-bit formats like INT8, E4M3, and E5M2 (FP8). Convergence with Rounding Types: Reports that using INT8 without stochastic rounding for BERT training never converged, requiring finer scales to achieve convergence, whereas both FP8 formats converged with Round-To-Nearest-Even (RTNE) when applied to gradients. Quantization Methodology Scaling: Presents a methodology to aid in the choice of numerics and demonstrates how it helps scale the training of a language representation model, which can be generalized to other model architectures.",
+   "snippet": null
+  },
+  {
+   "rank": 5,
+   "title": "Understanding and optimizing asynchronous low-precision stochastic gradient descent",
+   "url": "https://dl.acm.org/doi/abs/10.1145/3079856.3080248",
+   "authors": "C De Sa , M Feldman, C Ré , K Olukotun",
+   "year": 2017,
+   "venue": "Proceedings of the 44th annual …",
+   "system_explanation": "Analyzes the use of low-precision computation in stochastic gradient descent (SGD), which involves quantizing by rounding every time the model is written, and contrasts standard (nearest-neighbor/biased) rounding with unbiased (stochastic) rounding. Rounding Scheme Comparison: Compares biased rounding (maximizing hardware efficiency) and unbiased rounding (offering trade-offs between statistical and hardware efficiency) in the context of quantization for low-precision SGD. Low-Precision Training Accuracy: Shows that it is possible to train accurately even below 8-bits using unbiased rounding, achieving accuracy within a percent of full-precision using 8-bit precision.",
+   "snippet": null
+  },
+  {
+   "rank": 6,
+   "title": "Accurate neural training with 4-bit matrix multiplications at standard formats",
+   "url": "https://arxiv.org/abs/2112.10769",
+   "authors": "B Chmiel , R Banner , E Hoffer , HB Yaacov…",
+   "year": 2021,
+   "venue": "arXiv preprint arXiv …",
+   "system_explanation": "Suggests a Logarithmic Unbiased Quantization (LUQ) method for 4-bit quantization of both forward and backward phases using stochastic rounding on a logarithmic scale for the neural gradients. Rounding Scheme Selection: Shows that round-to-nearest (RDN) works better for quantizing weights and activations (forward phase) due to lower Mean-Square Error (MSE), while stochastic rounding (SR) is better for neural gradients (backward phase) because it provides an unbiased approximation. Convergence with Stochastic Rounding: Reports that while standard (biased) FP4 quantization diverges, adding stochastic rounding enables convergence, indicating its role in maintaining stability during reduced-precision backpropagation.",
+   "snippet": null
+  },
+  {
+   "rank": 7,
+   "title": "Mixed precision training with 8-bit floating point",
+   "url": "https://arxiv.org/abs/1905.12334",
+   "authors": "N Mellempudi , S Srinivasan , D Das , B Kaul",
+   "year": 2019,
+   "venue": "arXiv preprint arXiv …",
+   "system_explanation": "Proposes a method to train deep neural networks using 8-bit floating-point representation for weights, activations, errors, and gradients, while also reducing the master copy of weights from 32-bit to 16-bit precision. Stochastic Rounding for Noise: Examines the impact of quantization noise on generalization and proposes a stochastic rounding technique to address gradient noise in reduced-precision backpropagation, specifically showing that stochastic rounding is essential for the ResNet-50 model to prevent overfitting observed with round-to-nearest-even (RNE) rounding. High Accuracy Results: Reports slightly higher validation accuracy compared to the full precision baseline by applying enhanced loss scaling and stochastic rounding techniques, achieving state-of-the-art accuracy across multiple datasets and workloads (ImageNet-1K, WMT16, Resnet-18/34/50, GNMT, Transformer).",
+   "snippet": null
+  },
+  {
+   "rank": 8,
+   "title": "Revisiting bfloat16 training",
+   "url": "https://arxiv.org/abs/2010.06192",
+   "authors": "P Zamirai, J Zhang, CR Aberger, C De Sa",
+   "year": 2020,
+   "venue": "arXiv preprint arXiv …",
+   "system_explanation": "Applies stochastic rounding instead of nearest rounding for model weight updates, addressing convergence degradation caused by nearest rounding ignoring small updates. Nearest Rounding Impact: Studies how nearest rounding in the forward and backward passes of backpropagation has a negligible impact on convergence in models like least-squares regression. Source of Numerical Error: Finds that nearest rounding for model weight updates is the primary source of numerical error in 16-bit-FPU training, significantly degrading convergence and model accuracy.",
+   "snippet": null
+  },
+  {
+   "rank": 9,
+   "title": "Gradient decomposition methods for training neural networks with non-ideal synaptic devices",
+   "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2021.749811/full",
+   "authors": "J Zhao, S Huang , O Yousuf , Y Gao …",
+   "year": 2021,
+   "venue": "Frontiers in …",
+   "system_explanation": "Investigates device-algorithm interaction, emphasizing hyperparameter optimization and stochastic rounding to overcome low-bit precision coding of memristor weights in a multi-layer perceptron. Stochastic Rounding Benefits: Explores stochastic rounding as an alternative to round-to-nearest to overcome the premature conversion to suboptimal accuracies at higher batch sizes due to small gradients and low bit precision causing the delta weight approximation to zero. Accuracy vs. Batch Size: Shows that accuracy for both round-to-nearest and stochastic rounding increases almost linearly with the log of the batch size for medium batch sizes (up to 128) and plateaus at higher batch sizes, converging to the Mini-Batch Gradient Descent floating-point software accuracy.",
+   "snippet": null
+  },
+  {
+   "rank": 10,
+   "title": "Logarithmic unbiased quantization: Practical 4-bit training in deep learning",
+   "url": "https://openreview.net/forum?id=clwYez4n8e8",
+   "authors": "B Chmiel , R Banner , E Hoffer , HB Yaacov, D Soudry",
+   "year": 2021,
+   "venue": null,
+   "system_explanation": "Analyzes two rounding schemes, round-to-nearest (RDN) and stochastic rounding (SR), and determines that RDN works better for the forward phase (weights and activations) due to lower Mean Squared Error (MSE), while SR is better for the backward phase (neural gradients) because it is an unbiased approximation. Unbiased Quantization Importance: Explains that stochastic rounding is crucial for the backward phase to maintain unbiasedness in the neural gradients, while RDN is sufficient for the forward phase, which aligns with the user's mention of a contrasting approach used in other work (SR in backward/update and RDN in forward). 4-bit Training Method: Introduces a Logarithmic Unbiased Quantization (LUQ) method to quantize both the forward and backward phases to 4-bit, achieving convergence and state-of-the-art results (e.g., 0.64% degradation on ResNet50/ImageNet after fine-tuning).",
+   "snippet": null
+  }
+ ],
+ "system_messages": [
+  "Found 10 relevant results"
+ ],
+ "trace": [],
+ "warnings": [
+  "only 10 papers shown and a 'More results' button is visible: SOP step 5 requires clicking it until 20 papers or no button"
+ ],
+ "n_found": 10,
+ "more_results_button": true
+}

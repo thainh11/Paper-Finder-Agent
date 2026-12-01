@@ -1,0 +1,397 @@
+{
+ "run_id": "R1-OWN-HARD-03-pf_diligent",
+ "condition": "pf_diligent",
+ "qid": "OWN-HARD-03",
+ "round": "1",
+ "query_text": "Fairness in recommender systems papers that do not focus on gender or race, for example popularity bias or provider-side fairness",
+ "started_at": "2026-11-26T03:02:32+00:00",
+ "latency_s": 104.24,
+ "system_reported_s": 104.24,
+ "account": "n/a (local agent)",
+ "system_messages": [],
+ "trace": [
+  {
+   "t": 0.0,
+   "step": "analyze",
+   "query": "Fairness in recommender systems papers that do not focus on gender or race, for example popularity bias or provider-side fairness",
+   "intent": "set",
+   "title_guess": null,
+   "criteria": [
+    {
+     "name": "Recommender System Context",
+     "description": "The paper explicitly addresses fairness issues within the context of recommender systems, recommendation algorithms, or personalized ranking.",
+     "weight": 0.4
+    },
+    {
+     "name": "Non-Demographic Fairness Focus",
+     "description": "The paper focuses on fairness dimensions other than gender or race, such as popularity bias, provider-side fairness, exposure fairness, or item-level equity, and does not primarily center on gender or racial disparities.",
+     "weight": 0.6
+    }
+   ],
+   "year_min": null,
+   "year_max": null,
+   "venues": [],
+   "authors": [],
+   "ranking": "relevance",
+   "keyword_queries": [
+    "fairness recommender systems popularity bias",
+    "provider side fairness recommendation",
+    "exposure fairness item recommendation",
+    "algorithmic fairness non demographic attributes"
+   ],
+   "semantic_queries": [
+    "This paper investigates fairness in recommender systems, specifically addressing biases related to item popularity or provider equity rather than user demographic groups like gender or race.",
+    "The study proposes methods to mitigate popularity bias or ensure fair exposure for items in recommendation algorithms, focusing on system-level fairness metrics.",
+    "This work analyzes provider-side fairness in recommendation systems, ensuring that content creators or items receive equitable treatment independent of user demographic characteristics."
+   ]
+  },
+  {
+   "t": 0.08,
+   "step": "retrieve",
+   "channels": [
+    "kw:0",
+    "kw:1",
+    "kw:2",
+    "kw:3",
+    "sem:0",
+    "sem:1",
+    "sem:2",
+    "arxiv"
+   ],
+   "new_papers": 259,
+   "pool": 259
+  },
+  {
+   "t": 17.73,
+   "step": "judge",
+   "round": "initial",
+   "judged": 100,
+   "perfect": 80,
+   "high": 0,
+   "somewhat": 20
+  },
+  {
+   "t": 22.49,
+   "step": "expand",
+   "round": 1,
+   "seeds": [
+    "Popularity Bias in Recommender Systems: The Search for Fairness in the Long Tail",
+    "A unified optimization toolbox for solving popularity bias, fairness, and diversity in recommender systems",
+    "Dynamic feedback loops in recommender systems: Analyzing fairness, popularity bias, and user group disparities",
+    "Fairness Aware Regularization on a Learning-to-Rank Recommender System for Controlling Popularity Bias in E-Commerce Domain",
+    "PureBiasoMeter : Decoupling Popularity Bias from User Fairness in LLM-Based Recommender Systems",
+    "The Connection Between Popularity Bias, Calibration, and Fairness in Recommendation"
+   ],
+   "refined_queries": [
+    "item fairness recommendation systems",
+    "long tail exposure recommendation",
+    "provider fairness marketplace algorithms"
+   ],
+   "new_papers": 398,
+   "pool": 657
+  },
+  {
+   "t": 62.07,
+   "step": "judge",
+   "round": "r1",
+   "judged": 80,
+   "perfect": 57,
+   "high": 0,
+   "somewhat": 23
+  },
+  {
+   "t": 65.19,
+   "step": "expand",
+   "round": 2,
+   "seeds": [
+    "Mitigating Popularity Bias in Fair and Explainable Recommender Systems Using SHAP",
+    "Not Fair? Temporal Analysis of Popularity Bias in Collaborative Filtering Recommender System Using Amazon Product Data",
+    "Popularity Bias in Recommender Systems - A Review",
+    "Popularity Bias in Ranking and Recommendation",
+    "A survey on popularity bias in recommender systems",
+    "Managing Popularity Bias in Recommender Systems with Personalized Re-ranking"
+   ],
+   "refined_queries": [
+    "item fairness recommendation systems",
+    "long tail exposure recommendation",
+    "provider side equity recommender"
+   ],
+   "new_papers": 311,
+   "pool": 968
+  },
+  {
+   "t": 104.24,
+   "step": "judge",
+   "round": "r2",
+   "judged": 80,
+   "perfect": 58,
+   "high": 1,
+   "somewhat": 20
+  },
+  {
+   "t": 104.24,
+   "step": "done",
+   "returned": 100,
+   "cost": {
+    "llm_calls": 202,
+    "llm_cached": 61,
+    "prompt_tokens": 147853,
+    "completion_tokens": 27091,
+    "emb_texts": 709,
+    "openalex_calls": 26,
+    "openalex_cached": 9,
+    "openalex_credits": 152,
+    "arxiv_calls": 0
+   }
+  }
+ ],
+ "clarification_reply": null,
+ "results": [
+  {
+   "rank": 1,
+   "title": "Popularity Bias in Recommender Systems: The Search for Fairness in the Long Tail",
+   "url": "https://doi.org/10.3390/info16020151",
+   "authors": "Filippo Carnovalini, Antonio Rodà, Geraínt A. Wiggins",
+   "year": 2025,
+   "venue": "Information",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses a narrative review to analyze popularity bias in recommender systems, focusing on fairness for long-tail items and content creators rather than demographic groups."
+  },
+  {
+   "rank": 2,
+   "title": "Correcting Popularity Bias in Recommender Systems via Item Loss Equalization",
+   "url": "https://doi.org/10.48550/arxiv.2410.04830",
+   "authors": "Juno Prent, Masoud Mansoury",
+   "year": 2024,
+   "venue": "arXiv",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses item loss equalization to correct popularity bias in recommender systems, focusing on item-level equity rather than demographic factors."
+  },
+  {
+   "rank": 3,
+   "title": "Mitigating Popularity Bias for Users and Items with Fairness-centric Adaptive Recommendation",
+   "url": "https://doi.org/10.1145/3564286",
+   "authors": "Zhongzhou Liu, Yuan Fang, Min Wu",
+   "year": 2023,
+   "venue": "ACM Transactions on Information Systems",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses FAiR model to mitigate popularity bias for both users and items in recommender systems, focusing on non-demographic fairness dimensions."
+  },
+  {
+   "rank": 4,
+   "title": "The many facets of fairness in recommender systems: Consumers, providers and items",
+   "url": "https://doi.org/10.1016/j.is.2025.102643",
+   "authors": "Reza Shafiloo, Maria Stratigi, Jaakko Peltonen, Thomas Olsson, Kostas Stefanidis",
+   "year": 2025,
+   "venue": "Information Systems",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses CIPFRS to optimize fairness across consumers, providers, and items in recommender systems, focusing on non-demographic dimensions like exposure and provider equity."
+  },
+  {
+   "rank": 5,
+   "title": "FairSort: Learning to Fair Rank for Personalized Recommendations in Two-Sided Platforms",
+   "url": "https://doi.org/10.1109/tkde.2024.3509912",
+   "authors": "Guoli Wu, Zhiyong Feng, Shizhan Chen, Hongyue Wu, Xiao Xue, Jianmao Xiao, Guodong Fan, Hongqi Chen",
+   "year": 2024,
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses a re-ranking model to balance user and provider fairness in personalized recommendations, focusing on exposure equity rather than demographic attributes."
+  },
+  {
+   "rank": 6,
+   "title": "Potential Factors Leading to Popularity Unfairness in Recommender Systems: A User-Centered Analysis",
+   "url": "https://doi.org/10.48550/arxiv.2310.02961",
+   "authors": "Masoud Mansoury, Finn Duijvestijn, Imane Mourabet",
+   "year": 2023,
+   "venue": "arXiv",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses user-centered analysis to investigate factors leading to popularity unfairness in recommender systems, focusing on item exposure equity rather than demographic disparities."
+  },
+  {
+   "rank": 7,
+   "title": "Enhancing recommender systems with provider fairness through preference distribution awareness",
+   "url": "https://doi.org/10.1016/j.jjimei.2024.100311",
+   "authors": "Elizabeth Avery Gomez, David Contreras Aguilar, Ludovico Boratto, María Salamó",
+   "year": 2024,
+   "venue": "International Journal of Information Management Data Insights",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses a re-ranking approach to enhance recommender systems by ensuring provider fairness while preserving user preference distributions, focusing on item-level equity rather than demographic disparities."
+  },
+  {
+   "rank": 8,
+   "title": "Understanding and mitigating multi-sided exposure bias in recommender systems",
+   "url": "https://doi.org/10.1145/3566100.3566103",
+   "authors": "Masoud Mansoury",
+   "year": 2022,
+   "venue": "ACM SIGWEB Newsletter",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses rating transformation and graph-based post-processing to mitigate multi-sided exposure bias and popularity bias in recommender systems, focusing on item and supplier fairness."
+  },
+  {
+   "rank": 9,
+   "title": "Unfair Exposure of Artists in Music Recommendation",
+   "url": "https://doi.org/10.48550/arxiv.2003.11634",
+   "authors": "Himan Abdollahpouri, Robin Burke, Masoud Mansoury",
+   "year": 2020,
+   "venue": "arXiv",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses a music dataset to analyze provider-side fairness and popularity bias in recommender systems, focusing on item-level equity rather than demographic attributes."
+  },
+  {
+   "rank": 10,
+   "title": "Evaluating unfairness of popularity bias in recommender systems: A comprehensive user-centric analysis",
+   "url": "https://doi.org/10.1016/j.ipm.2022.103100",
+   "authors": "Emre Yalçın, Alper Bilge",
+   "year": 2022,
+   "venue": "Information Processing & Management",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses a user-centric analysis to evaluate the unfairness of popularity bias in recommender systems, focusing on non-demographic fairness dimensions."
+  },
+  {
+   "rank": 11,
+   "title": "The Impact of Popularity Bias on Fairness and Calibration in Recommendation",
+   "url": "https://doi.org/10.48550/arxiv.1910.05755",
+   "authors": "Himan Abdollahpouri, Masoud Mansoury, Robin Burke, Bamshad Mobasher",
+   "year": 2019,
+   "venue": "arXiv",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses miscalibration metrics to analyze how popularity bias in recommender systems affects fairness and exposure equity for user groups and items."
+  },
+  {
+   "rank": 12,
+   "title": "TFROM: A Two-sided Fairness-Aware Recommendation Model for Both Customers and Providers",
+   "url": "https://doi.org/10.1145/3404835.3462882",
+   "authors": "Yao Wu, Jian Cao, Guandong Xu, Yudong Tan",
+   "year": 2021,
+   "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses a two-sided model to address fairness for both customers and providers, focusing on exposure fairness and recommendation quality rather than demographic attributes."
+  },
+  {
+   "rank": 13,
+   "title": "Opening the Black Box: Interpretable Remedies for Popularity Bias in Recommender Systems",
+   "url": "https://doi.org/10.1145/3705328.3759310",
+   "authors": "Parviz Ahmadov, Masoud Mansoury",
+   "year": 2025,
+   "venue": "ACM Conference on Recommender Systems (RecSys)",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses Sparse Autoencoders to interpret and mitigate popularity bias in recommender systems, focusing on item-level exposure fairness rather than demographic attributes."
+  },
+  {
+   "rank": 14,
+   "title": "Personalizing Fairness-aware Re-ranking",
+   "url": "https://doi.org/10.48550/arxiv.1809.02921",
+   "authors": "Weiwen Liu, Robin Burke",
+   "year": 2018,
+   "venue": "arXiv",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses a Fairness-Aware Re-ranking algorithm to balance ranking quality and provider-side fairness in recommender systems, incorporating personalized user tolerance for diversity."
+  },
+  {
+   "rank": 15,
+   "title": "Addressing the Multistakeholder Impact of Popularity Bias in Recommendation Through Calibration",
+   "url": "https://doi.org/10.48550/arxiv.2007.12230",
+   "authors": "Himan Abdollahpouri, Masoud Mansoury, Robin Burke, Bamshad Mobasher",
+   "year": 2020,
+   "venue": "arXiv",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses calibration to address popularity bias in recommender systems, explicitly focusing on non-demographic fairness dimensions like supplier-side equity and exposure fairness."
+  },
+  {
+   "rank": 16,
+   "title": "The Connection Between Popularity Bias, Calibration, and Fairness in Recommendation",
+   "url": "https://doi.org/10.1145/3383313.3418487",
+   "authors": "Himan Abdollahpouri, Masoud Mansoury, Robin Burke, Bamshad Mobasher",
+   "year": 2020,
+   "venue": "ACM Conference on Recommender Systems (RecSys)",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses miscalibration metrics to analyze how popularity bias in recommender systems leads to unfairness and inconsistent performance across user groups."
+  },
+  {
+   "rank": 17,
+   "title": "Unbiased Collaborative Filtering with Fair Sampling",
+   "url": "https://doi.org/10.1145/3726302.3730260",
+   "authors": "Jiahao Liu, Dongsheng Li, Hansu Gu, Peng Zhang, Tun Lu, Li Shang, Ning Gu",
+   "year": 2025,
+   "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses fair sampling to mitigate popularity bias in recommender systems, ensuring equal likelihood for items and users without demographic focus."
+  },
+  {
+   "rank": 18,
+   "title": "P-MMF: Provider Max-min Fairness Re-ranking in Recommender System",
+   "url": "https://doi.org/10.1145/3543507.3583296",
+   "authors": "Chen Xu, Sirui Chen, Jun Xu, Weiran Shen, Xiao Zhang, Gang Wang, Zhenhua Dong",
+   "year": 2023,
+   "venue": "International World Wide Web Conference (WWW)",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses max-min fairness to re-rank recommendations for provider-side equity, addressing non-demographic fairness in recommender systems."
+  },
+  {
+   "rank": 19,
+   "title": "Metrics for Popularity Bias in Dynamic Recommender Systems",
+   "url": "https://doi.org/10.5220/0012316700003636",
+   "authors": "Valentijn Braun, Debarati Bhaumik, Diptish Dey",
+   "year": 2024,
+   "venue": "International Conference on Agents and Artificial Intelligence (ICAART)",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses four new metrics to quantify popularity bias in dynamic recommender systems, focusing on item-level equity and over-recommendation of popular items."
+  },
+  {
+   "rank": 20,
+   "title": "The Unfairness of Active Users and Popularity Bias in Point-of-Interest Recommendation",
+   "url": "https://doi.org/10.1007/978-3-031-09316-6_6",
+   "authors": "Hossein A. Rahmani, Yashar Deldjoo, Ali Tourani, Mohammadmehdi Naghiaei",
+   "year": 2022,
+   "venue": "Communications in computer and information science",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses POI recommender systems to analyze the trade-off between user activity fairness and item popularity bias, focusing on provider-side equity rather than demographic attributes."
+  }
+ ],
+ "n_returned": 100,
+ "cost": {
+  "llm_calls": 202,
+  "llm_cached": 61,
+  "prompt_tokens": 147853,
+  "completion_tokens": 27091,
+  "emb_texts": 709,
+  "openalex_calls": 26,
+  "openalex_cached": 9,
+  "openalex_credits": 152,
+  "arxiv_calls": 0
+ },
+ "analysis": {
+  "query": "Fairness in recommender systems papers that do not focus on gender or race, for example popularity bias or provider-side fairness",
+  "intent": "set",
+  "title_guess": null,
+  "criteria": [
+   {
+    "name": "Recommender System Context",
+    "description": "The paper explicitly addresses fairness issues within the context of recommender systems, recommendation algorithms, or personalized ranking.",
+    "weight": 0.4
+   },
+   {
+    "name": "Non-Demographic Fairness Focus",
+    "description": "The paper focuses on fairness dimensions other than gender or race, such as popularity bias, provider-side fairness, exposure fairness, or item-level equity, and does not primarily center on gender or racial disparities.",
+    "weight": 0.6
+   }
+  ],
+  "year_min": null,
+  "year_max": null,
+  "venues": [],
+  "authors": [],
+  "ranking": "relevance",
+  "keyword_queries": [
+   "fairness recommender systems popularity bias",
+   "provider side fairness recommendation",
+   "exposure fairness item recommendation",
+   "algorithmic fairness non demographic attributes"
+  ],
+  "semantic_queries": [
+   "This paper investigates fairness in recommender systems, specifically addressing biases related to item popularity or provider equity rather than user demographic groups like gender or race.",
+   "The study proposes methods to mitigate popularity bias or ensure fair exposure for items in recommendation algorithms, focusing on system-level fairness metrics.",
+   "This work analyzes provider-side fairness in recommendation systems, ensuring that content creators or items receive equitable treatment independent of user demographic characteristics."
+  ]
+ },
+ "notes": "Automatic run of part2/paperfinder (PROTOCOL.md D14); latency_s is wall time of find_papers."
+}

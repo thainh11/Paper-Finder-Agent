@@ -1,0 +1,51 @@
+{
+  "round": "1",
+  "started_at": "2026-11-25T07:44:35Z",
+  "browser": "Cursor embedded Chrome, one profile",
+  "ip": "<redacted>",
+  "country": "VN",
+  "region": "<redacted>",
+  "org": "<redacted>",
+  "ui_language": "en",
+  "scholar_results_per_page": 20,
+  "accounts": {
+    "google": "signed-in",
+    "asta": "signed-in"
+  },
+  "asta_fast_mode": "Standard search, selected on each new thread (D10). A fresh load shows Deep search.",
+  "asta_credits_before_pilot": 1000,
+  "pilot_nav_done": [
+    "PILOT-NAV-asta_fast",
+    "PILOT-NAV-gs_raw",
+    "PILOT-NAV-scholar_labs"
+  ],
+  "notes": "Pilot queries are not part of the analysis. Timer starts at submit and stops when the final result list is visible.",
+  "pilot_done": [
+    "PILOT-NAV-asta_fast",
+    "PILOT-NAV-gs_raw",
+    "PILOT-NAV-scholar_labs",
+    "PILOT-SEM-asta_fast",
+    "PILOT-SEM-asta_diligent",
+    "PILOT-SEM-gs_raw",
+    "PILOT-SEM-gs_kw",
+    "PILOT-SEM-scholar_labs",
+    "PILOT-UNMET-asta_fast",
+    "PILOT-UNMET-gs_raw",
+    "PILOT-UNMET-scholar_labs"
+  ],
+  "notes_pilot": "Pilot NAV, SEM, and UNMET recorded with HTML. SEM diligent HTML is the thread after both turns. Asta credits still 1,000 after UNMET.",
+  "round1_started_at": "2026-11-25T09:45:49Z",
+  "round1_rules": "D10 Standard search each new Asta thread. D11 Labs More results once. D12 latency_s is the stopwatch; system_reported_s is separate.",
+  "round1_done": [
+    "R1-OWN-HARD-03-gs_raw",
+    "R1-OWN-HARD-03-asta_fast",
+    "R1-OWN-HARD-03-asta_diligent",
+    "R1-OWN-HARD-03-gs_kw",
+    "R1-OWN-HARD-03-scholar_labs",
+    "R1-OWN-HARD-04-scholar_labs",
+    "R1-OWN-HARD-04-gs_raw",
+    "R1-OWN-HARD-04-asta_fast",
+    "R1-OWN-HARD-04-asta_diligent"
+  ],
+  "asta_credits_after_first_question": 1000
+}

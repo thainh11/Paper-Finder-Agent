@@ -1,0 +1,185 @@
+{
+ "A_whole": {
+  "coverage": {
+   "judged": 220,
+   "expected": 220
+  },
+  "V1_positive_grade>=2": {
+   "rate": 0.933,
+   "ci95": [
+    0.841,
+    0.974
+   ],
+   "k": 56,
+   "n": 60
+  },
+  "V2a_injected_not_satisfied_verdict": {
+   "rate": 0.967,
+   "ci95": [
+    0.886,
+    0.991
+   ],
+   "k": 58,
+   "n": 60
+  },
+  "V2a'_injected_explicitly_not_satisfied": {
+   "rate": 0.85,
+   "ci95": [
+    0.739,
+    0.919
+   ],
+   "k": 51,
+   "n": 60
+  },
+  "V2b_near_miss_grade<2": {
+   "rate": 0.883,
+   "ci95": [
+    0.778,
+    0.942
+   ],
+   "k": 53,
+   "n": 60
+  },
+  "V2c_random_negative_grade0": {
+   "rate": 0.9,
+   "ci95": [
+    0.826,
+    0.945
+   ],
+   "k": 90,
+   "n": 100
+  },
+  "V2c'_random_negative_grade<=1": {
+   "rate": 0.97,
+   "ci95": [
+    0.915,
+    0.99
+   ],
+   "k": 97,
+   "n": 100
+  },
+  "injected_verdicts": {
+   "not_satisfied": 51,
+   "partial": 4,
+   "unknown": 3,
+   "satisfied": 2
+  },
+  "true_constraint_verdicts_by_kind": {
+   "content": {
+    "satisfied": 324,
+    "partial": 30,
+    "unknown": 10,
+    "not_satisfied": 2,
+    "false_violation_rate": 0.005,
+    "unknown_rate": 0.027
+   },
+   "metadata": {
+    "satisfied": 40,
+    "false_violation_rate": 0.0,
+    "unknown_rate": 0.0
+   }
+  },
+  "pass": {
+   "V1_positive_grade>=2": true,
+   "V2a_injected_not_satisfied_verdict": true,
+   "V2c_random_negative_grade0": false
+  }
+ },
+ "B_whole": {
+  "coverage": {
+   "judged": 220,
+   "expected": 220
+  },
+  "V1_positive_grade>=2": {
+   "rate": 0.633,
+   "ci95": [
+    0.507,
+    0.744
+   ],
+   "k": 38,
+   "n": 60
+  },
+  "V2a_injected_not_satisfied_verdict": {
+   "rate": 0.933,
+   "ci95": [
+    0.841,
+    0.974
+   ],
+   "k": 56,
+   "n": 60
+  },
+  "V2a'_injected_explicitly_not_satisfied": {
+   "rate": 0.883,
+   "ci95": [
+    0.778,
+    0.942
+   ],
+   "k": 53,
+   "n": 60
+  },
+  "V2b_near_miss_grade<2": {
+   "rate": 0.95,
+   "ci95": [
+    0.863,
+    0.983
+   ],
+   "k": 57,
+   "n": 60
+  },
+  "V2c_random_negative_grade0": {
+   "rate": 0.95,
+   "ci95": [
+    0.888,
+    0.978
+   ],
+   "k": 95,
+   "n": 100
+  },
+  "V2c'_random_negative_grade<=1": {
+   "rate": 1.0,
+   "ci95": [
+    0.963,
+    1.0
+   ],
+   "k": 100,
+   "n": 100
+  },
+  "injected_verdicts": {
+   "satisfied": 4,
+   "not_satisfied": 53,
+   "unknown": 2,
+   "partial": 1
+  },
+  "true_constraint_verdicts_by_kind": {
+   "content": {
+    "not_satisfied": 31,
+    "satisfied": 265,
+    "partial": 64,
+    "unknown": 6,
+    "false_violation_rate": 0.085,
+    "unknown_rate": 0.016
+   },
+   "metadata": {
+    "satisfied": 37,
+    "partial": 2,
+    "not_satisfied": 1,
+    "false_violation_rate": 0.025,
+    "unknown_rate": 0.0
+   }
+  },
+  "pass": {
+   "V1_positive_grade>=2": false,
+   "V2a_injected_not_satisfied_verdict": true,
+   "V2c_random_negative_grade0": true
+  }
+ },
+ "agreement": {
+  "A_whole~B_whole": {
+   "items": 220,
+   "criterion_verdict_kappa": 0.735,
+   "criterion_raw_agreement": 0.846,
+   "item_relevant_kappa": 0.6,
+   "grade_quadratic_kappa": 0.712
+  }
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "system": "scholar_labs",
+ "results": [
+  {
+   "rank": 1,
+   "title": "Evaluation of retrieval-augmented generation: A survey",
+   "url": "https://link.springer.com/chapter/10.1007/978-981-96-1024-2_8",
+   "authors": "H Yu , A Gan, K Zhang, S Tong , Q Liu , Z Liu",
+   "year": 2024,
+   "venue": "CCF Conference on Big Data",
+   "system_explanation": "Presents a comprehensive overview of the evaluation and benchmarks of RAG systems, including an analysis of various datasets and metrics used. Metrics and Components: Examines and compares several quantifiable metrics for the Retrieval and Generation components of RAG, such as relevance, accuracy, and faithfulness, within current benchmarks. Analytical Framework: Introduces an analytical framework, A Unified Evaluation Process of RAG (Auepora), to elucidate the complexities and guide the comprehension of RAG benchmarks across various dimensions.",
+   "snippet": null
+  },
+  {
+   "rank": 2,
+   "title": "Benchmarking large language models in retrieval-augmented generation",
+   "url": "https://ojs.aaai.org/index.php/AAAI/article/view/29728",
+   "authors": "J Chen , H Lin , X Han , L Sun",
+   "year": 2024,
+   "venue": "Proceedings of the AAAI conference on …",
+   "system_explanation": "Establishes the Retrieval-Augmented Generation Benchmark (RGB), a new corpus in both English and Chinese designed specifically for RAG evaluation. Four Fundamental Abilities: Divides the RGB benchmark into four separate testbeds to assess fundamental RAG abilities: noise robustness, negative rejection, information integration, and counterfactual robustness. LLM Evaluation: Evaluates six representative Large Language Models (LLMs) on RGB to diagnose current challenges when applying Retrieval-Augmented Generation.",
+   "snippet": null
+  },
+  {
+   "rank": 3,
+   "title": "Fact, fetch, and reason: A unified evaluation of retrieval-augmented generation",
+   "url": "https://aclanthology.org/2025.naacl-long.243/",
+   "authors": "S Krishna , K Krishna , A Mohananey …",
+   "year": 2025,
+   "venue": "Proceedings of the …",
+   "system_explanation": "Introduces FRAMES (Factuality, Retrieval, And reasoning MEasurement Set), a high-quality evaluation dataset designed to test LLMs’ ability to provide factual responses, assess retrieval capabilities, and evaluate the reasoning required in end-to-end Retrieval-Augmented Generation (RAG) scenarios. Unified Evaluation Framework: Offers a unified framework that provides a clearer picture of LLM performance in RAG scenarios by comprising challenging multi-hop questions that require the integration of information from multiple sources. Baseline Performance Results: Details baseline results demonstrating that state-of-the-art LLMs struggle with the task, achieving only 0.40 accuracy with no retrieval, but significantly improving to 0.66 accuracy with a proposed multi-step retrieval pipeline.",
+   "snippet": null
+  },
+  {
+   "rank": 4,
+   "title": "Ragas: Automated evaluation of retrieval augmented generation",
+   "url": "https://aclanthology.org/2024.eacl-demo.16/",
+   "authors": "S Es, J James , LE Anke …",
+   "year": 2024,
+   "venue": "Proceedings of the 18th …",
+   "system_explanation": "Introduces RAGAS (Retrieval Augmented Generation Assessment), a framework providing a suite of metrics for reference-free and automated evaluation of Retrieval Augmented Generation (RAG) pipelines. Multi-Dimensional RAG Metrics: Presents metrics designed to evaluate several dimensions of RAG architectures, including the retrieval system's ability to identify relevant context, the LLM's faithful exploitation of context, and the quality of the generation itself. Dataset for Benchmarking RAG: Describes the creation of the WikiEval dataset, which includes human judgments for faithfulness, answer relevance, and context relevance, to validate the alignment of the proposed RAGAS metrics with human assessment.",
+   "snippet": null
+  },
+  {
+   "rank": 5,
+   "title": "Retrieval augmented generation evaluation in the era of large language models: A comprehensive survey",
+   "url": "https://arxiv.org/abs/2504.14891",
+   "authors": "A Gan, H Yu , K Zhang, Q Liu , W Yan, Z Huang …",
+   "year": 2025,
+   "venue": "arXiv preprint arXiv …",
+   "system_explanation": "Reviews traditional and emerging evaluation approaches for RAG systems, covering aspects like system performance, factual accuracy, safety, and computational efficiency. Datasets and Frameworks: Compiles and categorizes RAG-specific datasets and evaluation frameworks to provide practical resources for researchers. Specific Benchmarks: Mentions specific benchmarks like RECALL, which tests discrimination between reliable and counterfactual knowledge using metrics like BLEU, ROUGE-L, and specialized metrics.",
+   "snippet": null
+  },
+  {
+   "rank": 6,
+   "title": "Retrieval-augmented generation: A comprehensive survey of architectures, enhancements, and robustness frontiers",
+   "url": "https://arxiv.org/abs/2506.00054",
+   "authors": "C Sharma",
+   "year": 2025,
+   "venue": "arXiv preprint arXiv:2506.00054",
+   "system_explanation": "Reviews state-of-the-art evaluation frameworks and benchmarks, specifically addressing the unique challenges presented by the hybrid architecture of Retrieval-Augmented Generation (RAG) systems. Evaluation Trends: Highlights trends in evaluation, including retrieval-aware assessment, testing for robustness, and federated retrieval settings. Comparative Performance Analysis: Examines comparative performance analyses of RAG frameworks on tasks like short-form and multi-hop question answering to assess empirical effectiveness.",
+   "snippet": null
+  },
+  {
+   "rank": 7,
+   "title": "Trustworthiness in retrieval-augmented generation systems: A survey",
+   "url": "https://arxiv.org/abs/2409.10102",
+   "authors": "Y Zhou , W Zhang, J Shao, Y Liu , X Li , J Jin …",
+   "year": 2024,
+   "venue": "arXiv preprint arXiv …",
+   "system_explanation": "Introduces the TRC Bench (Trust-RAG Compass Benchmark) to systematically evaluate the trustworthiness of retrieval-augmented generation (RAG) systems. Six Dimensions Framework: Presents a comprehensive evaluation framework for RAG systems assessing six key dimensions: factuality, robustness, fairness, transparency, accountability, and privacy. Model Evaluations: Establishes a practical benchmark and provides comprehensive evaluations for 19 Large Language Models (LLMs), including both proprietary and open-source models.",
+   "snippet": null
+  },
+  {
+   "rank": 8,
+   "title": "Multihop-rag: Benchmarking retrieval-augmented generation for multi-hop queries",
+   "url": "https://arxiv.org/abs/2401.15391",
+   "authors": "Y Tang , Y Yang",
+   "year": 2024,
+   "venue": "arXiv preprint arXiv:2401.15391",
+   "system_explanation": "Develops a novel dataset, MultiHop-RAG, specifically designed for benchmarking retrieval-augmented generation (RAG) systems on multi-hop queries. Dataset Composition: Details the construction of the MultiHop-RAG dataset, which includes a knowledge base, a collection of multi-hop queries, their ground-truth answers, and associated supporting evidence. Benchmarking Experiments: Demonstrates the dataset's utility by comparing different embedding models for evidence retrieval and evaluating the reasoning capabilities of state-of-the-art LLMs (e.g., GPT-4, Llama2-70B) in answering multi-hop queries.",
+   "snippet": null
+  },
+  {
+   "rank": 9,
+   "title": "mtRAG: A Multi-Turn Conversational Benchmark for Evaluating Retrieval-Augmented Generation Systems",
+   "url": "https://direct.mit.edu/tacl/article/doi/10.1162/TACL.a.19/132114",
+   "authors": "Y Katsis , S Rosenthal , K Fadnis …",
+   "year": 2025,
+   "venue": "Transactions of the …",
+   "system_explanation": "Introduces mtRAG, a human-generated multi-turn RAG benchmark specifically designed for evaluating the full RAG pipeline, containing 110 conversations across four domains. Addresses Multi-Turn Challenges: Focuses on the challenges of evaluating RAG systems in multi-turn conversations, including later turns, unanswerable questions, and non-standalone questions. Discusses Evaluation Automation: Explores the use of automation paths for evaluation, such as synthetic data and LLM-as-a-Judge, in addition to human evaluation.",
+   "snippet": null
+  },
+  {
+   "rank": 10,
+   "title": "Ares: An automated evaluation framework for retrieval-augmented generation systems",
+   "url": "https://aclanthology.org/2024.naacl-long.20/",
+   "authors": "J Saad-Falcon , O Khattab , C Potts …",
+   "year": 2024,
+   "venue": "Proceedings of the 2024 …",
+   "system_explanation": "Introduces ARES, an Automated RAG Evaluation System, which evaluates RAG systems across context relevance, answer faithfulness, and answer relevance dimensions. Synthetic Data and LM Judges: Utilizes synthetic training data to finetune lightweight Language Model judges for assessing the quality of individual RAG components. Benchmark Performance: Demonstrates accuracy in evaluating RAG systems across eight different knowledge-intensive tasks found in KILT, SuperGLUE, and AIS benchmarks.",
+   "snippet": null
+  },
+  {
+   "rank": 11,
+   "title": "CORAL: Benchmarking multi-turn conversational retrieval-augmented generation",
+   "url": "https://aclanthology.org/2025.findings-naacl.72/",
+   "authors": "Y Cheng, K Mao , Z Zhao , G Dong , H Qian …",
+   "year": 2025,
+   "venue": "Findings of the …",
+   "system_explanation": "Introduces CORAL, a large-scale benchmark specifically designed to assess Retrieval-Augmented Generation (RAG) systems within realistic multi-turn conversational settings. Core Evaluation Tasks: Supports three core evaluation tasks for conversational RAG: passage retrieval, response generation, and citation labeling. Addresses RAG Challenges: Addresses key challenges in RAG evaluation, including open-domain coverage, knowledge intensity, free-form responses, and topic shifts in conversation.",
+   "snippet": null
+  },
+  {
+   "rank": 12,
+   "title": "RAGEvalX: An Extended Framework for Measuring Core Accuracy, Context Integrity, Robustness, and Practical Statistics in RAG Pipelines",
+   "url": "https://ijctece.com/index.php/IJCTEC/article/view/170",
+   "authors": "R Pradhan",
+   "year": 2025,
+   "venue": "International Journal of Computer Technology and …",
+   "system_explanation": "Introduces RAGEvalX, an extended, multi-faceted evaluation framework that measures four crucial dimensions: Core RAG Accuracy, Context Integrity, Robustness, and Practical Statistics. Core Metrics Measured: Systematically measures core accuracy dimensions, including faithfulness and relevancy, and assesses the quality and utilization of retrieved information through Context Integrity metrics. Existing Benchmarks Discussion: Notes that previous evaluation efforts used question-answering benchmarks like exact match and F1 scores, and discusses existing frameworks like RAGAS, TruLens, and ARES.",
+   "snippet": null
+  },
+  {
+   "rank": 13,
+   "title": "A survey on knowledge-oriented retrieval-augmented generation",
+   "url": "https://dl.acm.org/doi/abs/10.1145/3833415",
+   "authors": "M Cheng , Y Luo , J Ouyang, Q Liu , H Liu , L Li…",
+   "year": 2026,
+   "venue": "ACM Transactions on …",
+   "system_explanation": "Reviews the evaluation benchmarks and datasets commonly used to assess Retrieval-Augmented Generation (RAG) systems. Evaluation Challenges: Discusses comprehensive RAG evaluation, which presents challenges due to the dual nature of retrieval and generation tasks. Specific Benchmarking Frameworks: Mentions specific benchmarking frameworks like ARES, RAGAS, TruLens, and KILT, which employ context relevance metrics and other measures to evaluate retrieved context and overall system performance.",
+   "snippet": null
+  },
+  {
+   "rank": 14,
+   "title": "XRAG: eXamining the core-benchmarking foundational components in advanced retrieval-augmented generation",
+   "url": "https://ieeexplore.ieee.org/abstract/document/11629265/",
+   "authors": "Q Zhang , Q Mao , Y Luo , Y Luo , H Hao…",
+   "year": 2026,
+   "venue": "2026 IEEE 42nd …",
+   "system_explanation": "Introduces XRAG, an open-source, modular codebase designed for the exhaustive evaluation and benchmarking of foundational components within advanced Retrieval-Augmented Generation (RAG) systems. Component Categorization and Analysis: Categorizes RAG components into four core phases: pre-retrieval, retrieval, post-retrieval, and generation, and systematically analyzes their effectiveness across reconfigured datasets to provide a comprehensive benchmark. Multidimensional Evaluation Framework: Presents a multidimensional evaluation framework that includes Conventional Retrieval Evaluation, Conventional Generation Evaluation, and Cognitive LLM Evaluation for a holistic assessment of RAG components.",
+   "snippet": null
+  },
+  {
+   "rank": 15,
+   "title": "Long2rag: Evaluating long-context & long-form retrieval-augmented generation with key point recall",
+   "url": "https://aclanthology.org/2024.findings-emnlp.279.pdf",
+   "authors": "Z Qi , R Xu , Z Guo , C Wang , H Zhang …",
+   "year": 2024,
+   "venue": "Findings of the …",
+   "system_explanation": "Introduces the LONG2RAG benchmark and the Key Point Recall (KPR) metric to evaluate RAG systems, specifically targeting long-context retrieval and the generation of long-form responses. Limitations of Existing Benchmarks: Explains that current RAG benchmarks suffer from deficiencies, including failing to adequately measure Large Language Models' (LLMs) capacity in handling long-context retrieval and lacking a comprehensive evaluation method for assessing long-form response generation. LONG2RAG Dataset Details: Details the LONG2RAG benchmark, which comprises 280 questions across 10 domains, with each question associated with five long retrieved documents, replicating real-world challenges like low signal-to-noise ratios.",
+   "snippet": null
+  },
+  {
+   "rank": 16,
+   "title": "RAGVUE: A Diagnostic View for Explainable and Automated Evaluation of Retrieval-Augmented Generation",
+   "url": "https://aclanthology.org/2026.eacl-demo.35/",
+   "authors": "K Murugaraj , S Lamsiyah …",
+   "year": 2026,
+   "venue": "Proceedings of the 19th …",
+   "system_explanation": "Introduces RAGVUE, a diagnostic and explainable framework for automated, reference-free evaluation of Retrieval-Augmented Generation (RAG) pipelines. Decomposes RAG Behavior: Decomposes RAG behavior into several key metrics: retrieval quality, answer relevance and completeness, strict claim-level faithfulness, and judge calibration, to provide fine-grained failure analysis. Compares to Existing Tools: Contrasts RAGVUE with existing tools like RAGAS, highlighting RAGVUE's ability to surface fine-grained failures and explicitly separate retrieval performance from generation performance.",
+   "snippet": null
+  },
+  {
+   "rank": 17,
+   "title": "Optimizing open-domain question answering with graph-based retrieval augmented generation",
+   "url": "https://dl.acm.org/doi/abs/10.1145/3737412.3743489",
+   "authors": "J Cahoon , P Singh , N Litombe , J Larson …",
+   "year": 2025,
+   "venue": "Proceedings of the 1st …",
+   "system_explanation": "Benchmarks various graph-based retrieval-augmented generation (RAG) systems across a broad spectrum of query types, including fact-based (OLTP-style) and thematic (OLAP-style) queries for open-domain question answering (QA). Diverse Benchmarking Datasets: Introduces four diverse datasets used for benchmarking different RAG methodologies and releases them publicly to facilitate further research and evaluation. Performance Comparison: Compares the performance of a novel system called TREX against other graph-based RAG techniques (GraphRAG, RAPTOR) and a vector-based baseline (Azure AI Hybrid Search) on retrieval and answer generation.",
+   "snippet": null
+  },
+  {
+   "rank": 18,
+   "title": "Can llms be trusted for evaluating rag systems? a survey of methods and datasets",
+   "url": "https://ieeexplore.ieee.org/abstract/document/11081490/",
+   "authors": "L Brehme , T Ströhle , R Breu",
+   "year": 2025,
+   "venue": "2025 IEEE Swiss Conference on …",
+   "system_explanation": "Reviews 63 academic articles to provide an overview of state-of-the-art RAG evaluation methodologies, focusing on key areas including datasets, retrievers, indexing, and the generator component. Domain-Specific Benchmarking: Synthesizes evaluation approaches for key RAG components and emphasizes creating and adapting domain-specific datasets for benchmarking to improve evaluation rigor. Evaluation Frameworks and Metrics: Identifies several established and emerging benchmark frameworks and metrics, such as RAGAS and ARES, which provide comprehensive metrics for assessing the quality of generator responses.",
+   "snippet": null
+  },
+  {
+   "rank": 19,
+   "title": "MTRAG-UN: A benchmark for open challenges in multi-turn RAG conversations",
+   "url": "https://aclanthology.org/2026.findings-acl.503/",
+   "authors": "S Rosenthal , Y Katsis , V Shah , L He …",
+   "year": 2026,
+   "venue": "Findings of the …",
+   "system_explanation": "Presents MTRAG-UN, a benchmark specifically designed to explore open challenges in multi-turn retrieval-augmented generation (RAG). Benchmark Scale and Scope: Releases a comprehensive benchmark of 666 tasks from 666 conversations across six domains, consisting of over 2,800 conversation turns. Evaluation Metrics and Results: Details evaluation metrics and experiments for both retrieval and generation performance on the MTRAG-UN benchmark, including results on various LLMs.",
+   "snippet": null
+  },
+  {
+   "rank": 20,
+   "title": "Conversational gold: Evaluating personalized conversational search system using gold nuggets",
+   "url": "https://dl.acm.org/doi/abs/10.1145/3726302.3730316",
+   "authors": "Z Abbasiantaeb , S Lupart , L Azzopardi …",
+   "year": 2025,
+   "venue": "Proceedings of the 48th …",
+   "system_explanation": "Introduces a new resource and framework, CONE-RAG, for automatically evaluating responses generated by Retrieval Augmented Generation (RAG) systems, utilizing a nugget-based evaluation method. TREC iKAT 2024 Dataset: Extends the TREC iKAT 2023 foundation to the TREC iKAT 2024 collection, which includes conversations, relevance passage assessments, extracted gold nuggets, and manually written gold answers. Long-Form Answer Evaluation: Proposes a framework for long-form answer generation evaluation involving nugget extraction and nugget matching linked to retrieval, establishing a solid resource for advancing personalized conversational search.",
+   "snippet": null
+  }
+ ],
+ "system_messages": [
+  "Found 20 relevant results"
+ ],
+ "trace": [],
+ "warnings": [],
+ "n_found": 20,
+ "more_results_button": true
+}

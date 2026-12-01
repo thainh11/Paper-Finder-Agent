@@ -1,0 +1,219 @@
+{
+  "run_id": "R1-OWN-HARD-04-gs_raw",
+  "condition": "gs_raw",
+  "query_text": "Open-weight language models with more than 100 billion parameters whose pretraining data composition is publicly documented",
+  "started_at": "2026-11-25T09:57:40.617Z",
+  "latency_s": 2.495,
+  "system_reported_s": 0.883,
+  "account": "google-signed-in",
+  "share_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Open-weight+language+models+with+more+than+100+billion+parameters+whose+pretraining+data+composition+is+publicly+documented&btnG=",
+  "raw_capture": [
+    "runs/raw/R1-OWN-HARD-04-gs_raw.html"
+  ],
+  "system_messages": [],
+  "trace": [],
+  "clarification_reply": null,
+  "results": [
+    {
+      "rank": 1,
+      "title": "GPT-5 and open-weight large language models: Advances in reasoning, transparency, and control",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0306437925001061",
+      "authors": "M Leon",
+      "year": 2025,
+      "venue": "Information Systems",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 2,
+      "title": "Exploring Open-Weight Foundation Models: A Systematic Review from Transformers to Multimodal AI",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11532795/",
+      "authors": "C Tayachi , O Dridi, M Barkaoui…",
+      "year": 2026,
+      "venue": "2026 6th Middle East …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 3,
+      "title": "Data-Centric Alignment of Large Language Models: A Survey of Corpus-Level Safety, Filtering, and Synthetic Data Approaches",
+      "url": "https://om-intelligence.ch/papers/data-centric-alignment-of-llms.pdf",
+      "authors": "O Müller",
+      "year": 2026,
+      "venue": null,
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 4,
+      "title": "Apertus 1.5: From Open Text Models to Open Multimodal Reasoners",
+      "url": "https://arxiv.org/abs/2610.15542",
+      "authors": "P Apertus, Y Xu , Y Turki , V Sabolčec, V Pyatkin …",
+      "year": 2026,
+      "venue": "arXiv preprint arXiv …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 5,
+      "title": "2 OLMo 2 Furious",
+      "url": "https://arxiv.org/abs/2501.00656",
+      "authors": "T OLMo, P Walsh, L Soldaini , D Groeneveld …",
+      "year": 2024,
+      "venue": "arXiv preprint arXiv …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 6,
+      "title": "The End of the Foundation Model Era: Open-Weight Models, Sovereign AI, and Inference as Infrastructure",
+      "url": "https://arxiv.org/abs/2604.06217",
+      "authors": "JJ Grogan",
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2604.06217",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 7,
+      "title": "HEPToolBench 1.2: Testing How Reliably Language Models Can Drive Particle Physics Software",
+      "url": "https://arxiv.org/abs/2608.28232",
+      "authors": "A Singh , SK Vempati",
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2608.28232",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 8,
+      "title": "The common pile v0. 1: An 8tb dataset of public domain and openly licensed text",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/52acc050138d6f40dad6f12f91a4ce22-Abstract-Datasets_and_Benchmarks_Track.html",
+      "authors": "N Kandpal , B Lester , C Raffel…",
+      "year": 2026,
+      "venue": "Advances in …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 9,
+      "title": "Map-neo: Highly capable and transparent bilingual large language model series",
+      "url": "https://arxiv.org/abs/2405.19327",
+      "authors": "G Zhang , S Qu , J Liu , C Zhang , C Lin , CL Yu …",
+      "year": 2024,
+      "venue": "arXiv preprint arXiv …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 10,
+      "title": "Llemma: An open language model for mathematics",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/b225f5c7cd13615e9558c3931fa4e66f-Abstract-Conference.html",
+      "authors": "Z Azerbayev , H Schoelkopf , K Paster …",
+      "year": 2024,
+      "venue": "International …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 11,
+      "title": "Flexolmo: Open language models for flexible data use",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/f2621bfa8b39cd3c5a361273aa7ec4db-Abstract-Conference.html",
+      "authors": "W Shi , A Bhagia , K Farhat …",
+      "year": 2026,
+      "venue": "Advances in …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 12,
+      "title": "Privacy-ensuring open-weights large language models are competitive with closed-weights GPT-4o in extracting chest radiography findings from free-text reports",
+      "url": "https://pubs.rsna.org/doi/abs/10.1148/radiol.240895",
+      "authors": "S Nowak , B Wulff, YC Layer, M Theis , A Isaak , B Salam…",
+      "year": 2025,
+      "venue": "Radiology",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 13,
+      "title": "Datacomp-lm: In search of the next generation of training sets for language models",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/19e4ea30dded58259665db375885e412-Abstract-Datasets_and_Benchmarks_Track.html",
+      "authors": "J Li, A Fang , G Smyrnis , M Ivgi …",
+      "year": 2024,
+      "venue": "Advances in …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 14,
+      "title": "Olmoe: Open mixture-of-experts language models",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/9b224ace8963c9385ad5e2b5c9039b97-Abstract-Conference.html",
+      "authors": "N Muennighoff , L Soldaini , D Groeneveld …",
+      "year": 2025,
+      "venue": "International …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 15,
+      "title": "Deep ignorance: Filtering pretraining data builds tamper-resistant safeguards into open-weight llms",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/3bf80b34f731313b8292f4578e820c90-Abstract-Conference.html",
+      "authors": "K O'Brien , S Casper , Q Anthony …",
+      "year": 2026,
+      "venue": "International …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 16,
+      "title": "Open-Weight AI Models May Increase Biological Misuse Risks",
+      "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA5100/RRA5112-1/RAND_RRA5112-1.pdf",
+      "authors": "S DEV , CO BARKAN, A HAKIM, B HOLLISTER, J LEE …",
+      "year": 2026,
+      "venue": null,
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 17,
+      "title": "Selecting Language Models for Social Science: Start Small, Start Open, and Validate",
+      "url": "https://arxiv.org/abs/2601.10926",
+      "authors": "DS Stoltz , MA Taylor , S Kumar",
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2601.10926",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 18,
+      "title": "Who Uses Open-Weight Models? China and the Shifting Geography of AI in Science",
+      "url": "https://arxiv.org/abs/2608.11090",
+      "authors": "ZO Dunivin",
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2608.11090",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 19,
+      "title": "Molmo and pixmo: Open weights and open data for state-of-the-art vision-language models",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11092508/",
+      "authors": "M Deitke , C Clark , S Lee , R Tripathi …",
+      "year": 2025,
+      "venue": "2025 IEEE/CVF …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 20,
+      "title": "Exploring the Influence of Synthetic Training Data Diversity on the Behavior of Fine-Tuned Large Language Models",
+      "url": "https://studenttheses.uu.nl/items/3aa4f18d-e408-4339-8a8e-4e67aab975bc",
+      "authors": "M Schaffelder",
+      "year": 2025,
+      "venue": null,
+      "system_relevance": null,
+      "system_explanation": null
+    }
+  ],
+  "notes": "Full 123-character query. latency_s is from the stamp just before focusing Search until domContentLoaded. system_reported_s is domContentLoaded (0.883s). 20 results. No year filter. No clarification."
+}

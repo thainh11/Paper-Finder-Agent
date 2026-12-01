@@ -1,0 +1,240 @@
+{
+  "run_id": "R1-OWN-HARD-04-asta_fast",
+  "condition": "asta_fast",
+  "query_text": "Open-weight language models with more than 100 billion parameters whose pretraining data composition is publicly documented",
+  "started_at": "2026-11-25T09:58:12.415Z",
+  "latency_s": 65.296,
+  "system_reported_s": 53,
+  "account": "asta-signed-in",
+  "share_url": "https://asta.allen.ai/chat/00000000-0000-4000-8000-309d26b5bd15",
+  "raw_capture": [
+    "runs/raw/R1-OWN-HARD-04-asta_fast.html"
+  ],
+  "system_messages": [
+    "The only open-weight language model with more than 100 billion parameters and fully documented pretraining data composition is BLOOM (176B parameters), as described in . Other models like LLaMA-3, TigerBot, and WuDaoCorpora are highly relevant but may not meet all criteria (e.g., partial data documentation or ambiguous openness of weights). For a more exhaustive or up-to-date list, consider switching to Deep search."
+  ],
+  "trace": [
+    "Analyzing fine-grained user intent",
+    "Interpreted intent: Look for a set of papers",
+    "Content criteria: Search for \"open-weight language models with more than 100 billion parameters whose pretraining data composition is publicly documented\"",
+    "To be considered relevant, the paper's content must satisfy: Open-weight language models",
+    ": Papers that present or describe language models that are distributed with open access to their model weights.",
+    "Model size exceeding 100 billion parameters",
+    ": Papers that explicitly detail language models with more than 100 billion parameters in their architecture.",
+    "Public documentation of pretraining data composition",
+    ": Papers that provide public and detailed descriptions of the composition of the data used to pretrain the model.",
+    "Running a quick search",
+    "Running keyword and semantic searches for \"open-weight language models with more than 100 billion parameters whose pretraining data composition is publicly documented\"",
+    "Following citations that were mentioned in relevant passages",
+    "Reranking candidate documents",
+    "Assessing relevance of retrieved papers",
+    "Found 6 relevant papers.",
+    "Found 1 perfectly relevant papers.",
+    "Sorting and ranking papers",
+    "Finalizing search stage"
+  ],
+  "clarification_reply": null,
+  "results": [
+    {
+      "rank": 1,
+      "title": "Extending the Pre-Training of BLOOM for Improved Support of Traditional Chinese: Models, Methods and Results",
+      "url": "https://api.semanticscholar.org/CorpusId:257405380",
+      "authors": "Philipp Ennen, Po-Chun Hsu, Chan-Jan Hsu, +5 authors, Wei-Yun Ma",
+      "year": 2023,
+      "venue": "arXiv.org",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Uses open BLOOM weights, builds on a 176B-parameter model, and describes added pretraining data domains and language mix in detail."
+    },
+    {
+      "rank": 2,
+      "title": "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
+      "url": "https://api.semanticscholar.org/CorpusId:270711474",
+      "authors": "Guilherme Penedo, Hynek Kydlícek, Loubna Ben Allal, +4 authors, Thomas Wolf",
+      "year": 2024,
+      "venue": "Neural Information Processing Systems",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 3,
+      "title": "Parameter-efficient fine-tuning in large language models: a survey of methodologies",
+      "url": "https://api.semanticscholar.org/CorpusId:278312811",
+      "authors": "Lu-Ping Wang, Sheng Chen, Linnan Jiang, +3 authors, Fei Yang",
+      "year": 2024,
+      "venue": "Artificial Intelligence Review",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 4,
+      "title": "On the Tool Manipulation Capability of Open-source Large Language Models",
+      "url": "https://api.semanticscholar.org/CorpusId:258947425",
+      "authors": "Qiantong Xu, Fenglu Hong, B. Li, +2 authors, Jian Zhang",
+      "year": 2023,
+      "venue": "arXiv.org",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 5,
+      "title": "WuDaoCorpora: A super large-scale Chinese corpora for pre-training language models",
+      "url": "https://api.semanticscholar.org/CorpusId:236712622",
+      "authors": "Sha Yuan, Hanyu Zhao, Zheng-Xiao Du, +5 authors, Jie Tang",
+      "year": 2021,
+      "venue": "AI Open",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 6,
+      "title": "TigerBot: An Open Multilingual Multitask LLM",
+      "url": "https://api.semanticscholar.org/CorpusId:266209771",
+      "authors": "Ye Chen, Wei Cai, Liangming Wu, +2 authors, Cong Fu",
+      "year": 2023,
+      "venue": "arXiv.org",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 7,
+      "title": "Approximating Language Model Training Data from Weights",
+      "url": "https://api.semanticscholar.org/CorpusId:279447721",
+      "authors": "J. X. Morris, J. Yin, Woojeong Kim, +1 authors, Alexander M. Rush",
+      "year": 2025,
+      "venue": "arXiv.org",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 8,
+      "title": "Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling",
+      "url": "https://api.semanticscholar.org/CorpusId:257921893",
+      "authors": "Stella Biderman, Hailey Schoelkopf, Quentin Anthony, +9 authors, Oskar van der Wal",
+      "year": 2023,
+      "venue": "International Conference on Machine Learning",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Releases open models and training artifacts, with public documentation of the training data; the largest model is 12B parameters, far below 100B."
+    },
+    {
+      "rank": 9,
+      "title": "OLMoE: Open Mixture-of-Experts Language Models",
+      "url": "https://api.semanticscholar.org/CorpusId:272366674",
+      "authors": "Niklas Muennighoff, Luca Soldaini, Dirk Groeneveld, +20 authors, Hanna Hajishirzi",
+      "year": 2024,
+      "venue": "arXiv.org",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Uses open model weights and publicly releases training data details/logs; the model is 7B parameters, not over 100B."
+    },
+    {
+      "rank": 10,
+      "title": "OpenCoder: The Open Cookbook for Top-Tier Code Large Language Models",
+      "url": "https://api.semanticscholar.org/CorpusId:273877989",
+      "authors": "Siming Huang, Tian-Hao Cheng, Jason Klein Liu, +22 authors, Zi-Li Wang",
+      "year": 2024,
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Releases model weights and a detailed pretraining dataset description, including RefineCode’s scale, language coverage, and data sources."
+    },
+    {
+      "rank": 11,
+      "title": "Skywork: A More Open Bilingual Foundation Model",
+      "url": "https://api.semanticscholar.org/CorpusId:264802115",
+      "authors": "Tian-Wen Wei, Liang Zhao, Li-Chang Zhang, +26 authors, Yahui Zhou",
+      "year": 2023,
+      "venue": "arXiv.org",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Releases Skywork-13B checkpoints and documents training data composition; the model is 13B, not over 100B."
+    },
+    {
+      "rank": 12,
+      "title": "OpenELM: An Efficient Language Model Family with Open Training and Inference Framework",
+      "url": "https://api.semanticscholar.org/CorpusId:269302585",
+      "authors": "Sachin Mehta, Mohammad Hossein Sekhavat, Qingqing Cao, +7 authors, Mohammad Rastegari",
+      "year": 2024,
+      "venue": "arXiv.org",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Releases open model weights and training resources, and documents pretraining on publicly available datasets with configurations and logs; the model is around one billion parameters, not over 100B."
+    },
+    {
+      "rank": 13,
+      "title": "Aya Model: An Instruction Finetuned Open-Access Multilingual Language Model",
+      "url": "https://api.semanticscholar.org/CorpusId:267627803",
+      "authors": "A. Ustun, Viraat Aryabumi, Zheng-Xin Yong, +13 authors, Sara Hooker",
+      "year": 2024,
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Open-sources the Aya model and datasets, and documents pretraining on mC4 with 101-language coverage; the model itself is 13B, not over 100B."
+    },
+    {
+      "rank": 14,
+      "title": "Latxa: An Open Language Model and Evaluation Suite for Basque",
+      "url": "https://api.semanticscholar.org/CorpusId:268793892",
+      "authors": "Julen Etxaniz, Oscar Sainz, Naiara Pérez, +5 authors, Aitor Soroa",
+      "year": 2024,
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Uses open-licensed Latxa model weights and publicly releases the pretraining corpora; models range up to 70B, below the 100B threshold."
+    },
+    {
+      "rank": 15,
+      "title": "GLM-130B: An Open Bilingual Pre-trained Model",
+      "url": "https://api.semanticscholar.org/CorpusId:252715691",
+      "authors": "Ao-Han Zeng, Xiao Liu, Zheng-Xiao Du, +15 authors, Jie Tang",
+      "year": 2022,
+      "venue": "International Conference on Learning Representations",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Uses publicly accessible weights for an open bilingual 130B-parameter model; the paper matches the >100B scale criterion, but the provided text does not document pretraining data composition."
+    },
+    {
+      "rank": 16,
+      "title": "SoTaNa: The Open-Source Software Development Assistant",
+      "url": "https://api.semanticscholar.org/CorpusId:261214379",
+      "authors": "En-Sheng Shi, Feng-Ji Zhang, Yan-Lin Wang, +5 authors, Hongbin Sun",
+      "year": 2023,
+      "venue": "arXiv.org",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Uses LLaMA as an open-weight foundation model and publicly documents its pretraining data sources; the paper itself does not describe a >100B-parameter model."
+    },
+    {
+      "rank": 17,
+      "title": "Not-Just-Scaling Laws: Towards a Better Understanding of the Downstream Impact of Language Model Design Decisions",
+      "url": "https://api.semanticscholar.org/CorpusId:276812901",
+      "authors": "Emmy Liu, Amanda Bertsch, Lintang Sutawika, +8 authors, Graham Neubig",
+      "year": 2025,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Uses open-weights pretrained models and analyzes documented pretraining data composition across 92 models; does not explicitly focus on >100B-parameter models."
+    },
+    {
+      "rank": 18,
+      "title": "TeleChat: An Open-source Billingual Large Language Model",
+      "url": "https://api.semanticscholar.org/CorpusId:271769796",
+      "authors": "Zi-Han Wang, Yi-Tong Yao, Meng-Xian Li, +2 authors, Shuang-Yong Song",
+      "year": 2024,
+      "venue": "Workshop on Chinese Language Processing",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Releases open-source TeleChat checkpoints and describes a detailed pretraining data cleaning workflow, but the models are only 7B and 12B parameters."
+    },
+    {
+      "rank": 19,
+      "title": "EVA-CLIP-18B: Scaling CLIP to 18 Billion Parameters",
+      "url": "https://api.semanticscholar.org/CorpusId:267499921",
+      "authors": "Quan Sun, Jinsheng Wang, Qiying Yu, +3 authors, Xinlong Wang",
+      "year": 2024,
+      "venue": "arXiv.org",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Makes model weights publicly available and documents pretraining data as LAION-2B and COYO-700M image-text pairs; the model is 18B parameters, below 100B."
+    },
+    {
+      "rank": 20,
+      "title": "PCMind-2.1-Kaiyuan-2B Technical Report",
+      "url": "https://api.semanticscholar.org/CorpusId:283694461",
+      "authors": "Kai-Rong Luo, Zhenbo Sun, Xinyu Shi, +8 authors, Wen-Guang Chen",
+      "year": 2025,
+      "venue": "arXiv.org",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Releases model weights openly and documents pretraining data benchmarking/mixing; the model is 2B parameters, far below 100B."
+    }
+  ],
+  "notes": "Standard search on a new thread (D10). Page lists 65 papers; 50 cards in the DOM; top 20 stored. latency_s is send to the paper-count control. system_reported_s is Researched for. Credits 1,000. No clarification."
+}

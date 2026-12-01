@@ -1,0 +1,7637 @@
+{
+ "097dd4a74e52": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0162",
+  "paper_from": "CAL-POS-implicit-0162",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "5226275f81ab": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0166",
+  "paper_from": "CAL-POS-standard-0166",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "0db87754f0fd": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0180",
+  "paper_from": "CAL-POS-standard-0180",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k6",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "29e062726fa8": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0092",
+  "paper_from": "CAL-POS-standard-0092",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "1b344f379dc3": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0209",
+  "paper_from": "CAL-POS-implicit-0209",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "3d2d2b3eac83": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0042",
+  "paper_from": "CAL-POS-implicit-0042",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "85dbe50c0d36": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0053",
+  "paper_from": "CAL-POS-implicit-0053",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "785047816423": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0193",
+  "paper_from": "CAL-POS-standard-0193",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "f0ad4b55aaff": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0031",
+  "paper_from": "CAL-POS-standard-0031",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k7",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k6",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "0abf783608bb": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0077",
+  "paper_from": "CAL-POS-standard-0077",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "ba9e5c4158af": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0105",
+  "paper_from": "CAL-POS-standard-0105",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k6",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "c67336b7891a": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0090",
+  "paper_from": "CAL-POS-implicit-0090",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "867abc26d466": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0283",
+  "paper_from": "CAL-POS-standard-0283",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k5",
+    "kind": "metadata",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "9745d8c8b6f0": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0116",
+  "paper_from": "CAL-POS-standard-0116",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "89c8b11481af": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0055",
+  "paper_from": "CAL-POS-standard-0055",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "c73e340d05fc": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0293",
+  "paper_from": "CAL-POS-standard-0293",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k6",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "56f504a98072": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0006",
+  "paper_from": "CAL-POS-implicit-0006",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "ea1482092616": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0134",
+  "paper_from": "CAL-POS-implicit-0134",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "3c1925479bf9": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0339",
+  "paper_from": "CAL-POS-standard-0339",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "77123d564464": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0047",
+  "paper_from": "CAL-POS-standard-0047",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "metadata",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "440cd3db7ca9": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0064",
+  "paper_from": "CAL-POS-standard-0064",
+  "criteria": {
+   "c1": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "330cf3b262d9": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0052",
+  "paper_from": "CAL-POS-standard-0052",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k8",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k7",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k6",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "7087f1077006": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0139",
+  "paper_from": "CAL-POS-implicit-0139",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "8289e0f3a8b3": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0245",
+  "paper_from": "CAL-POS-standard-0245",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "1a116b1c9bcd": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0203",
+  "paper_from": "CAL-POS-standard-0203",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "3e2ab9581136": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0145",
+  "paper_from": "CAL-POS-implicit-0145",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "57675c6d532b": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0119",
+  "paper_from": "CAL-POS-standard-0119",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "995326e8e656": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0334",
+  "paper_from": "CAL-POS-standard-0334",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k6",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "a9fea3cf94f1": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0075",
+  "paper_from": "CAL-POS-implicit-0075",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "a4e809a032ad": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0070",
+  "paper_from": "CAL-POS-implicit-0070",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "ba2d33f3397b": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0188",
+  "paper_from": "CAL-POS-implicit-0188",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "f9399f5d6347": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0034",
+  "paper_from": "CAL-POS-implicit-0034",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "d31a32ca3d31": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0085",
+  "paper_from": "CAL-POS-implicit-0085",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "68b5f33d7155": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0058",
+  "paper_from": "CAL-POS-implicit-0058",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "230a6819011a": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0049",
+  "paper_from": "CAL-POS-standard-0049",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "a0d571e121dc": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0207",
+  "paper_from": "CAL-POS-implicit-0207",
+  "criteria": {
+   "c1": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "d5acc2ff4430": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0181",
+  "paper_from": "CAL-POS-implicit-0181",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "e88c167991f2": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0187",
+  "paper_from": "CAL-POS-implicit-0187",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "cf821be02cc8": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0274",
+  "paper_from": "CAL-POS-standard-0274",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k11",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "eb2005ca798e": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0321",
+  "paper_from": "CAL-POS-standard-0321",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k6",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k7",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "df5f97ef0ad1": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0311",
+  "paper_from": "CAL-POS-standard-0311",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "fc2391d3a926": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0132",
+  "paper_from": "CAL-POS-standard-0132",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "e6fb74ce1233": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0057",
+  "paper_from": "CAL-POS-standard-0057",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "642af938b2d1": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0342",
+  "paper_from": "CAL-POS-standard-0342",
+  "criteria": {
+   "c1": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "18840e9eb713": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0060",
+  "paper_from": "CAL-POS-implicit-0060",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "013e534ad51c": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0163",
+  "paper_from": "CAL-POS-implicit-0163",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "905bd55d8448": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0232",
+  "paper_from": "CAL-POS-standard-0232",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k11",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k6",
+    "kind": "content",
+    "injected": false
+   },
+   "c9": {
+    "orig": "k9",
+    "kind": "figural",
+    "injected": false
+   },
+   "c10": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c11": {
+    "orig": "k10",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "9562381cf468": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0279",
+  "paper_from": "CAL-POS-standard-0279",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k6",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "7d16923fed7b": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0016",
+  "paper_from": "CAL-POS-standard-0016",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "37e554cece23": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0088",
+  "paper_from": "CAL-POS-implicit-0088",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "d4117b1a0957": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0136",
+  "paper_from": "CAL-POS-implicit-0136",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "1cbbf684a08e": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0171",
+  "paper_from": "CAL-POS-implicit-0171",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "e7a1cf4f96a5": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0215",
+  "paper_from": "CAL-POS-implicit-0215",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "33a17f192f52": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0312",
+  "paper_from": "CAL-POS-standard-0312",
+  "criteria": {
+   "c1": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k9",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k8",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "c4de03de5286": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0194",
+  "paper_from": "CAL-POS-standard-0194",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "metadata",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "d6705be2df98": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0196",
+  "paper_from": "CAL-POS-standard-0196",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k6",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "858c25992780": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0115",
+  "paper_from": "CAL-POS-implicit-0115",
+  "criteria": {
+   "c1": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "dfbb63d38e73": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0178",
+  "paper_from": "CAL-POS-standard-0178",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "4e7ce98dfa3b": {
+  "label": "positive",
+  "query_from": "CAL-POS-implicit-0072",
+  "paper_from": "CAL-POS-implicit-0072",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "b999b4e18740": {
+  "label": "positive",
+  "query_from": "CAL-POS-standard-0036",
+  "paper_from": "CAL-POS-standard-0036",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "acac89d550c0": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0065",
+  "paper_from": "CAL-NEG-unmet-0065",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c6": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "5e838115f009": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0135",
+  "paper_from": "CAL-NEG-unmet-0135",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "eac1f5cf0919": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0063",
+  "paper_from": "CAL-NEG-unmet-0063",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "d21c604ef3c3": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0224",
+  "paper_from": "CAL-NEG-unmet-0224",
+  "criteria": {
+   "c1": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   }
+  },
+  "has_fulltext": true
+ },
+ "a720937d2a91": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0276",
+  "paper_from": "CAL-NEG-unmet-0276",
+  "criteria": {
+   "c1": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k9",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c8": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c9": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c10": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "025736408836": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0124",
+  "paper_from": "CAL-NEG-unmet-0124",
+  "criteria": {
+   "c1": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "3ca4fe4948a8": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0177",
+  "paper_from": "CAL-NEG-unmet-0177",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k6",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c7": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "ac0fc8339479": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0084",
+  "paper_from": "CAL-NEG-unmet-0084",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "ddafd20273a4": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0153",
+  "paper_from": "CAL-NEG-unmet-0153",
+  "criteria": {
+   "c1": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "488bb98519a6": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0131",
+  "paper_from": "CAL-NEG-unmet-0131",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "4cdf04c88cbe": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0271",
+  "paper_from": "CAL-NEG-unmet-0271",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c6": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "73636d9a032b": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0174",
+  "paper_from": "CAL-NEG-unmet-0174",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "d30e1717b048": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0211",
+  "paper_from": "CAL-NEG-unmet-0211",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c8": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "d645927b775f": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0096",
+  "paper_from": "CAL-NEG-unmet-0096",
+  "criteria": {
+   "c1": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c9": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "e0f327e7717d": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0282",
+  "paper_from": "CAL-NEG-unmet-0282",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "3a9174042242": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0228",
+  "paper_from": "CAL-NEG-unmet-0228",
+  "criteria": {
+   "c1": {
+    "orig": "k9",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c9": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c10": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   }
+  },
+  "has_fulltext": true
+ },
+ "bba516ba1dfc": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0161",
+  "paper_from": "CAL-NEG-unmet-0161",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c6": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "447e67ba9ae8": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0109",
+  "paper_from": "CAL-NEG-unmet-0109",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   }
+  },
+  "has_fulltext": true
+ },
+ "a06633566aa3": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0010",
+  "paper_from": "CAL-NEG-unmet-0010",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c3": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "6536f10d242a": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0116",
+  "paper_from": "CAL-NEG-unmet-0116",
+  "criteria": {
+   "c1": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "1b6079e2d18a": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0023",
+  "paper_from": "CAL-NEG-unmet-0023",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c5": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "43c41ac59e57": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0260",
+  "paper_from": "CAL-NEG-unmet-0260",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "afdd3597105c": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0037",
+  "paper_from": "CAL-NEG-unmet-0037",
+  "criteria": {
+   "c1": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   }
+  },
+  "has_fulltext": true
+ },
+ "2c9c008f1d8f": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0049",
+  "paper_from": "CAL-NEG-unmet-0049",
+  "criteria": {
+   "c1": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c4": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "8af7956cf614": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0031",
+  "paper_from": "CAL-NEG-unmet-0031",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "dd6dc6ae7f36": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0016",
+  "paper_from": "CAL-NEG-unmet-0016",
+  "criteria": {
+   "c1": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "04f7bc67496c": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0206",
+  "paper_from": "CAL-NEG-unmet-0206",
+  "criteria": {
+   "c1": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "8584ff67fd40": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0242",
+  "paper_from": "CAL-NEG-unmet-0242",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   }
+  },
+  "has_fulltext": true
+ },
+ "b7995079446e": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0122",
+  "paper_from": "CAL-NEG-unmet-0122",
+  "criteria": {
+   "c1": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c7": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "c2a86f79300b": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0105",
+  "paper_from": "CAL-NEG-unmet-0105",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "740018751fb1": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0254",
+  "paper_from": "CAL-NEG-unmet-0254",
+  "criteria": {
+   "c1": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "5fd5955d9175": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0103",
+  "paper_from": "CAL-NEG-unmet-0103",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "3f4c4462743f": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0130",
+  "paper_from": "CAL-NEG-unmet-0130",
+  "criteria": {
+   "c1": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   }
+  },
+  "has_fulltext": true
+ },
+ "a64cf7ba6554": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0210",
+  "paper_from": "CAL-NEG-unmet-0210",
+  "criteria": {
+   "c1": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c8": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "6552d778a166": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0175",
+  "paper_from": "CAL-NEG-unmet-0175",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   }
+  },
+  "has_fulltext": true
+ },
+ "a7d618ff6413": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0136",
+  "paper_from": "CAL-NEG-unmet-0136",
+  "criteria": {
+   "c1": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "32466d16544e": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0160",
+  "paper_from": "CAL-NEG-unmet-0160",
+  "criteria": {
+   "c1": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "fe5e9d2a5d96": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0142",
+  "paper_from": "CAL-NEG-unmet-0142",
+  "criteria": {
+   "c1": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "e6c619da0693": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0012",
+  "paper_from": "CAL-NEG-unmet-0012",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "e14ef45da993": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0166",
+  "paper_from": "CAL-NEG-unmet-0166",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   }
+  },
+  "has_fulltext": true
+ },
+ "9abb5335d4a1": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0173",
+  "paper_from": "CAL-NEG-unmet-0173",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "7684d1ca6936": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0185",
+  "paper_from": "CAL-NEG-unmet-0185",
+  "criteria": {
+   "c1": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c6": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "9ef88f334587": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0111",
+  "paper_from": "CAL-NEG-unmet-0111",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   }
+  },
+  "has_fulltext": true
+ },
+ "9a2fc7365fd1": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0169",
+  "paper_from": "CAL-NEG-unmet-0169",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c6": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "52b887121c23": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0238",
+  "paper_from": "CAL-NEG-unmet-0238",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   }
+  },
+  "has_fulltext": true
+ },
+ "030dce60d2fd": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0077",
+  "paper_from": "CAL-NEG-unmet-0077",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c3": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "7cc906a0d9e5": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0290",
+  "paper_from": "CAL-NEG-unmet-0290",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c6": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c9": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "d174c10f02b5": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0188",
+  "paper_from": "CAL-NEG-unmet-0188",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   }
+  },
+  "has_fulltext": true
+ },
+ "09757bafe22a": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0199",
+  "paper_from": "CAL-NEG-unmet-0199",
+  "criteria": {
+   "c1": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c9": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "a7b0cbab29fc": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0296",
+  "paper_from": "CAL-NEG-unmet-0296",
+  "criteria": {
+   "c1": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c9": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "492a528b1f6c": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0214",
+  "paper_from": "CAL-NEG-unmet-0214",
+  "criteria": {
+   "c1": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "86ef6359d2d3": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0263",
+  "paper_from": "CAL-NEG-unmet-0263",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c6": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "c43a8d319f9c": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0043",
+  "paper_from": "CAL-NEG-unmet-0043",
+  "criteria": {
+   "c1": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c7": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "8a143fc416b3": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0164",
+  "paper_from": "CAL-NEG-unmet-0164",
+  "criteria": {
+   "c1": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "313411c88c9f": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0066",
+  "paper_from": "CAL-NEG-unmet-0066",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "f57cde1ecdeb": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0062",
+  "paper_from": "CAL-NEG-unmet-0062",
+  "criteria": {
+   "c1": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "915dfa99e16f": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0097",
+  "paper_from": "CAL-NEG-unmet-0097",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c7": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c9": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "e8ddb7d1d831": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0170",
+  "paper_from": "CAL-NEG-unmet-0170",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c5": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "36f46eea3ac3": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0265",
+  "paper_from": "CAL-NEG-unmet-0265",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c4": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "32172452048a": {
+  "label": "near_miss",
+  "query_from": "CAL-NEG-unmet-0264",
+  "paper_from": "CAL-NEG-unmet-0264",
+  "criteria": {
+   "c1": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k_inj",
+    "kind": "content",
+    "injected": true
+   },
+   "c5": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "b819f26b0c16": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0162",
+  "paper_from": "CAL-POS-implicit-0171",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "e5264706db8e": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0166",
+  "paper_from": "CAL-POS-standard-0312",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "92c1800b9da1": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0180",
+  "paper_from": "CAL-POS-standard-0092",
+  "criteria": {
+   "c1": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k6",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "017f65f2e1b7": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0180",
+  "paper_from": "CAL-POS-implicit-0053",
+  "criteria": {
+   "c1": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k6",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "d40a441e63a9": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0180",
+  "paper_from": "CAL-POS-standard-0178",
+  "criteria": {
+   "c1": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k6",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "c4d2af71ee77": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0092",
+  "paper_from": "CAL-POS-standard-0339",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "26834f63571d": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0092",
+  "paper_from": "CAL-POS-standard-0052",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "a9db20440a8c": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0092",
+  "paper_from": "CAL-POS-implicit-0188",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "45a283b6e44e": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0209",
+  "paper_from": "CAL-POS-standard-0055",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "2d971e8a3351": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0053",
+  "paper_from": "CAL-POS-standard-0092",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "0e3485081a55": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0053",
+  "paper_from": "CAL-POS-standard-0334",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "c97bc92e2ce7": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0193",
+  "paper_from": "CAL-POS-implicit-0060",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "32b4ecbd3918": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0193",
+  "paper_from": "CAL-POS-implicit-0115",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "3077550f56b7": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0031",
+  "paper_from": "CAL-POS-implicit-0215",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k6",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k2",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k7",
+    "kind": "metadata",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "1e0439643e75": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0105",
+  "paper_from": "CAL-POS-implicit-0163",
+  "criteria": {
+   "c1": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k6",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "8b882d4d3605": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0090",
+  "paper_from": "CAL-POS-standard-0166",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "b8c56a0b7696": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0090",
+  "paper_from": "CAL-POS-implicit-0215",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "ecaf182b401b": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0283",
+  "paper_from": "CAL-POS-standard-0311",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k5",
+    "kind": "metadata",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "bf709b3d6bc3": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0116",
+  "paper_from": "CAL-POS-standard-0342",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "7efb18ef0a5b": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0116",
+  "paper_from": "CAL-POS-implicit-0171",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "37d945aa412a": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0055",
+  "paper_from": "CAL-POS-implicit-0134",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "241b5089b0da": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0293",
+  "paper_from": "CAL-POS-standard-0283",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k6",
+    "kind": "metadata",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "3b70e6651dd8": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0293",
+  "paper_from": "CAL-POS-standard-0052",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k6",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "a6a121ea7a9a": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0006",
+  "paper_from": "CAL-POS-standard-0342",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "a9b4b57990b4": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0339",
+  "paper_from": "CAL-POS-implicit-0006",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "93d99e1e3d30": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0047",
+  "paper_from": "CAL-POS-standard-0031",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "2c470c7c7df6": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0047",
+  "paper_from": "CAL-POS-implicit-0134",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "da20839582d6": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0047",
+  "paper_from": "CAL-POS-standard-0132",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "metadata",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "b1298cad266f": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0064",
+  "paper_from": "CAL-POS-standard-0031",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "5697ecb4afc8": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0064",
+  "paper_from": "CAL-POS-standard-0052",
+  "criteria": {
+   "c1": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "a0d1ae16a91d": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0064",
+  "paper_from": "CAL-POS-implicit-0070",
+  "criteria": {
+   "c1": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "144bc91f5383": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0064",
+  "paper_from": "CAL-POS-implicit-0085",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "b18655c85165": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0064",
+  "paper_from": "CAL-POS-implicit-0171",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "e46e118678b9": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0052",
+  "paper_from": "CAL-POS-standard-0166",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k7",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k6",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k8",
+    "kind": "metadata",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "fb87f3e298ab": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0052",
+  "paper_from": "CAL-POS-standard-0283",
+  "criteria": {
+   "c1": {
+    "orig": "k6",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k8",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k7",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "8a6cf3248b39": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0052",
+  "paper_from": "CAL-POS-implicit-0006",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k7",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k6",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k8",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "8065d038300f": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0052",
+  "paper_from": "CAL-POS-implicit-0070",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k6",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k8",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k7",
+    "kind": "metadata",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "c20a61d167c2": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0203",
+  "paper_from": "CAL-POS-standard-0279",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k5",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "19698f0a880d": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0203",
+  "paper_from": "CAL-POS-implicit-0171",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k5",
+    "kind": "metadata",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "f8345684a1ad": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0145",
+  "paper_from": "CAL-POS-implicit-0090",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "fe318416f47a": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0145",
+  "paper_from": "CAL-POS-standard-0055",
+  "criteria": {
+   "c1": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "a77aeb2f198d": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0145",
+  "paper_from": "CAL-POS-implicit-0070",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "e2a794a59068": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0119",
+  "paper_from": "CAL-POS-implicit-0145",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "ab36f83cf5ff": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0334",
+  "paper_from": "CAL-POS-implicit-0058",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k6",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "46df63fb7558": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0334",
+  "paper_from": "CAL-POS-standard-0196",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k6",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "a5a5776ecebe": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0070",
+  "paper_from": "CAL-POS-standard-0311",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "9ae9e962935b": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0188",
+  "paper_from": "CAL-POS-implicit-0075",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "7815a542ae35": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0034",
+  "paper_from": "CAL-POS-standard-0105",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "bd97083aa095": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0034",
+  "paper_from": "CAL-POS-standard-0283",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "f7f3a330ad4f": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0034",
+  "paper_from": "CAL-POS-standard-0342",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "38e54b74d3a9": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0058",
+  "paper_from": "CAL-POS-implicit-0006",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "f30549840fd0": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0058",
+  "paper_from": "CAL-POS-standard-0052",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "1c268aee9cdc": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0058",
+  "paper_from": "CAL-POS-standard-0245",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "9bc85681d7ad": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0049",
+  "paper_from": "CAL-POS-standard-0334",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "029f5a0d2291": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0049",
+  "paper_from": "CAL-POS-implicit-0085",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "25909fb1d90a": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0049",
+  "paper_from": "CAL-POS-standard-0194",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "2895553b4ddc": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0207",
+  "paper_from": "CAL-POS-implicit-0042",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "b25d7553ab8d": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0207",
+  "paper_from": "CAL-POS-standard-0245",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "447dd0060be5": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0207",
+  "paper_from": "CAL-POS-implicit-0060",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "7159f90af7ef": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0187",
+  "paper_from": "CAL-POS-standard-0193",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "52c2c83e034d": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0187",
+  "paper_from": "CAL-POS-implicit-0181",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "439aed02b925": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0274",
+  "paper_from": "CAL-POS-standard-0077",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k11",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "b2ee836e1293": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0321",
+  "paper_from": "CAL-POS-standard-0166",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k6",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k7",
+    "kind": "metadata",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "460df84ffbff": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0311",
+  "paper_from": "CAL-POS-implicit-0085",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "87fc7f2cef69": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0132",
+  "paper_from": "CAL-POS-implicit-0209",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "9596d7ec3a28": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0132",
+  "paper_from": "CAL-POS-implicit-0134",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "5234437d2800": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0132",
+  "paper_from": "CAL-POS-implicit-0115",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "c2584e587b95": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0057",
+  "paper_from": "CAL-POS-standard-0293",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "75305aee33d9": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0057",
+  "paper_from": "CAL-POS-standard-0047",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "cda1a6caf505": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0057",
+  "paper_from": "CAL-POS-standard-0064",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "5a0ecac6c9e5": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0342",
+  "paper_from": "CAL-POS-implicit-0145",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "3c4015af2eac": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0342",
+  "paper_from": "CAL-POS-standard-0311",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "21d8608f05bc": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0342",
+  "paper_from": "CAL-POS-implicit-0171",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "6cf457d86e12": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0060",
+  "paper_from": "CAL-POS-implicit-0042",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "1df27b10837e": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0060",
+  "paper_from": "CAL-POS-standard-0311",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "fb0bb7cf34be": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0060",
+  "paper_from": "CAL-POS-implicit-0072",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "514282e67a10": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0163",
+  "paper_from": "CAL-POS-standard-0119",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "63d06c241fb6": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0232",
+  "paper_from": "CAL-POS-standard-0180",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k9",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k6",
+    "kind": "content",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c9": {
+    "orig": "k10",
+    "kind": "figural",
+    "injected": false
+   },
+   "c10": {
+    "orig": "k11",
+    "kind": "figural",
+    "injected": false
+   },
+   "c11": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "7b68b4c668ab": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0232",
+  "paper_from": "CAL-POS-standard-0092",
+  "criteria": {
+   "c1": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k9",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k6",
+    "kind": "content",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k10",
+    "kind": "figural",
+    "injected": false
+   },
+   "c9": {
+    "orig": "k11",
+    "kind": "figural",
+    "injected": false
+   },
+   "c10": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c11": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "394f71c70c4e": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0232",
+  "paper_from": "CAL-POS-standard-0193",
+  "criteria": {
+   "c1": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k9",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k11",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k6",
+    "kind": "content",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c9": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c10": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c11": {
+    "orig": "k10",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "994d33cdbe72": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0232",
+  "paper_from": "CAL-POS-implicit-0090",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k6",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k10",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k9",
+    "kind": "figural",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k11",
+    "kind": "figural",
+    "injected": false
+   },
+   "c9": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c10": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c11": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "3a186e14699f": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0232",
+  "paper_from": "CAL-POS-implicit-0188",
+  "criteria": {
+   "c1": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k9",
+    "kind": "figural",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k6",
+    "kind": "content",
+    "injected": false
+   },
+   "c9": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c10": {
+    "orig": "k10",
+    "kind": "figural",
+    "injected": false
+   },
+   "c11": {
+    "orig": "k11",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "ac9da3a16cb6": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0232",
+  "paper_from": "CAL-POS-standard-0311",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k8",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k10",
+    "kind": "figural",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k11",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k9",
+    "kind": "figural",
+    "injected": false
+   },
+   "c8": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c9": {
+    "orig": "k6",
+    "kind": "content",
+    "injected": false
+   },
+   "c10": {
+    "orig": "k7",
+    "kind": "figural",
+    "injected": false
+   },
+   "c11": {
+    "orig": "k5",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "da5de927133a": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0016",
+  "paper_from": "CAL-POS-implicit-0134",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "50d89fa8775e": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0016",
+  "paper_from": "CAL-POS-standard-0049",
+  "criteria": {
+   "c1": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "36c43a321827": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0016",
+  "paper_from": "CAL-POS-implicit-0181",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "b0a279f23fad": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0136",
+  "paper_from": "CAL-POS-standard-0274",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "6110ffeaedd4": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0136",
+  "paper_from": "CAL-POS-implicit-0163",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "d2e94d7fd8fa": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0171",
+  "paper_from": "CAL-POS-implicit-0139",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "d996b20d436f": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0215",
+  "paper_from": "CAL-POS-standard-0119",
+  "criteria": {
+   "c1": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "dcc4bfa48d92": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0215",
+  "paper_from": "CAL-POS-standard-0196",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "ebd16aba5dce": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0312",
+  "paper_from": "CAL-POS-implicit-0034",
+  "criteria": {
+   "c1": {
+    "orig": "k8",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k9",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "7a90942d013d": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0312",
+  "paper_from": "CAL-POS-standard-0311",
+  "criteria": {
+   "c1": {
+    "orig": "k8",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k9",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "29d29c75ef71": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0312",
+  "paper_from": "CAL-POS-standard-0178",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k8",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k9",
+    "kind": "metadata",
+    "injected": false
+   },
+   "c6": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c7": {
+    "orig": "k3",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "e929d5e3e45f": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0115",
+  "paper_from": "CAL-POS-implicit-0187",
+  "criteria": {
+   "c1": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k6",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "d780475f16fe": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0178",
+  "paper_from": "CAL-POS-standard-0105",
+  "criteria": {
+   "c1": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "cc3b728e2598": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0178",
+  "paper_from": "CAL-POS-implicit-0145",
+  "criteria": {
+   "c1": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "68e11f112286": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0178",
+  "paper_from": "CAL-POS-standard-0132",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k5",
+    "kind": "figural",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c5": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "07301ec3f846": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-implicit-0072",
+  "paper_from": "CAL-POS-standard-0196",
+  "criteria": {
+   "c1": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ },
+ "f8db1ce13899": {
+  "label": "random_negative",
+  "query_from": "CAL-POS-standard-0036",
+  "paper_from": "CAL-POS-implicit-0085",
+  "criteria": {
+   "c1": {
+    "orig": "k3",
+    "kind": "figural",
+    "injected": false
+   },
+   "c2": {
+    "orig": "k1",
+    "kind": "content",
+    "injected": false
+   },
+   "c3": {
+    "orig": "k2",
+    "kind": "content",
+    "injected": false
+   },
+   "c4": {
+    "orig": "k4",
+    "kind": "figural",
+    "injected": false
+   }
+  },
+  "has_fulltext": true
+ }
+}

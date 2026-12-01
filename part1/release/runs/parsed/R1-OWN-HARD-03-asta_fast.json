@@ -1,0 +1,1192 @@
+{
+ "system": "asta",
+ "results": [
+  {
+   "rank": 1,
+   "title": "A Survey on the Fairness of Recommender Systems",
+   "url": "https://api.semanticscholar.org/CorpusId:249461574",
+   "authors": "Yi-Fan Wang, Wei-Zhi Ma, M. Zhang, +1 authors, Shao-Ping Ma",
+   "author_names": [
+    "Yi-Fan Wang",
+    "Wei-Zhi Ma",
+    "M. Zhang",
+    "Shao-Ping Ma"
+   ],
+   "authors_truncated": "+1 authors",
+   "year": 2022,
+   "venue": "ACM Trans. Inf. Syst.",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Surveys non-demographic fairness in recommender systems, including item and market fairness, and reviews datasets, measurements, and fairness methods.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "249461574",
+   "cited_by": 508
+  },
+  {
+   "rank": 2,
+   "title": "Fairness in recommender systems: research landscape and future directions",
+   "url": "https://api.semanticscholar.org/CorpusId:254927017",
+   "authors": "Yashar Deldjoo, D. Jannach, Alejandro Bellogín, +1 authors, Dario Zanzonelli",
+   "author_names": [
+    "Yashar Deldjoo",
+    "D. Jannach",
+    "Alejandro Bellogín",
+    "Dario Zanzonelli"
+   ],
+   "authors_truncated": "+1 authors",
+   "year": 2022,
+   "venue": "User modeling and user-adapted interaction",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Surveys non-demographic fairness in recommender systems, especially popularity bias and provider/item exposure fairness, and reviews metrics plus algorithmic approaches such as re-ranking constraints.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "254927017",
+   "cited_by": 213
+  },
+  {
+   "rank": 3,
+   "title": "User-oriented Fairness in Recommendation",
+   "url": "https://api.semanticscholar.org/CorpusId:233324503",
+   "authors": "Yunqi Li, H. Chen, Zuo-Hui Fu, +1 authors, Yong-Feng Zhang",
+   "author_names": [
+    "Yunqi Li",
+    "H. Chen",
+    "Zuo-Hui Fu",
+    "Yong-Feng Zhang"
+   ],
+   "authors_truncated": "+1 authors",
+   "year": 2021,
+   "venue": "The Web Conference",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses user activity groups to study and mitigate recommendation unfairness, proposing a re-ranking method with metric constraints and evaluating fairness/performance trade-offs.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "233324503",
+   "cited_by": 326
+  },
+  {
+   "rank": 4,
+   "title": "Towards Long-term Fairness in Recommendation",
+   "url": "https://api.semanticscholar.org/CorpusId:231573387",
+   "authors": "Ying-Qiang Ge, Shuchang Liu, Ruo-Yuan Gao, +7 authors, Yongfeng Zhang",
+   "author_names": [
+    "Ying-Qiang Ge",
+    "Shuchang Liu",
+    "Ruo-Yuan Gao",
+    "Yongfeng Zhang"
+   ],
+   "authors_truncated": "+7 authors",
+   "year": 2021,
+   "venue": "Web Search and Data Mining",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses dynamic fairness learning to keep item exposure fair across popularity groups over time, with a fairness-constrained reinforcement learning approach.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "231573387",
+   "cited_by": 268
+  },
+  {
+   "rank": 5,
+   "title": "Towards Personalized Fairness based on Causal Notion",
+   "url": "https://api.semanticscholar.org/CorpusId:234790153",
+   "authors": "Yunqi Li, Hanxiong Chen, Shu-Yuan Xu, +1 authors, Yong-Feng Zhang",
+   "author_names": [
+    "Yunqi Li",
+    "Hanxiong Chen",
+    "Shu-Yuan Xu",
+    "Yong-Feng Zhang"
+   ],
+   "authors_truncated": "+1 authors",
+   "year": 2021,
+   "venue": "Annual International ACM SIGIR Conference on Research and Development in Information Retrieval",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses adversary learning to produce counterfactually fair recommendations with personalized fairness demands, focusing on non-demographic fairness rather than protected attributes.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "234790153",
+   "cited_by": 189
+  },
+  {
+   "rank": 6,
+   "title": "TFROM: A Two-sided Fairness-Aware Recommendation Model for Both Customers and Providers",
+   "url": "https://api.semanticscholar.org/CorpusId:233296725",
+   "authors": "Yao Wu, Jian Cao, Guan-Dong Xu, Yu-Dong Tan",
+   "author_names": [
+    "Yao Wu",
+    "Jian Cao",
+    "Guan-Dong Xu",
+    "Yu-Dong Tan"
+   ],
+   "authors_truncated": null,
+   "year": 2021,
+   "venue": "Annual International ACM SIGIR Conference on Research and Development in Information Retrieval",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses TFROM to balance customer recommendation quality with provider exposure fairness, evaluating a two-sided fairness-aware model on real-world datasets.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "233296725",
+   "cited_by": 137
+  },
+  {
+   "rank": 7,
+   "title": "Fairness-Aware Explainable Recommendation over Knowledge Graphs",
+   "url": "https://api.semanticscholar.org/CorpusId:219260017",
+   "authors": "Zuo-Hui Fu, Yikun Xian, Ruo-Yuan Gao, +7 authors, Gerard de Melo",
+   "author_names": [
+    "Zuo-Hui Fu",
+    "Yikun Xian",
+    "Ruo-Yuan Gao",
+    "Gerard de Melo"
+   ],
+   "authors_truncated": "+7 authors",
+   "year": 2020,
+   "venue": "Annual International ACM SIGIR Conference on Research and Development in Information Retrieval",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses activity-level user groups and heuristic re-ranking to reduce recommendation performance disparity and explanation bias, rather than demographic fairness.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "219260017",
+   "cited_by": 255
+  },
+  {
+   "rank": 8,
+   "title": "The Connection Between Popularity Bias, Calibration, and Fairness in Recommendation",
+   "url": "https://api.semanticscholar.org/CorpusId:221246043",
+   "authors": "Himan Abdollahpouri, Masoud Mansoury, R. Burke, B. Mobasher",
+   "author_names": [
+    "Himan Abdollahpouri",
+    "Masoud Mansoury",
+    "R. Burke",
+    "B. Mobasher"
+   ],
+   "authors_truncated": null,
+   "year": 2020,
+   "venue": "ACM Conference on Recommender Systems",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses miscalibration to study fairness across users, linking unfairness to popularity bias rather than demographic attributes, and evaluates this on real-world datasets.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "221246043",
+   "cited_by": 181
+  },
+  {
+   "rank": 9,
+   "title": "Fairness in Recommendation Ranking through Pairwise Comparisons",
+   "url": "https://api.semanticscholar.org/CorpusId:67856709",
+   "authors": "Alex Beutel, Ji-Lin Chen, Tulsee Doshi, +7 authors, Cristos Goodrow",
+   "author_names": [
+    "Alex Beutel",
+    "Ji-Lin Chen",
+    "Tulsee Doshi",
+    "Cristos Goodrow"
+   ],
+   "authors_truncated": "+7 authors",
+   "year": 2019,
+   "venue": "Knowledge Discovery and Data Mining",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses pairwise fairness metrics and a training regularizer to improve ranking fairness in recommender systems, targeting non-demographic fairness concerns rather than user protected attributes.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "67856709",
+   "cited_by": 473
+  },
+  {
+   "rank": 10,
+   "title": "A survey on popularity bias in recommender systems",
+   "url": "https://api.semanticscholar.org/CorpusId:260378994",
+   "authors": "Anastasiia Klimashevskaia, D. Jannach, M. Elahi, Christoph Trattner",
+   "author_names": [
+    "Anastasiia Klimashevskaia",
+    "D. Jannach",
+    "M. Elahi",
+    "Christoph Trattner"
+   ],
+   "authors_truncated": null,
+   "year": 2023,
+   "venue": "User modeling and user-adapted interaction",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Surveys popularity-bias fairness in recommender systems, covering non-demographic harms, metrics, and mitigation methods for long-tail visibility and provider/item fairness.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "260378994",
+   "cited_by": 222
+  },
+  {
+   "rank": 11,
+   "title": "A Comprehensive Survey on Trustworthy Recommender Systems",
+   "url": "https://api.semanticscholar.org/CorpusId:252407646",
+   "authors": "Wenqi Fan, Xiangyu Zhao, Xiao Chen, +7 authors, Qing Li",
+   "author_names": [
+    "Wenqi Fan",
+    "Xiangyu Zhao",
+    "Xiao Chen",
+    "Qing Li"
+   ],
+   "authors_truncated": "+7 authors",
+   "year": 2022,
+   "venue": "arXiv.org",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Surveys recommender-system fairness beyond demographics, including popularity bias and provider/item fairness, and reviews mitigation methods and fairness metrics.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "252407646",
+   "cited_by": 83
+  },
+  {
+   "rank": 12,
+   "title": "Experiments on Generalizability of User-Oriented Fairness in Recommender Systems",
+   "url": "https://api.semanticscholar.org/CorpusId:248834298",
+   "authors": "Hossein A. Rahmani, Mohammadmehdi Naghiaei, Mahdi Dehghan, Mohammad Aliannejadi",
+   "author_names": [
+    "Hossein A. Rahmani",
+    "Mohammadmehdi Naghiaei",
+    "Mahdi Dehghan",
+    "Mohammad Aliannejadi"
+   ],
+   "authors_truncated": null,
+   "year": 2022,
+   "venue": "Annual International ACM SIGIR Conference on Research and Development in Information Retrieval",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses user-activity-based fairness in recommender systems, reproducing and evaluating a re-ranking framework with user-fairness and item-fairness metrics.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "248834298",
+   "cited_by": 54
+  },
+  {
+   "rank": 13,
+   "title": "Towards a Fair Marketplace: Counterfactual Evaluation of the trade-off between Relevance, Fairness & Satisfaction in Recommendation Systems",
+   "url": "https://api.semanticscholar.org/CorpusId:53038170",
+   "authors": "Rishabh Mehrotra, James McInerney, Hugues Bouchard, +1 authors, Fernando Diaz",
+   "author_names": [
+    "Rishabh Mehrotra",
+    "James McInerney",
+    "Hugues Bouchard",
+    "Fernando Diaz"
+   ],
+   "authors_truncated": "+1 authors",
+   "year": 2018,
+   "venue": "International Conference on Information and Knowledge Management",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses counterfactual evaluation and recommendation policies to balance relevance with supplier exposure fairness in a two-sided marketplace, focusing on artists rather than user demographics.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "53038170",
+   "cited_by": 353
+  },
+  {
+   "rank": 14,
+   "title": "Explainable Fairness in Recommendation",
+   "url": "https://api.semanticscholar.org/CorpusId:248376909",
+   "authors": "Ying-Qiang Ge, Juntao Tan, Yangchun Zhu, +6 authors, Yongfeng Zhang",
+   "author_names": [
+    "Ying-Qiang Ge",
+    "Juntao Tan",
+    "Yangchun Zhu",
+    "Yongfeng Zhang"
+   ],
+   "authors_truncated": "+6 authors",
+   "year": 2022,
+   "venue": "Annual International ACM SIGIR Conference on Research and Development in Information Retrieval",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses counterfactual explanations to improve item-popularity exposure fairness in recommendation, targeting non-demographic bias and proposing a fairness mechanism.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "248376909",
+   "cited_by": 57
+  },
+  {
+   "rank": 15,
+   "title": "Balanced Neighborhoods for Multi-sided Fairness in Recommendation",
+   "url": "https://api.semanticscholar.org/CorpusId:46816230",
+   "authors": "R. Burke, Nasim Sonboli, Aldo Ordonez-Gauger",
+   "author_names": [
+    "R. Burke",
+    "Nasim Sonboli",
+    "Aldo Ordonez-Gauger"
+   ],
+   "authors_truncated": null,
+   "year": 2018,
+   "venue": "FAT",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses balanced neighborhoods in SLIM to improve consumer- and provider-side fairness, with outcome fairness gains and minimal ranking loss.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "46816230",
+   "cited_by": 210
+  },
+  {
+   "rank": 16,
+   "title": "A Graph-Based Approach for Mitigating Multi-Sided Exposure Bias in Recommender Systems",
+   "url": "https://api.semanticscholar.org/CorpusId:235765325",
+   "authors": "Masoud Mansoury, Himan Abdollahpouri, Mykola Pechenizkiy, +1 authors, Robin D. Burke",
+   "author_names": [
+    "Masoud Mansoury",
+    "Himan Abdollahpouri",
+    "Mykola Pechenizkiy",
+    "Robin D. Burke"
+   ],
+   "authors_truncated": "+1 authors",
+   "year": 2021,
+   "venue": "ACM Trans. Inf. Syst.",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses a graph-based post-processing method to improve supplier exposure fairness, mitigate popularity bias, and increase long-tail item coverage while preserving recommendation relevance.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "235765325",
+   "cited_by": 66
+  },
+  {
+   "rank": 17,
+   "title": "Controlling Popularity Bias in Learning-to-Rank Recommendation",
+   "url": "https://api.semanticscholar.org/CorpusId:10104149",
+   "authors": "Himan Abdollahpouri, R. Burke, B. Mobasher",
+   "author_names": [
+    "Himan Abdollahpouri",
+    "R. Burke",
+    "B. Mobasher"
+   ],
+   "authors_truncated": null,
+   "year": 2017,
+   "venue": "ACM Conference on Recommender Systems",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses regularization to reduce popularity bias and improve long-tail item coverage in learning-to-rank recommendation, addressing item-side fairness rather than demographic fairness.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "10104149",
+   "cited_by": 483
+  },
+  {
+   "rank": 18,
+   "title": "A Multi-Objective Optimization Framework for Multi-Stakeholder Fairness-Aware Recommendation",
+   "url": "https://api.semanticscholar.org/CorpusId:251442309",
+   "authors": "Hao-Lun Wu, Chen Ma, Bhaskar Mitra, +1 authors, Xue Liu",
+   "author_names": [
+    "Hao-Lun Wu",
+    "Chen Ma",
+    "Bhaskar Mitra",
+    "Xue Liu"
+   ],
+   "authors_truncated": "+1 authors",
+   "year": 2021,
+   "venue": "ACM Trans. Inf. Syst.",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses multi-objective optimization to balance accuracy with consumer- and producer-side fairness, including exposure fairness and other non-demographic stakeholder constraints.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "251442309",
+   "cited_by": 111
+  },
+  {
+   "rank": 19,
+   "title": "Long-term Dynamics of Fairness Intervention in Connection Recommender Systems",
+   "url": "https://api.semanticscholar.org/CorpusId:247792971",
+   "authors": "Nil-Jana Akpinar, Cyrus DiCiccio, Preetam Nandy, Kinjal Basu",
+   "author_names": [
+    "Nil-Jana Akpinar",
+    "Cyrus DiCiccio",
+    "Preetam Nandy",
+    "Kinjal Basu"
+   ],
+   "authors_truncated": null,
+   "year": 2022,
+   "venue": "AAAI/ACM Conference on AI, Ethics, and Society",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Analyzes fairness interventions in connection recommenders, especially exposure and utility parity, and studies long-term bias amplification from popularity and feedback-loop dynamics.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "247792971",
+   "cited_by": 26
+  },
+  {
+   "rank": 20,
+   "title": "Popularity Bias in Recommendation: A Multi-stakeholder Perspective",
+   "url": "https://api.semanticscholar.org/CorpusId:221172801",
+   "authors": "Himan Abdollahpouri",
+   "author_names": [
+    "Himan Abdollahpouri"
+   ],
+   "authors_truncated": null,
+   "year": 2020,
+   "venue": "arXiv.org",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Studies popularity bias and multi-stakeholder fairness in recommender systems, proposing mitigation algorithms and evaluating fairness for users and suppliers based on item popularity rather than demographics.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "221172801",
+   "cited_by": 39
+  },
+  {
+   "rank": 21,
+   "title": "Integrating Individual and Group Fairness for Recommender Systems through Social Choice",
+   "url": "https://api.semanticscholar.org/CorpusId:281208208",
+   "authors": "Amanda Aird, Elena Stefancova, Anas Buhayh, +3 authors, Robin Burke",
+   "author_names": [
+    "Amanda Aird",
+    "Elena Stefancova",
+    "Anas Buhayh",
+    "Robin Burke"
+   ],
+   "authors_truncated": "+3 authors",
+   "year": 2025,
+   "venue": "ACM Conference on Recommender Systems",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses social choice to jointly optimize provider-side individual and group fairness in recommender systems, extending prior non-demographic fairness work and evaluating it on multiple datasets.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "281208208",
+   "cited_by": 6
+  },
+  {
+   "rank": 22,
+   "title": "Provider Fairness and Beyond-Accuracy Trade-offs in Recommender Systems",
+   "url": "https://api.semanticscholar.org/CorpusId:261660643",
+   "authors": "S. Karimi, Hossein A. Rahmani, Mohammadmehdi Naghiaei, Leila Safari",
+   "author_names": [
+    "S. Karimi",
+    "Hossein A. Rahmani",
+    "Mohammadmehdi Naghiaei",
+    "Leila Safari"
+   ],
+   "authors_truncated": null,
+   "year": 2023,
+   "venue": "arXiv.org",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses post-processing re-ranking to reduce popularity bias and improve provider fairness, while evaluating trade-offs with accuracy, diversity, novelty, coverage, and serendipity.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "261660643",
+   "cited_by": 10
+  },
+  {
+   "rank": 23,
+   "title": "In-processing User Constrained Dominant Sets for User-Oriented Fairness in Recommender Systems",
+   "url": "https://api.semanticscholar.org/CorpusId:261531218",
+   "authors": "Zhongxuan Han, Chaochao Chen, Xiao-Lin Zheng, +3 authors, Yuyuan Li",
+   "author_names": [
+    "Zhongxuan Han",
+    "Chaochao Chen",
+    "Xiao-Lin Zheng",
+    "Yuyuan Li"
+   ],
+   "authors_truncated": "+3 authors",
+   "year": 2023,
+   "venue": "ACM Multimedia",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses an in-processing fairness loss to reduce user-oriented unfairness from activity-level imbalance, evaluating a general plug-in framework across recommendation backbones.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "261531218",
+   "cited_by": 8
+  },
+  {
+   "rank": 24,
+   "title": "Understanding Biases in ChatGPT-based Recommender Systems: Provider Fairness, Temporal Stability, and Recency",
+   "url": "https://api.semanticscholar.org/CorpusId:267061186",
+   "authors": "Yashar Deldjoo",
+   "author_names": [
+    "Yashar Deldjoo"
+   ],
+   "authors_truncated": null,
+   "year": 2024,
+   "venue": "Trans. Recomm. Syst.",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses prompt design and system-role interventions to study provider-side fairness, catalog coverage, temporal stability, and recency in ChatGPT-based recommenders.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "267061186",
+   "cited_by": 94
+  },
+  {
+   "rank": 25,
+   "title": "Opportunistic Multi-aspect Fairness through Personalized Re-ranking",
+   "url": "https://api.semanticscholar.org/CorpusId:218900637",
+   "authors": "Nasim Sonboli, Farzad Eskandanian, R. Burke, +1 authors, B. Mobasher",
+   "author_names": [
+    "Nasim Sonboli",
+    "Farzad Eskandanian",
+    "R. Burke",
+    "B. Mobasher"
+   ],
+   "authors_truncated": "+1 authors",
+   "year": 2020,
+   "venue": "User Modeling, Adaptation, and Personalization",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses personalized re-ranking to improve provider fairness across multiple fairness dimensions, explicitly addressing non-demographic biases like popularity bias while trading off accuracy and fairness.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "218900637",
+   "cited_by": 56
+  },
+  {
+   "rank": 26,
+   "title": "Managing multi-facet bias in collaborative filtering recommender systems",
+   "url": "https://api.semanticscholar.org/CorpusId:257050470",
+   "authors": "Samira Vaez Barenji, S. Farzi",
+   "author_names": [
+    "Samira Vaez Barenji",
+    "S. Farzi"
+   ],
+   "authors_truncated": null,
+   "year": 2023,
+   "venue": "arXiv.org",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses post-processing MFAIR to balance accuracy with geographic provider fairness and popularity bias in collaborative filtering recommendations.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "257050470",
+   "cited_by": null
+  },
+  {
+   "rank": 27,
+   "title": "The Unfairness of Active Users and Popularity Bias in Point-of-Interest Recommendation",
+   "url": "https://api.semanticscholar.org/CorpusId:247158753",
+   "authors": "Hossein A. Rahmani, Yashar Deldjoo, Ali Tourani, Mohammadmehdi Naghiaei",
+   "author_names": [
+    "Hossein A. Rahmani",
+    "Yashar Deldjoo",
+    "Ali Tourani",
+    "Mohammadmehdi Naghiaei"
+   ],
+   "authors_truncated": null,
+   "year": 2022,
+   "venue": "International Workshop on Algorithmic Bias in Search and Recommendation",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Analyzes POI recommender fairness via user activity and item popularity, evaluating exposure bias and consumer–producer fairness trade-offs across multiple models and datasets.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "247158753",
+   "cited_by": 30
+  },
+  {
+   "rank": 28,
+   "title": "Mitigating Popularity Bias in Recommendation with Unbalanced Interactions: A Gradient Perspective",
+   "url": "https://api.semanticscholar.org/CorpusId:253255359",
+   "authors": "Wei Ren, Lei Wang, Kun-Peng Liu, +2 authors, Yan-Jie Fu",
+   "author_names": [
+    "Wei Ren",
+    "Lei Wang",
+    "Kun-Peng Liu",
+    "Yan-Jie Fu"
+   ],
+   "authors_truncated": "+2 authors",
+   "year": 2022,
+   "venue": "Industrial Conference on Data Mining",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses gradient-based adjustments to reduce popularity bias in recommender systems, with experiments showing improved debiasing over baselines.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "253255359",
+   "cited_by": 29
+  },
+  {
+   "rank": 29,
+   "title": "Why Multi-Interest Fairness Matters: Hypergraph Contrastive Multi-Interest Learning for Fair Conversational Recommender System",
+   "url": "https://api.semanticscholar.org/CorpusId:280115381",
+   "authors": "Yong-Sen Zheng, Zong-Xuan Xie, Guo-Hua Wang, +2 authors, Kwok-Yan Lam",
+   "author_names": [
+    "Yong-Sen Zheng",
+    "Zong-Xuan Xie",
+    "Guo-Hua Wang",
+    "Kwok-Yan Lam"
+   ],
+   "authors_truncated": "+2 authors",
+   "year": 2025,
+   "venue": "Annual Meeting of the Association for Computational Linguistics",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses hypergraph contrastive multi-interest learning to improve fairness in conversational recommendation, emphasizing diversity and item-side fairness such as popular vs. unpopular items.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "280115381",
+   "cited_by": 7
+  },
+  {
+   "rank": 30,
+   "title": "Behind the Re-Rank: Explaining Fairness in Top-N Recommendations",
+   "url": "https://api.semanticscholar.org/CorpusId:288883838",
+   "authors": "R. Yera, Luis Martínez",
+   "author_names": [
+    "R. Yera",
+    "Luis Martínez"
+   ],
+   "authors_truncated": null,
+   "year": 2026,
+   "venue": "User Modeling, Adaptation, and Personalization",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses post-processing re-ranking to enforce provider fairness and exposure constraints, and evaluates explanation strategies for fairness-driven recommendation perturbations.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "288883838",
+   "cited_by": null
+  },
+  {
+   "rank": 31,
+   "title": "Beyond Trade-offs: Leveraging Spatiotemporal Heterogeneity of User Preference for Long-term Fairness and Accuracy in Interactive Recommendation",
+   "url": "https://api.semanticscholar.org/CorpusId:281651809",
+   "authors": "Chongjun Xia, Xiaoyu Shi, Hong Xie, +2 authors, Ming-Sheng Shang",
+   "author_names": [
+    "Chongjun Xia",
+    "Xiaoyu Shi",
+    "Hong Xie",
+    "Ming-Sheng Shang"
+   ],
+   "authors_truncated": "+2 authors",
+   "year": 2025,
+   "venue": "ACM Transactions on the Web",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses hierarchical reinforcement learning to improve item-side fairness and long-term exposure equity for long-tail items under dynamic user popularity preferences.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "281651809",
+   "cited_by": 4
+  },
+  {
+   "rank": 32,
+   "title": "Proactive Guiding Strategy for Item-side Fairness in Interactive Recommendation",
+   "url": "https://api.semanticscholar.org/CorpusId:286228593",
+   "authors": "Chongjun Xia, Xiaoyu Shi, Hong Xie, +2 authors, Ming-Sheng Shang",
+   "author_names": [
+    "Chongjun Xia",
+    "Xiaoyu Shi",
+    "Hong Xie",
+    "Ming-Sheng Shang"
+   ],
+   "authors_truncated": "+2 authors",
+   "year": 2026,
+   "venue": "arXiv.org",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses hierarchical reinforcement learning to guide user preferences toward long-tail items, addressing item-side fairness and popularity bias in interactive recommendation.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "286228593",
+   "cited_by": null
+  },
+  {
+   "rank": 33,
+   "title": "The Impact of Popularity Bias on Fairness and Calibration in Recommendation",
+   "url": "https://api.semanticscholar.org/CorpusId:204509156",
+   "authors": "Himan Abdollahpouri, Masoud Mansoury, R. Burke, B. Mobasher",
+   "author_names": [
+    "Himan Abdollahpouri",
+    "Masoud Mansoury",
+    "R. Burke",
+    "B. Mobasher"
+   ],
+   "authors_truncated": null,
+   "year": 2019,
+   "venue": "arXiv.org",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses miscalibration to study fairness across users and links unfairness to popularity bias, with experiments showing popularity-bias amplification increases miscalibration.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "204509156",
+   "cited_by": 36
+  },
+  {
+   "rank": 34,
+   "title": "Two-Sided Fairness in Non-Personalised Recommendations",
+   "url": "https://api.semanticscholar.org/CorpusId:226290148",
+   "authors": "Aadi Swadipto Mondal, Rakesh Bal, S. Sinha, Gourab K. Patro",
+   "author_names": [
+    "Aadi Swadipto Mondal",
+    "Rakesh Bal",
+    "S. Sinha",
+    "Gourab K. Patro"
+   ],
+   "authors_truncated": null,
+   "year": 2020,
+   "venue": "AAAI Conference on Artificial Intelligence",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses voting rules and an ideological bias metric to study user and organisational fairness in global recommendations, without demographic fairness concerns.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "226290148",
+   "cited_by": 10
+  },
+  {
+   "rank": 35,
+   "title": "Providing Item-side Individual Fairness for Deep Recommender Systems",
+   "url": "https://api.semanticscholar.org/CorpusId:249872694",
+   "authors": "Xiuling Wang, W. Wang",
+   "author_names": [
+    "Xiuling Wang",
+    "W. Wang"
+   ],
+   "authors_truncated": null,
+   "year": 2022,
+   "venue": "Conference on Fairness, Accountability and Transparency",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Addresses item popularity bias in deep recommender systems, defines item-side individual fairness, and proposes in-processing and post-processing mitigation methods with evaluations on real datasets.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "249872694",
+   "cited_by": 33
+  },
+  {
+   "rank": 36,
+   "title": "A Personalized Framework for Consumer and Producer Group Fairness Optimization in Recommender Systems",
+   "url": "https://api.semanticscholar.org/CorpusId:267365447",
+   "authors": "Hossein A. Rahmani, Mohammadmehdi Naghiaei, Yashar Deldjoo",
+   "author_names": [
+    "Hossein A. Rahmani",
+    "Mohammadmehdi Naghiaei",
+    "Yashar Deldjoo"
+   ],
+   "authors_truncated": null,
+   "year": 2024,
+   "venue": "Trans. Recomm. Syst.",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses re-ranking to jointly optimize consumer and producer fairness, with groups defined by activity, mainstreamness, and item popularity rather than protected demographics.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "267365447",
+   "cited_by": 21
+  },
+  {
+   "rank": 37,
+   "title": "Multi-Stakeholder Fairness in Recommendation Systems Using Distance Correlation",
+   "url": "https://api.semanticscholar.org/CorpusId:285289916",
+   "authors": "Gam Hong Thi Le, Khoi Tan Nguyen, H. Huynh",
+   "author_names": [
+    "Gam Hong Thi Le",
+    "Khoi Tan Nguyen",
+    "H. Huynh"
+   ],
+   "authors_truncated": null,
+   "year": 2025,
+   "venue": "Conference on Research, Innovation and Vision for the Future in Computing & Communication Technologies",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Uses distance correlation and partial distance correlation to measure and improve user-, item-, and provider-side fairness, explicitly addressing popularity bias rather than demographic fairness.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "285289916",
+   "cited_by": null
+  },
+  {
+   "rank": 38,
+   "title": "Examining the Impact of Multi-Objective Recommender Systems on Providers Bias",
+   "url": "https://api.semanticscholar.org/CorpusId:268876530",
+   "authors": "Reza Shafiloo, Kostas Stefanidis",
+   "author_names": [
+    "Reza Shafiloo",
+    "Kostas Stefanidis"
+   ],
+   "authors_truncated": null,
+   "year": 2024,
+   "venue": "EDBT/ICDT Workshops",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Evaluates multi-objective recommender systems for popularity bias and provider-side fairness, showing evolutionary methods improve fairness for providers without demographic factors.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "268876530",
+   "cited_by": 1
+  },
+  {
+   "rank": 39,
+   "title": "A Dual-Adversarial Learning Framework with Explicit Constraints for Two-Sided Fairness in Recommendation System",
+   "url": "https://api.semanticscholar.org/CorpusId:286584690",
+   "authors": "Sabrina Karboua, F. Harrag, Farid Meziane",
+   "author_names": [
+    "Sabrina Karboua",
+    "F. Harrag",
+    "Farid Meziane"
+   ],
+   "authors_truncated": null,
+   "year": 2026,
+   "venue": "Open Information Science",
+   "system_relevance": null,
+   "system_explanation": null,
+   "system_criteria": [],
+   "paper_id": "286584690",
+   "cited_by": null
+  },
+  {
+   "rank": 40,
+   "title": "Towards Measuring Fairness in Grid Layout in Recommender Systems",
+   "url": "https://api.semanticscholar.org/CorpusId:261945159",
+   "authors": "Amifa Raj, Michael D. Ekstrand",
+   "author_names": [
+    "Amifa Raj",
+    "Michael D. Ekstrand"
+   ],
+   "authors_truncated": null,
+   "year": 2023,
+   "venue": "arXiv.org",
+   "system_relevance": null,
+   "system_explanation": null,
+   "system_criteria": [],
+   "paper_id": "261945159",
+   "cited_by": null
+  },
+  {
+   "rank": 41,
+   "title": "Recommender Systems Fairness Evaluation via Generalized Cross Entropy",
+   "url": "https://api.semanticscholar.org/CorpusId:201070601",
+   "authors": "Yashar Deldjoo, V. W. Anelli, Hamed Zamani, +1 authors, T. D. Noia",
+   "author_names": [
+    "Yashar Deldjoo",
+    "V. W. Anelli",
+    "Hamed Zamani",
+    "T. D. Noia"
+   ],
+   "authors_truncated": "+1 authors",
+   "year": 2019,
+   "venue": "RMSE@RecSys",
+   "system_relevance": null,
+   "system_explanation": null,
+   "system_criteria": [],
+   "paper_id": "201070601",
+   "cited_by": 32
+  },
+  {
+   "rank": 42,
+   "title": "Rethinking Fairness in LLM-Based Recommender Systems: A Survey",
+   "url": "https://api.semanticscholar.org/CorpusId:289683782",
+   "authors": "Song-Duo Ma, Chu-Yun Chen, Bang-An Li, +2 authors, Yun-Nung Chen",
+   "author_names": [
+    "Song-Duo Ma",
+    "Chu-Yun Chen",
+    "Bang-An Li",
+    "Yun-Nung Chen"
+   ],
+   "authors_truncated": "+2 authors",
+   "year": 2026,
+   "venue": "Conference on Empirical Methods in Natural Language Processing",
+   "system_relevance": null,
+   "system_explanation": null,
+   "system_criteria": [],
+   "paper_id": "289683782",
+   "cited_by": 2
+  },
+  {
+   "rank": 43,
+   "title": "Causality-Aware Recommender Systems (CARS): A Fairness- Centered Approach for Robust and Transparent Recommendations",
+   "url": "https://api.semanticscholar.org/CorpusId:288999429",
+   "authors": "Shalini Agarwal, Hemant Kumar Singh, M. K. Sah, +2 authors, V. Sharma",
+   "author_names": [
+    "Shalini Agarwal",
+    "Hemant Kumar Singh",
+    "M. K. Sah",
+    "V. Sharma"
+   ],
+   "authors_truncated": "+2 authors",
+   "year": 2025,
+   "venue": "Proceedings of the 7th International Conference on Information Management &amp; Machine Intelligence",
+   "system_relevance": null,
+   "system_explanation": null,
+   "system_criteria": [],
+   "paper_id": "288999429",
+   "cited_by": null
+  },
+  {
+   "rank": 44,
+   "title": "How Can Recommender Systems Benefit from Large Language Models: A Survey",
+   "url": "https://api.semanticscholar.org/CorpusId:259129651",
+   "authors": "Jianghao Lin, Xin-Yi Dai, Yun-Jia Xi, +10 authors, Wei-Nan Zhang",
+   "author_names": [
+    "Jianghao Lin",
+    "Xin-Yi Dai",
+    "Yun-Jia Xi",
+    "Wei-Nan Zhang"
+   ],
+   "authors_truncated": "+10 authors",
+   "year": 2023,
+   "venue": "ACM Trans. Inf. Syst.",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Surveys fairness issues in LLM-based recommender systems, including provider-side/item-side fairness and a counterfactual prompting method, but much of the section also centers on demographic user fairness.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "259129651",
+   "cited_by": 485
+  },
+  {
+   "rank": 45,
+   "title": "Fairness in Music Recommender Systems: A Stakeholder-Centered Mini Review",
+   "url": "https://api.semanticscholar.org/CorpusId:250928811",
+   "authors": "K. Dinnissen, Christine Bauer",
+   "author_names": [
+    "K. Dinnissen",
+    "Christine Bauer"
+   ],
+   "authors_truncated": null,
+   "year": 2022,
+   "venue": "Frontiers in Big Data",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Reviews music recommender fairness with emphasis on popularity bias and artist/provider representation, while noting most work evaluates current bias rather than proposing fixes.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "250928811",
+   "cited_by": 48
+  },
+  {
+   "rank": 46,
+   "title": "Recommendation Systems: Issues, Challenges and Regulations",
+   "url": "https://api.semanticscholar.org/CorpusId:273754685",
+   "authors": "M. Furini",
+   "author_names": [
+    "M. Furini"
+   ],
+   "authors_truncated": null,
+   "year": 2024,
+   "venue": "International Symposium on Computers and Communications",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Reviews fairness issues in recommender systems, including popularity bias as a non-demographic concern, but mainly surveys risks and regulations rather than proposing fairness mechanisms.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "273754685",
+   "cited_by": 3
+  },
+  {
+   "rank": 47,
+   "title": "A Deep Dive into Fairness, Bias, Threats, and Privacy in Recommender Systems: Insights and Future Research",
+   "url": "https://api.semanticscholar.org/CorpusId:272753163",
+   "authors": "Falguni Roy, Xiao-Feng Ding, Kim-Kwang Raymond Choo",
+   "author_names": [
+    "Falguni Roy",
+    "Xiao-Feng Ding",
+    "Kim-Kwang Raymond Choo"
+   ],
+   "authors_truncated": null,
+   "year": 2026,
+   "venue": "ACM Computing Surveys",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Covers provider-side and multi-sided fairness in recommender systems, including item-oriented bias and post-processing techniques, but also discusses demographic user fairness.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "272753163",
+   "cited_by": 5
+  },
+  {
+   "rank": 48,
+   "title": "Fairness in Recommendation: Foundations, Methods, and Applications",
+   "url": "https://api.semanticscholar.org/CorpusId:260164816",
+   "authors": "Yunqi Li, H. Chen, Shu-Yuan Xu, +3 authors, Yongfeng Zhang",
+   "author_names": [
+    "Yunqi Li",
+    "H. Chen",
+    "Shu-Yuan Xu",
+    "Yongfeng Zhang"
+   ],
+   "authors_truncated": "+3 authors",
+   "year": 2022,
+   "venue": "ACM Transactions on Intelligent Systems and Technology",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Survey of fairness in recommender systems, but the provided text emphasizes general fairness and demographic examples; it only indirectly touches non-demographic bias and fairness methods.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "260164816",
+   "cited_by": 128
+  },
+  {
+   "rank": 49,
+   "title": "Fairness of Exposure in Rankings",
+   "url": "https://api.semanticscholar.org/CorpusId:3387187",
+   "authors": "Ashudeep Singh, T. Joachims",
+   "author_names": [
+    "Ashudeep Singh",
+    "T. Joachims"
+   ],
+   "authors_truncated": null,
+   "year": 2018,
+   "venue": "Knowledge Discovery and Data Mining",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses exposure-based ranking constraints and algorithms for fair item exposure, but the abstract emphasizes demographic parity/disparate impact rather than clearly non-demographic recommender fairness.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "3387187",
+   "cited_by": 785
+  },
+  {
+   "rank": 50,
+   "title": "Investigating the Impact of Gender on Rank in Resume Search Engines",
+   "url": "https://api.semanticscholar.org/CorpusId:5041093",
+   "authors": "Le Chen, Ruijun Ma, Anikó Hannák, Christo Wilson",
+   "author_names": [
+    "Le Chen",
+    "Ruijun Ma",
+    "Anikó Hannák",
+    "Christo Wilson"
+   ],
+   "authors_truncated": null,
+   "year": 2018,
+   "venue": "International Conference on Human Factors in Computing Systems",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Evaluates fairness in resume search ranking via indirect discrimination and group/individual unfairness, but the paper centers on gender-based demographic bias rather than non-demographic fairness concerns.",
+   "system_criteria": [
+    "Fairness in recommender systems not addressing demographic characteristics",
+    "Focus on non-demographic fairness concerns",
+    "Techniques or evaluations of non-demographic fairness mechanisms"
+   ],
+   "paper_id": "5041093",
+   "cited_by": 173
+  }
+ ],
+ "system_messages": [
+  "Here are key papers on fairness in recommender systems that do not focus on gender or race, but instead address issues like popularity bias and provider-side fairness:",
+  "Several other recent and highly cited papers are included in the results. If you need a more exhaustive or deeply analyzed list, switch to Deep search."
+ ],
+ "trace": [
+  "Analyzing fine-grained user intent",
+  "Interpreted intent: Look for a set of papers",
+  "Content criteria: Search for \"fairness in recommender systems excluding gender or race, focusing on popularity bias, provider-side fairness, or other non-demographic fairness concerns\"",
+  "To be considered relevant, the paper's content must satisfy: Fairness in recommender systems not addressing demographic characteristics",
+  ": The paper must address fairness in recommender systems while explicitly excluding fairness concerns related to demographic factors such as gender or race.",
+  "Focus on non-demographic fairness concerns",
+  ": The paper must focus on issues including, but not limited to, popularity bias, provider-side fairness, or other forms of fairness that are not based on user demographics.",
+  "Techniques or evaluations of non-demographic fairness mechanisms",
+  ": The paper must discuss, propose, or evaluate mechanisms or metrics for promoting fairness in recommender systems, with special attention to popularity bias, provider-side fairness, or similar non-demographic factors.",
+  "Running a quick search",
+  "Running keyword and semantic searches for \"fairness in recommender systems excluding gender or race, focusing on popularity bias, provider-side fairness, or other non-demographic fairness concerns\"",
+  "Following citations that were mentioned in relevant passages",
+  "Reranking candidate documents",
+  "Assessing relevance of retrieved papers",
+  "Found 5 relevant papers.",
+  "Found 38 perfectly relevant papers.",
+  "Sorting and ranking papers",
+  "Finalizing search stage"
+ ],
+ "warnings": [],
+ "query": "Fairness in recommender systems papers that do not focus on gender or race, for example popularity bias or provider-side fairness",
+ "n_turns": 1,
+ "researched_s": 55,
+ "message_bullets": [
+  "(2022): Comprehensive survey of non-demographic fairness, including item and market fairness.",
+  "(2022): Reviews popularity bias, provider/item exposure fairness, and algorithmic approaches.",
+  "(2023): Focuses on popularity bias, long-tail visibility, and mitigation methods.",
+  "(2021): Proposes a model balancing customer and provider fairness.",
+  "(2020): Examines how popularity bias impacts fairness."
+ ],
+ "n_listed": 58
+}

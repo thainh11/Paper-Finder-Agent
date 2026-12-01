@@ -1,0 +1,15 @@
+{
+ "system": "scholar_labs",
+ "results": [],
+ "system_messages": [
+  "Found 0 relevant results",
+  "Scholar Labs is currently not designed for queries like this.",
+  "Suggestions:",
+  "Try a different question",
+  "Try your query on Google Scholar"
+ ],
+ "trace": [],
+ "warnings": [],
+ "n_found": 0,
+ "more_results_button": false
+}

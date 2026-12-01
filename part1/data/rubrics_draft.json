@@ -1,0 +1,1990 @@
+{
+ "CL-standard-0061": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Presents an autonomous LLM-based agent that uses reflection to guide its decisions.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Has two distinct reflection stages: low-level reflection (analysis of market/observations) and high-level reflection on past actions or decisions.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Includes a memory module that keeps information over time, as a layered-memory LLM trading agent does.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c4",
+    "text": "Applied to a domain other than retail (e.g., financial trading).",
+    "kind": "negation",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c5",
+    "text": "Evaluated on six datasets; the proposed method leads the main performance-over-time plot (e.g., cumulative return) on five of the six.",
+    "kind": "numeric",
+    "must": true,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "LLM agent \"low-level reflection\" \"high-level reflection\" memory trading",
+  "year_from": null,
+  "year_to": null
+ },
+ "CL-standard-0115": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper proves or analyzes an embedding theorem (e.g., Sobolev-type embedding/inequality) in the one-dimensional case.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Treats the specific parameter choices k = 4 and k = 6.",
+    "kind": "numeric",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c3",
+    "text": "Considers the case p = 2.",
+    "kind": "numeric",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c4",
+    "text": "Considers the case q = ∞ (the symmetric/sup-norm regime).",
+    "kind": "numeric",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c5",
+    "text": "Authors affiliated with St. Petersburg institutions.",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "metadata"
+   },
+   {
+    "id": "c6",
+    "text": "Is the original/first work establishing this result, not a later follow-up.",
+    "kind": "metadata",
+    "must": false,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "sharp constants embedding theorem one-dimensional Sobolev space k=4 k=6 p=2 q=∞ St. Petersburg",
+  "year_from": null,
+  "year_to": null
+ },
+ "CL-standard-0207": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Uses two coupled optical cavities where only one cavity is driven by an external coherent (continuous-wave) field to generate antibunched/non-classical light.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Device is implemented on a silicon photonic crystal chip, with coupled cavities showing normal-mode splitting into bonding and antibonding resonances.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c3",
+    "text": "Reports second-order correlation at zero delay g2(0) below 0.5 under continuous-wave excitation.",
+    "kind": "numeric",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c4",
+    "text": "Reports single-photon/antibunched emission rate exceeding 10 MHz.",
+    "kind": "numeric",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c5",
+    "text": "Shows that the first (driven) cavity of the coupled pair exhibits the strongest antibunching at low driving fields.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "coupled cavities antibunching silicon photonic crystal \"only one cavity\" driven continuous wave bonding antibonding g2(0)",
+  "year_from": null,
+  "year_to": null
+ },
+ "CL-standard-0229": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Takes drug molecule graphs as input and generates free-text natural language answers about compound properties (not just classification).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Architecture encodes graphs with a pretrained GNN followed by a projection layer feeding a large language model.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Uses Vicuna-13b as the language model.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c4",
+    "text": "Supports multi-turn conversation where follow-up questions about the same compound build on earlier turns.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c5",
+    "text": "Trained on PubChem-derived data covering diverse compound properties.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c6",
+    "text": "Published between 2022 and 2024.",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "metadata"
+   }
+  ],
+  "gs_query": "drug molecule graph GNN large language model chat multi-turn Vicuna PubChem free-text answers",
+  "year_from": 2022,
+  "year_to": 2024
+ },
+ "LS-053": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper studies LSTM or other recurrent neural network architectures.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Paper evaluates models on language modeling and/or CCG supertagging tasks.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Paper compares architectures or model variants empirically (e.g., LSTM variants vs other models).",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c4",
+    "text": "Paper covers both language modeling and CCG supertagging.",
+    "kind": "content",
+    "must": false,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "LSTM recurrent \"language modeling\" \"CCG supertagging\" comparison",
+  "year_from": null,
+  "year_to": null
+ },
+ "LS-068": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper addresses terminology (domain term / lexical constraint) translation in neural machine translation.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Proposes or studies a soft-constrained method (e.g., training-time term injection, annotation, or non-enforced constraints) rather than strictly enforcing terms at decoding.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Compares to or discusses hard-constrained (lexically constrained) decoding, noting drawbacks like degraded translation quality or increased decoding complexity/latency.",
+    "kind": "content",
+    "must": false,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c4",
+    "text": "Reports experimental evaluation of terminology accuracy and translation quality.",
+    "kind": "study_design",
+    "must": false,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "soft constraints terminology translation neural machine translation \"constrained decoding\"",
+  "year_from": null,
+  "year_to": null
+ },
+ "LS-437": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper addresses parameter-efficient finetuning (PEFT) of pretrained models.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Proposes an adapter that takes the pretrained weight matrix as input (rather than layer activations/hidden states) to produce the weight update or adapted weight.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Presents this weight-as-input adapter design as a novel contribution, i.e., first to propose it.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "parameter-efficient fine-tuning adapter takes pretrained weight as input instead of activation",
+  "year_from": null,
+  "year_to": null
+ },
+ "LS-489": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Studies queries containing multiple constraints/conditions (multi-constraint, multi-aspect, or compositional queries).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Evaluates or analyzes how existing/current retrieval systems (e.g., retrievers, search engines, rerankers) perform on such queries.",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Provides a benchmark, dataset, or empirical analysis revealing limitations of retrievers in satisfying all constraints.",
+    "kind": "study_design",
+    "must": false,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "retrieval benchmark queries \"multiple constraints\" OR \"multi-constraint\" OR \"compositional queries\" retrievers evaluation",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-NAV-01": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "The paper is the 2017 paper first-authored by Vaswani (the specific well-known paper referred to as 'the Vaswani 2017 paper').",
+    "kind": "identity",
+    "must": true,
+    "evidence": "metadata"
+   },
+   {
+    "id": "c2",
+    "text": "Vaswani is listed as an author (first author) of the paper.",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "metadata"
+   },
+   {
+    "id": "c3",
+    "text": "The paper was published in 2017.",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "metadata"
+   }
+  ],
+  "gs_query": "author:\"Vaswani\"",
+  "year_from": 2017,
+  "year_to": 2017
+ },
+ "OWN-NAV-02": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "The paper is the original FlashAttention-2 paper, which introduces FlashAttention-2 (faster attention with better parallelism and work partitioning).",
+    "kind": "identity",
+    "must": true,
+    "evidence": "title_abstract"
+   }
+  ],
+  "gs_query": "FlashAttention-2 faster attention better parallelism work partitioning",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-NAV-03": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "The paper is the original work that introduced the Chinchilla scaling laws (compute-optimal training of large language models, Chinchilla model).",
+    "kind": "identity",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Derives scaling laws for how model size and number of training tokens should scale with compute budget for compute-optimal language model training.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   }
+  ],
+  "gs_query": "Chinchilla compute-optimal training large language models scaling laws",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-NAV-04": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "The paper is the 'Lost in the Middle' paper analyzing how language models use long input contexts.",
+    "kind": "identity",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Shows LLM performance degrades when relevant information is located in the middle of long contexts versus beginning or end.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   }
+  ],
+  "gs_query": "\"lost in the middle\" how language models use long contexts",
+  "year_from": null,
+  "year_to": null
+ },
+ "LS-333": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Addresses emotion recognition/detection in dialogues or conversations (utterance-level emotion in multi-turn exchanges).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Proposes or uses a technique to incorporate conversational context (e.g., previous utterances, speaker information, dialogue history) for emotion detection.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Leverages pre-trained language models (e.g., transformer-based PLMs) as part of the approach.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c4",
+    "text": "Empirically evaluates the context-incorporation technique on dialogue emotion datasets.",
+    "kind": "study_design",
+    "must": false,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "emotion recognition in conversation context modeling \"pre-trained language model\" dialogue",
+  "year_from": null,
+  "year_to": null
+ },
+ "LS-334": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Proposes or evaluates a technique aimed at improving few-shot fine-tuning performance (learning from a small number of labeled examples).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Applies the technique to small or moderately sized pre-trained language models (e.g., BERT/RoBERTa-scale), not only very large models used via in-context learning.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Involves fine-tuning (updating model parameters, fully or partially), rather than only frozen-model prompting.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c4",
+    "text": "Reports empirical few-shot results showing improvement over standard fine-tuning baselines.",
+    "kind": "study_design",
+    "must": false,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "few-shot fine-tuning small pre-trained language models improving performance",
+  "year_from": null,
+  "year_to": null
+ },
+ "LS-335": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper addresses multimodal sentiment analysis (sentiment/emotion from multiple modalities such as text, audio, visual).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Paper proposes or investigates a technique for fusing different modalities (e.g., early/late/attention/tensor-based fusion) to improve sentiment analysis.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Paper reports empirical evaluation showing the effect of the fusion technique on sentiment analysis performance.",
+    "kind": "study_design",
+    "must": false,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "multimodal sentiment analysis fusion modalities",
+  "year_from": null,
+  "year_to": null
+ },
+ "LS-514": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper introduces or releases a dataset/benchmark (e.g., human-annotated judgments) for assessing evaluations.",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Dataset is used to assess LLM-based evaluators (LLM-as-a-judge or LLM-based automatic evaluation).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Paper reports findings showing LLM-based evaluation is unreliable, e.g., low agreement with humans, biases, or inconsistency.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   }
+  ],
+  "gs_query": "dataset benchmark LLM-as-a-judge evaluator reliability human agreement \"LLM-based evaluation\"",
+  "year_from": null,
+  "year_to": null
+ },
+ "SPAR-08": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper proposes or applies a reinforcement learning method (e.g., MDP formulation, policy/value learning, bandits) as the core approach.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "The RL method is applied to recommendation systems (recommender decision-making, e.g., item selection, ranking, sequential recommendation).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Paper provides evidence of effectiveness, e.g., experiments or online/offline evaluation showing improved recommendation performance over baselines.",
+    "kind": "study_design",
+    "must": false,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "reinforcement learning recommendation systems OR recommender systems decision-making",
+  "year_from": null,
+  "year_to": null
+ },
+ "SPAR-18": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper addresses image recognition/classification (computer vision recognition task).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Paper focuses on robustness to noise (e.g., image noise, corruptions, perturbations, or noisy inputs).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Paper proposes or evaluates a method/strategy for improving noise robustness of recognition models.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c4",
+    "text": "Paper is published in a top-tier journal or conference.",
+    "kind": "metadata",
+    "must": false,
+    "evidence": "metadata"
+   }
+  ],
+  "gs_query": "improving noise robustness image recognition deep neural networks corruption OR noisy images",
+  "year_from": null,
+  "year_to": null
+ },
+ "SPAR-30": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper proposes or evaluates a method to improve training efficiency (e.g., reduced training time, compute, or cost) of models.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "The models addressed are image classification models.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "The method is applied to or evaluated on large-scale image datasets.",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c4",
+    "text": "Reports quantitative efficiency gains (e.g., training speedup, wall-clock time, FLOPs) while maintaining accuracy.",
+    "kind": "study_design",
+    "must": false,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "efficient training image classification large-scale datasets training time speedup",
+  "year_from": null,
+  "year_to": null
+ },
+ "SPAR-35": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper focuses on lung cancer (e.g., NSCLC or SCLC).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Paper presents recent advances or breakthroughs in lung cancer treatment or research (e.g., targeted therapy, immunotherapy, novel approaches).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Paper discusses challenges in lung cancer treatment, such as drug resistance, toxicity, or limited efficacy.",
+    "kind": "content",
+    "must": false,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c4",
+    "text": "Paper is a review or overview summarizing developments across the field.",
+    "kind": "study_design",
+    "must": false,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c5",
+    "text": "Paper is recently published, reflecting the latest developments.",
+    "kind": "metadata",
+    "must": false,
+    "evidence": "metadata"
+   }
+  ],
+  "gs_query": "lung cancer treatment recent advances challenges review immunotherapy targeted therapy",
+  "year_from": null,
+  "year_to": null
+ },
+ "SPAR-39": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper applies artificial intelligence or machine learning methods as a central component.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Paper addresses cancer drug treatment, e.g., anticancer drug discovery, drug response prediction, drug repurposing, or therapy selection.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Paper reports a notable advance or breakthrough result (e.g., novel validated candidates, substantially improved performance, clinical impact).",
+    "kind": "content",
+    "must": false,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c4",
+    "text": "Paper is recently published (latest research).",
+    "kind": "metadata",
+    "must": false,
+    "evidence": "metadata"
+   }
+  ],
+  "gs_query": "(\"artificial intelligence\" OR \"machine learning\" OR \"deep learning\") cancer drug discovery OR \"drug response\" OR \"anticancer therapy\"",
+  "year_from": null,
+  "year_to": null
+ },
+ "SPAR-47": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper addresses personalized/individualized immunotherapy for cancer treatment.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Discusses optimizing or tailoring immunotherapy based on patient-specific conditions (e.g., biomarkers, tumor characteristics, immune status, clinical factors).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Discusses integrating artificial intelligence or machine learning into personalized cancer immunotherapy (e.g., response prediction, patient selection, neoantigen design).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   }
+  ],
+  "gs_query": "\"artificial intelligence\" OR \"machine learning\" personalized cancer immunotherapy patient stratification response prediction",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-SEM-01": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Uses large language models to generate relevance judgments (qrels) for information retrieval evaluation.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Measures agreement between LLM-generated relevance labels and human TREC assessor judgments (e.g., Cohen's kappa, accuracy).",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Evaluates whether system rankings are preserved when LLM labels replace human qrels (e.g., Kendall's tau, rank correlation).",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c4",
+    "text": "Experiments use TREC test collections with human assessor qrels.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "LLM relevance judgments agreement human TREC assessors system ranking correlation qrels",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-SEM-02": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Proposes or studies a reranker (reranking model) for document/passage retrieval.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "The reranker generates an explicit reasoning chain (e.g., chain-of-thought) before producing its relevance score or judgment.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "The reasoning reranker is trained using reinforcement learning (e.g., policy optimization with rewards).",
+    "kind": "content",
+    "must": false,
+    "evidence": "title_abstract"
+   }
+  ],
+  "gs_query": "reasoning reranker document retrieval \"reinforcement learning\" chain-of-thought relevance reranking",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-SEM-03": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Introduces or provides a benchmark or dataset (or evaluation resource) for detecting fabricated/hallucinated references or citations.",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Focuses on fabricated, hallucinated, or nonexistent references/citations generated by large language models.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Setting involves scientific or academic writing (e.g., papers, literature reviews, scholarly citations).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c4",
+    "text": "Evaluates detection or verification methods for identifying the fabricated references using the benchmark.",
+    "kind": "content",
+    "must": false,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "benchmark OR dataset detecting hallucinated OR fabricated references citations LLM scientific writing",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-SEM-04": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper introduces or presents a benchmark/dataset for evaluating question answering.",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "The QA task concerns charts, plots, or scientific figures (visual question answering over figures).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "The charts/figures in the benchmark are sourced from arXiv papers.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "benchmark question answering charts figures arXiv papers scientific figure QA dataset",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-SEM-05": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper introduces/releases a new benchmark or evaluation dataset.",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Benchmark evaluates LLM-based agents (e.g., tool-using or search agents), not only standalone retrieval models.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Benchmark task concerns scientific literature search, paper finding, or academic paper retrieval.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c4",
+    "text": "Benchmark was released/published in 2026.",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "metadata"
+   }
+  ],
+  "gs_query": "benchmark LLM agents scientific literature search OR \"paper search\" OR \"paper finding\" OR \"academic search\"",
+  "year_from": 2026,
+  "year_to": 2026
+ },
+ "OWN-SEM-06": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Applies knowledge distillation from a larger teacher text embedding model to a smaller student embedding model.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Targets text (sentence/document) embeddings rather than only classification or generation models.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Student model is designed for resource-constrained deployment such as mobile, on-device, or edge hardware (small size, low latency/memory).",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c4",
+    "text": "Evaluates embeddings on semantic search or retrieval tasks (e.g., semantic similarity search, dense retrieval).",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c5",
+    "text": "Reports efficiency measurements (model size, inference speed, or memory) on mobile/edge devices.",
+    "kind": "study_design",
+    "must": false,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "knowledge distillation small text embedding model mobile OR edge OR on-device semantic search",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-SEM-07": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Studies universal (foundation/general-purpose, broadly trained across chemistries) machine-learning interatomic potentials.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Evaluates prediction of phonon properties (e.g., phonon dispersions, frequencies, density of states, force constants, thermal properties derived from phonons).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Is a benchmark/systematic evaluation comparing model predictions against reference data (e.g., DFT or experiment).",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c4",
+    "text": "Targets crystalline (periodic solid) materials.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c5",
+    "text": "Compares multiple universal interatomic potential models.",
+    "kind": "study_design",
+    "must": false,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "benchmark \"universal\" machine learning interatomic potentials phonon properties crystals",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-SEM-08": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Uses a deep-learning bird sound classifier (e.g., BirdNET or similar neural network) to detect/identify bird species from audio.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Applies the classifier to passive acoustic monitoring data (e.g., autonomous recording units deployed in the field).",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Uses classifier outputs to estimate species occupancy or abundance (e.g., occupancy models, density/abundance estimation).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c4",
+    "text": "Specifically uses BirdNET as the classifier.",
+    "kind": "content",
+    "must": false,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "BirdNET OR \"deep learning\" bird classifier \"passive acoustic monitoring\" occupancy OR abundance",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-SEM-09": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Studies generative AI assistants (e.g., LLM-based chatbots, AI copilots) as the intervention or treatment.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Uses a field experiment or randomized controlled experiment design (random or quasi-random assignment of AI access).",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Measures effects on worker productivity outcomes (e.g., output, speed, task completion, quality of work).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c4",
+    "text": "Participants are workers or professionals performing work tasks, not solely students or non-work settings.",
+    "kind": "content",
+    "must": false,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "(\"generative AI\" OR \"large language model\" OR ChatGPT OR copilot) productivity workers \"field experiment\" OR \"randomized experiment\" OR \"randomized controlled trial\"",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-SEM-10": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Study is a randomized controlled trial (randomized allocation with a control/placebo group).",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Intervention tested is a GLP-1 receptor agonist (e.g., exenatide, liraglutide, semaglutide, dulaglutide).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Participants have alcohol use disorder (or heavy/problematic drinking) and the trial targets its treatment.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c4",
+    "text": "Reports alcohol-related outcomes such as drinking quantity, heavy drinking days, craving, or alcohol self-administration.",
+    "kind": "content",
+    "must": false,
+    "evidence": "title_abstract"
+   }
+  ],
+  "gs_query": "randomized controlled trial (\"GLP-1 receptor agonist\" OR exenatide OR semaglutide OR liraglutide OR dulaglutide) \"alcohol use disorder\"",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-META-01": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Percy Liang is listed as a co-author of the paper.",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "metadata"
+   },
+   {
+    "id": "c2",
+    "text": "Tatsunori Hashimoto is listed as a co-author of the paper.",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "metadata"
+   },
+   {
+    "id": "c3",
+    "text": "The paper was published in 2023.",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "metadata"
+   }
+  ],
+  "gs_query": "author:\"Percy Liang\" author:\"Tatsunori Hashimoto\"",
+  "year_from": 2023,
+  "year_to": 2023
+ },
+ "OWN-META-02": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "The paper cites the PaSa paper (arXiv:2501.10120) in its references.",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c2",
+    "text": "The paper cites the LitSearch benchmark paper (arXiv:2407.18940) in its references.",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "PaSa LitSearch literature search agent benchmark",
+  "year_from": 2025,
+  "year_to": null
+ },
+ "OWN-META-03": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Danqi Chen is listed as an author of the paper.",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "metadata"
+   },
+   {
+    "id": "c2",
+    "text": "The Danqi Chen author is the one affiliated with Princeton University.",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "metadata"
+   },
+   {
+    "id": "c3",
+    "text": "The paper was published (or publicly released) in 2024.",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "metadata"
+   }
+  ],
+  "gs_query": "author:\"Danqi Chen\" Princeton",
+  "year_from": 2024,
+  "year_to": 2024
+ },
+ "OWN-META-04": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper is published in the journal Nature Machine Intelligence.",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "metadata"
+   },
+   {
+    "id": "c2",
+    "text": "Paper's publication year is 2025.",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "metadata"
+   },
+   {
+    "id": "c3",
+    "text": "At least one author is affiliated with ETH Zurich.",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "source:\"Nature Machine Intelligence\" \"ETH Zurich\"",
+  "year_from": 2025,
+  "year_to": 2025
+ },
+ "OWN-META-05": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper addresses code completion (predicting/generating subsequent code given context).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Paper uses retrieval augmentation: retrieving external code/documents/context to inform the completion model.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Paper published in 2023 or 2024.",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "metadata"
+   }
+  ],
+  "gs_query": "\"retrieval-augmented\" \"code completion\" OR \"retrieval augmented code completion\"",
+  "year_from": 2023,
+  "year_to": 2024
+ },
+ "OWN-META-06": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper addresses detecting machine-generated (AI/LLM-generated) text, e.g., distinguishing it from human-written text.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Paper is published at EMNLP 2024 (main conference or Findings).",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "metadata"
+   }
+  ],
+  "gs_query": "source:\"EMNLP\" detecting machine-generated text OR \"AI-generated text\" OR \"LLM-generated text\" detection",
+  "year_from": 2024,
+  "year_to": 2024
+ },
+ "OWN-META-07": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Kyle Lo is listed as an author of the paper.",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "metadata"
+   },
+   {
+    "id": "c2",
+    "text": "The paper presents or studies a tool, system, or interface designed to help people read scientific papers.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   }
+  ],
+  "gs_query": "author:\"Kyle Lo\" reading scientific papers interface OR tool OR reader",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-META-08": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper is published in the NeurIPS Datasets and Benchmarks track.",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "metadata"
+   },
+   {
+    "id": "c2",
+    "text": "Paper's focus is scientific literature understanding, e.g., processing, comprehending, or reasoning over scientific papers or scholarly documents.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Paper contributes a dataset or benchmark for evaluating or training models on scientific literature tasks.",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "title_abstract"
+   }
+  ],
+  "gs_query": "source:\"NeurIPS\" \"Datasets and Benchmarks\" scientific literature understanding benchmark papers",
+  "year_from": 2021,
+  "year_to": null
+ },
+ "OWN-META-09": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper addresses query expansion or query reformulation in information retrieval.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Expansion uses relevance feedback (user-judged or pseudo/blind feedback from retrieved documents).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Paper is an early/classic work in the field (e.g., published before ~2000).",
+    "kind": "metadata",
+    "must": false,
+    "evidence": "metadata"
+   },
+   {
+    "id": "c4",
+    "text": "Paper is highly cited or foundational for relevance feedback research.",
+    "kind": "metadata",
+    "must": false,
+    "evidence": "metadata"
+   }
+  ],
+  "gs_query": "\"relevance feedback\" \"query expansion\" information retrieval",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-META-10": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper uses reinforcement learning to train or fine-tune the agent (e.g., LLM policy optimization).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "The trained agent is a deep research agent: it performs multi-step search, browsing, or information gathering and synthesis to answer complex research questions.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Paper is recent (published in the most recent period, e.g., 2025 or later).",
+    "kind": "metadata",
+    "must": false,
+    "evidence": "metadata"
+   }
+  ],
+  "gs_query": "reinforcement learning \"deep research\" agents LLM web search training",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-HARD-08": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper introduces/releases a language model (not merely evaluates or uses one).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "The released model is open (open weights and/or open data, code, training details).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Model is developed/released by the Allen Institute for AI (Ai2), e.g., authors affiliated with Ai2.",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "metadata"
+   },
+   {
+    "id": "c4",
+    "text": "Model or paper was released/published in 2024.",
+    "kind": "metadata",
+    "must": true,
+    "evidence": "metadata"
+   }
+  ],
+  "gs_query": "open language model \"Allen Institute for AI\" OR \"AI2\" release weights training data",
+  "year_from": 2024,
+  "year_to": 2024
+ },
+ "CL-implicit-0003": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Proposes token-level input noising/perturbation during training as regularization for neural language models.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "On a standard newswire corpus (e.g., Penn Treebank), noised model achieves lower validation perplexity than unnoised baseline.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c3",
+    "text": "Reports that noising raises training perplexity relative to the unnoised model, indicating reduced overfitting.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c4",
+    "text": "Evaluates on a character-level Wikipedia corpus, where the noised model beats the unnoised model on validation.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c5",
+    "text": "Method is framed as noising/regularization, not synonym-replacement (thesaurus-based) data augmentation.",
+    "kind": "negation",
+    "must": true,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "data noising smoothing neural language models token-level noise regularization perplexity",
+  "year_from": null,
+  "year_to": null
+ },
+ "CL-implicit-0111": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Epidemic model operating at both aggregate population level and individualized (individual-level) risk/state level.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Includes an optimization framework for interventions (e.g., optimal control or optimization of mitigation strategies) jointly with the epidemic model.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Model is stochastic, showing final recovered and susceptible fractions varying widely across simulation runs.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c4",
+    "text": "Model includes an exposed compartment (SEIR-type), with results where peak infected exceeds peak exposed.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c5",
+    "text": "Underlying model type differs from that of 'Modeling strict age-targeted mitigation strategies for COVID-19' (e.g., not a deterministic age-structured compartmental ODE model).",
+    "kind": "negation",
+    "must": true,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "stochastic SEIR epidemic model aggregate and individual level risk intervention optimization",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-HARD-10": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper empirically compares DPO and PPO (RLHF) for aligning language models with human preferences.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "The comparison uses the same base models and same preference/training datasets for both DPO and PPO under controlled conditions.",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c3",
+    "text": "Reports performance outcomes (e.g., benchmark scores, win rates, reward) for both methods enabling a direct head-to-head conclusion.",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c4",
+    "text": "Discusses computational cost, efficiency, or training stability differences between DPO and PPO.",
+    "kind": "content",
+    "must": false,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c5",
+    "text": "Includes supervised fine-tuning baseline alongside DPO and PPO comparison.",
+    "kind": "content",
+    "must": false,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "DPO vs PPO comparison language model alignment human preferences RLHF controlled study",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-HARD-07": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "The paper is the original BERT paper introducing Bidirectional Encoder Representations from Transformers pre-training for language understanding.",
+    "kind": "identity",
+    "must": false,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "The paper is the original RoBERTa paper presenting a robustly optimized BERT pretraining approach.",
+    "kind": "identity",
+    "must": false,
+    "evidence": "title_abstract"
+   }
+  ],
+  "gs_query": "BERT pre-training deep bidirectional transformers OR RoBERTa robustly optimized BERT pretraining approach",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-HARD-01": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Proposes or studies a dense (embedding-based) retrieval or representation model.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Model targets scientific papers/scientific literature retrieval or scientific document representation.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Training does NOT rely on citation-graph signals (e.g., citation-based contrastive pairs or triplets).",
+    "kind": "negation",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c4",
+    "text": "Uses alternative training signals, e.g., unsupervised, synthetic queries, co-authorship-free text-only, or other non-citation supervision.",
+    "kind": "content",
+    "must": false,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "dense retrieval scientific papers embeddings without citation graph training unsupervised OR \"synthetic queries\" scientific document representation",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-HARD-02": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper studies gender bias (e.g., gender stereotypes, misgendering, gendered translation errors) in machine translation.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Evaluated translation direction(s) use a source language other than English.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c3",
+    "text": "Reports empirical analysis, evaluation, benchmark, or mitigation experiments on gender bias in MT outputs.",
+    "kind": "study_design",
+    "must": false,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "\"gender bias\" \"machine translation\" non-English source language",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-HARD-03": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper addresses fairness or bias in recommender systems.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "The fairness dimension studied is not primarily gender or race (e.g., not demographic protected attributes like gender/race).",
+    "kind": "negation",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Paper studies popularity bias or provider-side/item-side exposure fairness in recommendation.",
+    "kind": "content",
+    "must": false,
+    "evidence": "title_abstract"
+   }
+  ],
+  "gs_query": "recommender systems fairness \"popularity bias\" OR \"provider fairness\" OR \"item exposure fairness\" -gender -race",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-HARD-04": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper presents or describes a large language model whose weights are publicly released (open-weight).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "The model has more than 100 billion parameters.",
+    "kind": "numeric",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Paper publicly documents the pretraining data composition (sources, proportions, or mixture of the training corpus).",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "open-weight OR \"open-source\" large language model \"billion parameters\" pretraining data composition release weights",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-HARD-05": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Study is a randomized controlled trial (or reports results of one).",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Intervention is digital (internet, app, online, or automated) cognitive behavioral therapy for insomnia.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Trial randomized more than 1,000 participants.",
+    "kind": "numeric",
+    "must": true,
+    "evidence": "title_abstract"
+   }
+  ],
+  "gs_query": "randomized trial digital OR internet OR online \"cognitive behavioral therapy for insomnia\" OR CBT-I large-scale participants",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-HARD-06": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Paper introduces or describes a text retrieval benchmark/test collection (queries, documents, relevance judgments).",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "The benchmark's documents and/or queries are in a non-English language (monolingual non-English, multilingual, or cross-lingual).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "The benchmark's document collection contains at least one million documents (or passages).",
+    "kind": "numeric",
+    "must": true,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "non-English OR multilingual text retrieval benchmark \"million documents\" OR \"million passages\" test collection",
+  "year_from": null,
+  "year_to": null
+ },
+ "OWN-HARD-09": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Proposes or studies a machine unlearning method that removes the influence of specific training examples from a trained neural network.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Method avoids full retraining from scratch (e.g., approximate/efficient unlearning via fine-tuning, parameter updates, or partial retraining).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c3",
+    "text": "Motivated by privacy: erasing private or sensitive training data, e.g., data deletion requests or right to be forgotten.",
+    "kind": "content",
+    "must": false,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c4",
+    "text": "Targets forgetting of individual or specific samples (instance-level), not only whole classes or concepts.",
+    "kind": "content",
+    "must": false,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "machine unlearning neural network forget specific training examples privacy without retraining",
+  "year_from": null,
+  "year_to": null
+ },
+ "CL-unmet-0102": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Applies optimization to vehicle routing and trip assignment, involving vehicle rebalancing.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Models rebalancing as a flow network with capacity constraints.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c3",
+    "text": "Proof identifies a cut of saturated edges separating defective origins from defective destinations in the rebalancing flow network.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c4",
+    "text": "Shows every saturated edge necessarily belongs to the identified cut.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c5",
+    "text": "Shows the cut's outgoing capacity is less than its incoming capacity, deriving a contradiction.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "vehicle routing trip assignment rebalancing flow network saturated edges cut capacity proof",
+  "year_from": null,
+  "year_to": null
+ },
+ "CL-unmet-0123": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Proposes a hyperparameter optimization method combining Hyperband with Bayesian Optimization, achieving fast early performance and strong final convergence.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Reports speedups over standard Bayesian optimization at both early and late stages of optimization.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c3",
+    "text": "Compares regret across different time budgets against Random Search and Hyperband, showing competitive or lowest regret.",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c4",
+    "text": "Demonstrates parallel scaling with superlinear speedup beyond four workers.",
+    "kind": "numeric",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c5",
+    "text": "Experiments include tuning a Bayesian neural network with about 5 hyperparameters, with wall-clock efficiency results.",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "Hyperband Bayesian optimization combined hyperparameter optimization robust efficient scale parallel",
+  "year_from": null,
+  "year_to": null
+ },
+ "CL-unmet-0159": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Proposes a neural network framework abbreviated KODE for solving forward and inverse kinetic ODE problems.",
+    "kind": "identity",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Enforces species (mass) conservation directly via trigonometric transformations in the network, not post-hoc checking.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c3",
+    "text": "Uses two separate loss functions: a data-fidelity loss on observations and a physics loss aligning the surrogate model with the ODEs.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c4",
+    "text": "Tunes regularization via Pareto frontier analysis, identifying an efficient solution at the inflection point separating overfitting and basis slack regions.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c5",
+    "text": "Framework integrates data generation, an inverse-problem block, and a surrogate-model ODE engine within the neural network scheme.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "KODE neural network kinetic ODE forward inverse species conservation trigonometric Pareto frontier",
+  "year_from": null,
+  "year_to": null
+ },
+ "CL-unmet-0203": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Predicts limit order book bid and ask quantities/prices for stocks including MSFT, INTC, and JPM, reporting bid- versus ask-side test errors.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c2",
+    "text": "Compares against baselines including linear-kernel SVR, ridge regression, single-layer feedforward network, and gradient-boosted tree regression.",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c3",
+    "text": "Shows bid-side model loss curves with validation loss rising while training loss still decreases (overfitting).",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c4",
+    "text": "Plots hourly test loss against volume standard deviation, with MSFT generally higher than JPM and INTC, and bid points higher than ask for MSFT and JPM.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c5",
+    "text": "Uses Diebold–Mariano tests for pairwise predictive accuracy comparison rather than component ablation.",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c6",
+    "text": "Is a predictive modeling study, not a market simulation framework or Hawkes process estimation paper.",
+    "kind": "negation",
+    "must": true,
+    "evidence": "title_abstract"
+   }
+  ],
+  "gs_query": "limit order book bid ask prediction MSFT INTC JPM deep learning Diebold-Mariano ridge SVR gradient boosting",
+  "year_from": null,
+  "year_to": null
+ },
+ "CL-unmet-0253": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Shows a radio jet physically driving/clearing molecular gas from a galaxy's circumnuclear region via an expanding bubble (direct jet feedback).",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Presents CO emission maps with blue-shifted and redshifted gas on opposite sides of the radio jet axis.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c3",
+    "text": "Reports elevated CO velocity dispersion near the core with a ridge perpendicular to the jet.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c4",
+    "text": "Proposed model has the line of sight tracing only the near side of the expanding bubble.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c5",
+    "text": "Uses (or compares with) simulations of jet-ISM interaction showing lateral flows expanding as a bubble.",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "radio jet expanding bubble molecular gas CO circumnuclear low-luminosity radio galaxy feedback velocity dispersion perpendicular jet simulations",
+  "year_from": null,
+  "year_to": null
+ },
+ "CL-unmet-0289": {
+  "criteria": [
+   {
+    "id": "c1",
+    "text": "Proposes a deep learning method segmenting both white matter hyperintensities and stroke lesions in brain MRI.",
+    "kind": "content",
+    "must": true,
+    "evidence": "title_abstract"
+   },
+   {
+    "id": "c2",
+    "text": "Uses a U-shaped residual convolutional network (uResNet) with residual blocks combining 3×3 convolutions and 1×1 projections, batch normalization and ReLU.",
+    "kind": "content",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c3",
+    "text": "Trains on 2D patches sampled off-centre relative to lesions.",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c4",
+    "text": "Compares cross-entropy, weighted loss and Dice loss on WMH and stroke test data, and evaluates multiple input channel configurations (four-channel best for stroke Dice).",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "full_text"
+   },
+   {
+    "id": "c5",
+    "text": "Reports volume agreement (RMSE, r²) versus expert annotations, comparing with DeepMedic and LGA; method ranks first for WMH volume.",
+    "kind": "study_design",
+    "must": true,
+    "evidence": "full_text"
+   }
+  ],
+  "gs_query": "residual U-Net white matter hyperintensities stroke lesions segmentation MRI DeepMedic LGA",
+  "year_from": null,
+  "year_to": null
+ }
+}

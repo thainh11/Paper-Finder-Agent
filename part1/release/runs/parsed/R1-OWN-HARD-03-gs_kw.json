@@ -1,0 +1,189 @@
+{
+ "system": "gs",
+ "results": [
+  {
+   "rank": 1,
+   "title": "A graph-based approach for mitigating multi-sided exposure bias in recommender systems",
+   "url": "https://dl.acm.org/doi/abs/10.1145/3470948",
+   "authors": "M Mansoury , H Abdollahpouri , M Pechenizkiy …",
+   "year": 2021,
+   "venue": "… on Information Systems …",
+   "snippet": "… on exposure bias in recommender systems . The concept of popularity bias has been studied by … for improving exposure fairness items and suppliers in recommender systems . However, …"
+  },
+  {
+   "rank": 2,
+   "title": "Provider fairness and beyond-accuracy trade-offs in recommender systems",
+   "url": "https://arxiv.org/abs/2309.04250",
+   "authors": "S Karimi, HA Rahmani , M Naghiaei , L Safari",
+   "year": 2023,
+   "venue": "arXiv preprint arXiv …",
+   "snippet": "… distinct recommendation … provider fairness and recommendation quality. They also provide valuable insights into the trade-offs involved in achieving fairness in recommender systems , …"
+  },
+  {
+   "rank": 3,
+   "title": "Candidate Retrieval for Provider Fairness under Severe Recommendation Imbalance",
+   "url": "https://dl.acm.org/doi/abs/10.1145/3773078.3831819",
+   "authors": "P Dokoupil , L Boratto , L Peška",
+   "year": 2026,
+   "venue": "… Conference on Recommender Systems",
+   "snippet": "… [9], reducing popularity bias serves a fairness goal only … provider fairness in settings where majority–minority imbalances are present and may be further amplified by recommendation …"
+  },
+  {
+   "rank": 4,
+   "title": "Multisided fairness under limited item availability in recommender systems",
+   "url": "https://www.sciencedirect.com/science/article/pii/S002002552501062X",
+   "authors": "R Shafiloo , M Stratigi , J Peltonen , K Stefanidis",
+   "year": 2025,
+   "venue": "Information Sciences",
+   "snippet": "… In this work, we introduce a multisided fairness -aware framework for limited item recommendations that takes into account both consumer and provider fairness . Our proposed novel …"
+  },
+  {
+   "rank": 5,
+   "title": "The unfairness of popularity bias in book recommendation",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-031-09316-6_7",
+   "authors": "M Naghiaei , HA Rahmani , M Dehghan",
+   "year": 2022,
+   "venue": "… in Search and Recommendation",
+   "snippet": "… Tackling popularity bias can make the recommender system … A recommender system suffering from popularity bias would … personalization and fairness of popularity bias in Diverse and …"
+  },
+  {
+   "rank": 6,
+   "title": "Understanding and mitigating multi-sided exposure bias in recommender systems",
+   "url": "https://dl.acm.org/doi/abs/10.1145/3566100.3566103",
+   "authors": "M Mansoury",
+   "year": 2022,
+   "venue": "ACM SIGWEB Newsletter",
+   "snippet": "… The topic of fairness in recommender systems is concerned … in recommender systems for different sides in the system . In … suppliers by analyzing the recommendation outputs in terms …"
+  },
+  {
+   "rank": 7,
+   "title": "User-item matching for recommendation fairness",
+   "url": "https://ieeexplore.ieee.org/abstract/document/9541152/",
+   "authors": "Q Dong, SS Xie, WJ Li",
+   "year": 2021,
+   "venue": "IEEE Access",
+   "snippet": "… This paper is devoted to improve the item exposure fairness for item-providers’ objective, … To see whether this is a common phenomenon in recommender systems or not, we regard the …"
+  },
+  {
+   "rank": 8,
+   "title": "A two-stage calibration approach for mitigating bias and fairness in recommender systems",
+   "url": "https://dl.acm.org/doi/abs/10.1145/3605098.3636092",
+   "authors": "R Souza , M Manzato",
+   "year": 2024,
+   "venue": "Proceedings of the 39th ACM/SIGAPP …",
+   "snippet": "… We evaluate the effects of calibration in terms of precision, fairness , and popularity bias . We used the same metrics proposed by [12]. Additionally, we included the harmonic mean (or …"
+  },
+  {
+   "rank": 9,
+   "title": "The unfairness of popularity bias in recommendation",
+   "url": "https://arxiv.org/abs/1907.13286",
+   "authors": "H Abdollahpouri , M Mansoury , R Burke …",
+   "year": 2019,
+   "venue": "arXiv preprint arXiv …",
+   "snippet": "… popularity bias causes the recommendations to deviate from what the user expects to get from the recommender system . … In this work, however, we focus on the fairness of recommenda…"
+  },
+  {
+   "rank": 10,
+   "title": "Towards Fair Exposure in Recommender Systems: a Global Exposure-Aware Matrix Factorization Approach",
+   "url": "https://jidmis.org/index.php/jidmis/article/view/5396",
+   "authors": "MS Alshammari",
+   "year": 2026,
+   "venue": "Journal of Intelligent Decision Making and Information …",
+   "snippet": "… Fairness in recommender systems has evolved into a major … to concerns surrounding popularity bias , unequal exposure … of popularity bias and argued that recommendation systems …"
+  },
+  {
+   "rank": 11,
+   "title": "Correcting Popularity Bias in Recommender Systems via Item Loss Equalization",
+   "url": "https://arxiv.org/abs/2410.04830",
+   "authors": "J Prent, M Mansoury",
+   "year": 2024,
+   "venue": "arXiv preprint arXiv:2410.04830",
+   "snippet": "… of popularity bias by improving the exposure fairness for items. This is done by solving a minimum cost flow problem on the bipartite recommendation … that achieves the fairness goals by …"
+  },
+  {
+   "rank": 12,
+   "title": "Evaluation measures of individual item fairness for recommender systems: A critical study",
+   "url": "https://dl.acm.org/doi/abs/10.1145/3631943",
+   "authors": "TV Rampisela , M Maistro , T Ruotsalo …",
+   "year": 2024,
+   "venue": "… Recommender Systems",
+   "snippet": "… fairness in recommender systems . Specifically, we focus solely on exposure-based fairness … Individual item unfairness may occur due to popularity bias , which causes some items to be …"
+  },
+  {
+   "rank": 13,
+   "title": "User-centered evaluation of popularity bias in recommender systems",
+   "url": "https://dl.acm.org/doi/abs/10.1145/3450613.3456821",
+   "authors": "H Abdollahpouri , M Mansoury , R Burke …",
+   "year": 2021,
+   "venue": "Proceedings of the 29th …",
+   "snippet": "… popularity bias … popularity bias from the user-centered point of view. Finally, we investigate several state-of-the-art approaches proposed in recent years to mitigate popularity bias and …"
+  },
+  {
+   "rank": 14,
+   "title": "TWIX: Balancing Fairness and Utility in Item Exposure for Recommendation Systems",
+   "url": "https://sol.sbc.org.br/index.php/sbbd/article/view/37255",
+   "authors": "MS Maria de Lourdes , IC Chaves …",
+   "year": 2025,
+   "venue": "Simpósio Brasileiro de …",
+   "snippet": "… , recommendation systems … systems is the “rich-get-richer” phenomenon, also known as the Matthew Effect [Merton 1968]. In a recommendation system , it expresses a popularity bias …"
+  },
+  {
+   "rank": 15,
+   "title": "A Fairness-Aware Multi-Objective Recommendation Framework for Mitigating Creator Popularity Bias and Balancing User Utility and Engagement",
+   "url": "https://ijsrem.com/uploads/production/IJSREM67102_1788776911876.pdf",
+   "authors": "MA Srinivasan, G Satyavathy",
+   "year": 2026,
+   "venue": null,
+   "snippet": "… is therefore not simply to maximize fairness , but to identify a … fairness , popularity bias , user utility, and engagement. It synthesizes concepts and methods from recommender systems , fair …"
+  },
+  {
+   "rank": 16,
+   "title": "The Impact of Popularity Bias and Perceived Fairness on Intention to Use Recommender System in Indonesian E-Commerce",
+   "url": "https://ieeexplore.ieee.org/abstract/document/11435608/",
+   "authors": "VC Dewi, N Legowo",
+   "year": 2026,
+   "venue": "2026 30th International Conference on …",
+   "snippet": "… AI-based technologies namely recommender systems , such as Shopee, … how Popularity Bias (PB) affects Perceived Fairness (PF), also assesses the extent to which Perceived Fairness …"
+  },
+  {
+   "rank": 17,
+   "title": "Biases in recommendation system",
+   "url": "https://dl.acm.org/doi/abs/10.1145/3460231.3473897",
+   "authors": "S Bhadani",
+   "year": 2021,
+   "venue": "… of the 15th ACM conference on recommender systems",
+   "snippet": "… popularity bias can help us advance our understanding of machine biases and also lead to the development of more robust recommendation systems … of consumers and fairness to …"
+  },
+  {
+   "rank": 18,
+   "title": "Multi-sided exposure bias in recommendation",
+   "url": "https://arxiv.org/abs/2006.15772",
+   "authors": "H Abdollahpouri , M Mansoury",
+   "year": 2006,
+   "venue": "arXiv preprint arXiv:2006.15772",
+   "snippet": "… In this paper, we focus on the popularity bias problem which … However, as we discuss in [1], many recommender systems … relevance, fairness & satisfaction in recommendation systems . …"
+  },
+  {
+   "rank": 19,
+   "title": "Explaining recommendation fairness from a user/item perspective",
+   "url": "https://dl.acm.org/doi/abs/10.1145/3698877",
+   "authors": "J Li , Y Ren , M Sanderson , K Deng",
+   "year": 2024,
+   "venue": "… Transactions on Information Systems",
+   "snippet": "… This research introduces a novel methodology for understanding fairness in recommender systems … of item ratings predictions made for each user, distinct from item exposure fairness . …"
+  },
+  {
+   "rank": 20,
+   "title": "Longitudinal impact of preference biases on recommender systems' performance",
+   "url": "https://pubsonline.informs.org/doi/abs/10.1287/isre.2021.0133",
+   "authors": "M Zhou , J Zhang …",
+   "year": 2024,
+   "venue": "Information Systems …",
+   "snippet": "… Furthermore, given the impact of preference bias on the recommender systems ’ … of selection biases include popularity bias , which suggests users are more likely to be recommended , to …"
+  }
+ ],
+ "system_messages": [],
+ "trace": [],
+ "warnings": [],
+ "total_text": null
+}

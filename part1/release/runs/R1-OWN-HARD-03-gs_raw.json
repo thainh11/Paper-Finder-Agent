@@ -1,0 +1,219 @@
+{
+  "run_id": "R1-OWN-HARD-03-gs_raw",
+  "condition": "gs_raw",
+  "query_text": "Fairness in recommender systems papers that do not focus on gender or race, for example popularity bias or provider-side fairness",
+  "started_at": "2026-11-25T09:45:49.537Z",
+  "latency_s": 0.647,
+  "system_reported_s": 0.647,
+  "account": "google-signed-in",
+  "share_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Fairness+in+recommender+systems+papers+that+do+not+focus+on+gender+or+race%2C+for+example+popularity+bias+or+provider-side+fairness&btnG=",
+  "raw_capture": [
+    "runs/raw/R1-OWN-HARD-03-gs_raw.html"
+  ],
+  "system_messages": [],
+  "trace": [],
+  "clarification_reply": null,
+  "results": [
+    {
+      "rank": 1,
+      "title": "A deep dive into fairness, bias, threats, and privacy in recommender systems: Insights and future research",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3821405",
+      "authors": "F Roy , X Ding, KKR Choo",
+      "year": 2026,
+      "venue": "ACM Computing Surveys",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 2,
+      "title": "Bias and debias in recommender system: A survey and future directions",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3564284",
+      "authors": "J Chen , H Dong , X Wang , F Feng , M Wang …",
+      "year": 2023,
+      "venue": "… on Information Systems",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 3,
+      "title": "Understanding biases in ChatGPT-based recommender systems: Provider fairness, temporal stability, and recency",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3690655",
+      "authors": "Y Deldjoo",
+      "year": 2025,
+      "venue": "ACM Transactions on Recommender Systems",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 4,
+      "title": "The multisided complexity of fairness in recommender systems",
+      "url": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/21742",
+      "authors": "N Sonboli , R Burke , M Ekstrand , R Mehrotra",
+      "year": 2022,
+      "venue": "AI magazine",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 5,
+      "title": "Fairness in recommender systems: research landscape and future directions: Y. Deldjoo et al.",
+      "url": "https://link.springer.com/article/10.1007/s11257-023-09364-z",
+      "authors": "Y Deldjoo , D Jannach , A Bellogin , A Difonzo …",
+      "year": 2024,
+      "venue": "User Modeling and User …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 6,
+      "title": "Fairness in recommender systems: evaluation approaches and assurance strategies",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3604558",
+      "authors": "Y Wu , J Cao , G Xu",
+      "year": 2023,
+      "venue": "ACM Transactions on Knowledge Discovery from …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 7,
+      "title": "Fairness in recommender systems",
+      "url": "https://link.springer.com/chapter/10.1007/978-1-0716-2197-4_18",
+      "authors": "MD Ekstrand , A Das , R Burke , F Diaz",
+      "year": 2012,
+      "venue": "Recommender systems handbook",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 8,
+      "title": "A review on individual and multistakeholder fairness in tourism recommender systems",
+      "url": "https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2023.1168692/full",
+      "authors": "A Banerjee , P Banik, W Wörndl",
+      "year": 2023,
+      "venue": "Frontiers in big Data",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 9,
+      "title": "Bias vs Bias Dawn of Justice: A Fair Fight in Recommendation Systems",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-05962-8_15",
+      "authors": "TA Kheya , MR Bouadjenek , S Aryal",
+      "year": 2025,
+      "venue": "Joint European Conference on …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 10,
+      "title": "Fairness, unbias and user privacy in recommender systems",
+      "url": "https://hellanicus.lib.aegean.gr/items/e7a41a25-98ec-43eb-ab43-ed415255d89b",
+      "authors": "P Tzianara",
+      "year": 2023,
+      "venue": null,
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 11,
+      "title": "Interplay between upsampling and regularization for provider fairness in recommender systems",
+      "url": "https://link.springer.com/article/10.1007/s11257-021-09294-8",
+      "authors": "L Boratto , G Fenu, M Marras",
+      "year": 2021,
+      "venue": "User Modeling and User-Adapted …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 12,
+      "title": "Consumer-side fairness in recommender systems: a systematic survey of methods and evaluation: B. Vassøy, H. Langseth",
+      "url": "https://link.springer.com/article/10.1007/s10462-023-10663-5",
+      "authors": "B Vassøy, H Langseth",
+      "year": 2024,
+      "venue": "Artificial Intelligence Review",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 13,
+      "title": "Scoping fairness objectives and identifying fairness metrics for recommender systems: The practitioners' perspective",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3543507.3583204",
+      "authors": "JJ Smith , L Beattie , H Cramer",
+      "year": 2023,
+      "venue": "Proceedings of the ACM web conference …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 14,
+      "title": "Controlling the Fairness/Accuracy Tradeoff in Recommender Systems",
+      "url": "https://search.proquest.com/openview/cbead732d695acef578e851eac7628ee/1?pq-origsite=gscholar&cbl=18750&diss=y",
+      "authors": "N Sonboli",
+      "year": 2022,
+      "venue": null,
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 15,
+      "title": "Provider fairness and beyond-accuracy trade-offs in recommender systems",
+      "url": "https://arxiv.org/abs/2309.04250",
+      "authors": "S Karimi, HA Rahmani , M Naghiaei , L Safari",
+      "year": 2023,
+      "venue": "arXiv preprint arXiv …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 16,
+      "title": "4.2 Fairness Evaluation",
+      "url": "https://christinebauer.eu/publications/bauer-2024-dagstuhl-perspectives-fairness/bauer-2024-dagstuhl-perspectives-fairness.pdf",
+      "authors": "M Ekstrand , A Ferraro , M Maistro , M Slokom …",
+      "year": null,
+      "venue": "… Recommender Systems …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 17,
+      "title": "Fairness in search systems",
+      "url": "https://www.emerald.com/ftinr/article/18/3/262/1328689",
+      "authors": "Y Fang , A Singh , Z Tao",
+      "year": 2024,
+      "venue": "Foundations and Trends® in Information …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 18,
+      "title": "Examining the impact of multi-objective recommender systems on providers bias",
+      "url": "https://researchportal.tuni.fi/en/publications/examining-the-impact-of-multi-objective-recommender-systems-on-pr/",
+      "authors": "R Shafiloo , K Stefanidis",
+      "year": 2024,
+      "venue": "Workshops of the EDBT/ICDT Joint …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 19,
+      "title": "Measuring the Immeasurable Perspectives on Best Practices When Operationalizing Machine Learning Fairness for Recommender Systems",
+      "url": "https://search.proquest.com/openview/a622af12a89199e3bf8598ab6ca34be2/1?pq-origsite=gscholar&cbl=18750&diss=y",
+      "authors": "JJ Smith",
+      "year": 2025,
+      "venue": null,
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 20,
+      "title": "Unmasking gender bias in recommendation systems and enhancing category-aware fairness",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3696410.3714528",
+      "authors": "TA Kheya , MR Bouadjenek , S Aryal",
+      "year": 2025,
+      "venue": "Proceedings of the ACM on Web …",
+      "system_relevance": null,
+      "system_explanation": null
+    }
+  ],
+  "notes": "English UI, 20 results. Full 129-character query is in the box. latency_s is navigation start to domContentLoaded, when the 20-result document was present. The keydown stamp did not survive the navigation, so system_reported_s (domContentLoaded) is the same number. No year filter. No clarification."
+}

@@ -1,0 +1,233 @@
+{
+  "run_id": "PILOT-SEM-asta_fast",
+  "condition": "asta_fast",
+  "query_text": "Benchmarks for evaluating retrieval-augmented generation systems",
+  "started_at": "2026-11-25T08:20:22.406Z",
+  "latency_s": 50.1,
+  "account": "asta-signed-in",
+  "share_url": "https://asta.allen.ai/chat/00000000-0000-4000-8000-946f02efccc0",
+  "raw_capture": [
+    "runs/raw/PILOT-SEM-asta_fast.html"
+  ],
+  "system_messages": [
+    "Here are recent, central papers on benchmarks for evaluating retrieval-augmented generation (RAG) systems:",
+    "These cover both general and domain-specific RAG benchmarks, evaluation protocols, and comparative analyses. For a more exhaustive or in-depth review, switch to Deep search.",
+    "View 75 Papers"
+  ],
+  "trace": [
+    "Analyzing fine-grained user intent",
+    "Interpreted intent: Look for a set of papers",
+    "Content criteria: Search for \"benchmarks for evaluating retrieval-augmented generation systems\"",
+    "Running a quick search",
+    "Running keyword and semantic searches for \"benchmarks for evaluating retrieval-augmented generation systems\"",
+    "Following citations that were mentioned in relevant passages",
+    "Reranking candidate documents",
+    "Assessing relevance of retrieved papers",
+    "Found 7 relevant papers.",
+    "Found 63 perfectly relevant papers."
+  ],
+  "clarification_reply": null,
+  "results": [
+    {
+      "rank": 1,
+      "title": "Benchmarking Large Language Models in Retrieval-Augmented Generation",
+      "url": "https://api.semanticscholar.org/CorpusId:261530434",
+      "authors": "Jiawei Chen, Hong-Yu Lin, Xian-Pei Han, Le Sun",
+      "year": 2023,
+      "venue": "AAAI Conference on Artificial Intelligence",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Builds RGB, a dedicated RAG benchmark, and evaluates six LLMs on four RAG abilities to diagnose retrieval-augmented generation weaknesses."
+    },
+    {
+      "rank": 2,
+      "title": "Evaluation of Retrieval-Augmented Generation: A Survey",
+      "url": "https://api.semanticscholar.org/CorpusId:269758033",
+      "authors": "Hao Yu, Ao-Ran Gan, Kai Zhang, +2 Authors, Zhao-Feng Liu",
+      "year": 2024,
+      "venue": "arXiv.org",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Surveys RAG evaluation benchmarks and protocols, and compares retrieval/generation metrics like relevance, accuracy, and faithfulness across current datasets."
+    },
+    {
+      "rank": 3,
+      "title": "RAGAs: Automated Evaluation of Retrieval Augmented Generation",
+      "url": "https://api.semanticscholar.org/CorpusId:263152733",
+      "authors": "Shahul Es, J. James, Luis Espinosa-Anke, S. Schockaert",
+      "year": 2023,
+      "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Uses reference-free metrics to evaluate RAG pipelines, including retrieval quality, faithfulness, and generation quality."
+    },
+    {
+      "rank": 4,
+      "title": "Evaluating Retrieval Quality in Retrieval-Augmented Generation",
+      "url": "https://api.semanticscholar.org/CorpusId:269293655",
+      "authors": "Alireza Salemi, Hamed Zamani",
+      "year": 2024,
+      "venue": "Annual International ACM SIGIR Conference on Research and Development in Information Retrieval",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Uses eRAG to evaluate retrieval in RAG pipelines, comparing it against baseline methods with correlation and runtime/GPU-memory metrics across many datasets."
+    },
+    {
+      "rank": 5,
+      "title": "Searching for Best Practices in Retrieval-Augmented Generation",
+      "url": "https://api.semanticscholar.org/CorpusId:270870251",
+      "authors": "Xiao-Hua Wang, Zheng-Hua Wang, Xuan Gao, +10 Authors, Xuan-Jing Huang",
+      "year": 2024,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Introduces a RAG evaluation benchmark and metrics, then experimentally compares alternative RAG module choices to identify best practices and efficiency-performance tradeoffs."
+    },
+    {
+      "rank": 6,
+      "title": "CRUD-RAG: A Comprehensive Chinese Benchmark for Retrieval-Augmented Generation of Large Language Models",
+      "url": "https://api.semanticscholar.org/CorpusId:267320876",
+      "authors": "Yuanjie Lyu, Zhi-Yu Li, Si-Min Niu, +6 Authors, En-Hong Chen",
+      "year": 2024,
+      "venue": "ACM Trans. Inf. Syst.",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Constructs a Chinese RAG benchmark covering CRUD scenarios and evaluates system components with multiple metrics, including comparative experiments across application settings."
+    },
+    {
+      "rank": 7,
+      "title": "Fact, Fetch, and Reason: A Unified Evaluation of Retrieval-Augmented Generation",
+      "url": "https://api.semanticscholar.org/CorpusId:272753636",
+      "authors": "Satyapriya Krishna, Kalpesh Krishna, An-Had Mohananey, +3 Authors, Manaal Faruqui",
+      "year": 2024,
+      "venue": "North American Chapter of the Association for Computational Linguistics",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Proposes FRAMES as a unified RAG evaluation dataset, and reports baseline versus multi-step retrieval accuracy gains on challenging multi-hop questions."
+    },
+    {
+      "rank": 8,
+      "title": "RAGBench: Explainable Benchmark for Retrieval-Augmented Generation Systems",
+      "url": "https://api.semanticscholar.org/CorpusId:271218596",
+      "authors": "Robert Friel, M. Belyi, Atindriyo Sanyal",
+      "year": 2024,
+      "venue": "arXiv.org",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Introduces RAGBench and TRACe for evaluating RAG systems, with large-scale benchmark data and benchmarking results comparing LLM judges against a fine-tuned RoBERTa model."
+    },
+    {
+      "rank": 9,
+      "title": "Benchmarking Retrieval-Augmented Generation for Medicine",
+      "url": "https://api.semanticscholar.org/CorpusId:267760025",
+      "authors": "Guang-Zhi Xiong, Qiao Jin, Zhi-Yong Lu, Ai-Dong Zhang",
+      "year": 2024,
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Introduces MIRAGE benchmark and MedRAG toolkit for medical RAG, with large-scale experiments comparing corpora, retrievers, and LLM backbones plus accuracy gains and scaling effects."
+    },
+    {
+      "rank": 10,
+      "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+      "url": "https://api.semanticscholar.org/CorpusId:266359151",
+      "authors": "Yun-Fan Gao, Yun Xiong, Xin-Yu Gao, +7 Authors, Hao-Fen Wang",
+      "year": 2023,
+      "venue": "arXiv.org",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Surveys RAG system architectures and evaluation, including benchmarks like RGB, RECALL, and CRUD plus quality scores for retrieval and generation assessment."
+    },
+    {
+      "rank": 11,
+      "title": "MemoRAG: Boosting Long Context Processing with Global Memory-Enhanced Retrieval Augmentation",
+      "url": "https://api.semanticscholar.org/CorpusId:272525276",
+      "authors": "Hong-Jin Qian, Zheng Liu, Peitian Zhang, +3 Authors, Tie-Jun Huang",
+      "year": 2024,
+      "venue": "The Web Conference",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Proposes MemoRAG, a memory-inspired RAG system, and evaluates it against standard RAG on 13 benchmarks plus the new ULTRADOMAIN benchmark."
+    },
+    {
+      "rank": 12,
+      "title": "UDA: A Benchmark Suite for Retrieval Augmented Generation in Real-world Document Analysis",
+      "url": "https://api.semanticscholar.org/CorpusId:270688186",
+      "authors": "Yu-Long Hui, Yao Lu, Huan-Chen Zhang",
+      "year": 2024,
+      "venue": "Neural Information Processing Systems",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Introduces a real-world RAG benchmark with expert-annotated QA pairs and evaluates multiple LLM/RAG document-analysis systems across domains and query types."
+    },
+    {
+      "rank": 13,
+      "title": "BERGEN: A Benchmarking Library for Retrieval-Augmented Generation",
+      "url": "https://api.semanticscholar.org/CorpusId:270870632",
+      "authors": "David Rau, Hervé Déjean, Nadezhda Chirkova, +3 Authors, Vassilina Nikoulina",
+      "year": 2024,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Provides a benchmarking library for RAG, standardizes evaluation practices, and compares retrievers, rerankers, LLMs, datasets, and metrics in QA experiments."
+    },
+    {
+      "rank": 14,
+      "title": "MTRAG: A Multi-Turn Conversational Benchmark for Evaluating Retrieval-Augmented Generation Systems",
+      "url": "https://api.semanticscholar.org/CorpusId:275342782",
+      "authors": "Yannis Katsis, Sara Rosenthal, Kshitij P. Fadnis, +6 Authors, Marina Danilevsky",
+      "year": 2025,
+      "venue": "Transactions of the Association for Computational Linguistics",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Introduces mtRAG, a human-generated multi-turn benchmark for RAG evaluation, and reports human/automatic results showing state-of-the-art systems struggle on later-turn and unanswerable cases."
+    },
+    {
+      "rank": 15,
+      "title": "MIRAGE: A Metric-Intensive Benchmark for Retrieval-Augmented Generation Evaluation",
+      "url": "https://api.semanticscholar.org/CorpusId:278033562",
+      "authors": "Chanhee Park, Hyeonseok Moon, Chanjun Park, Heu-Jeoung Lim",
+      "year": 2025,
+      "venue": "North American Chapter of the Association for Computational Linguistics",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Uses a dedicated QA benchmark and new metrics to evaluate retrieval and generation components across retriever-LLM configurations."
+    },
+    {
+      "rank": 16,
+      "title": "MRAG-Bench: Vision-Centric Evaluation for Retrieval-Augmented Multimodal Models",
+      "url": "https://api.semanticscholar.org/CorpusId:273233509",
+      "authors": "Wenbo Hu, Jia-Chen Gu, Zi-Yi Dou, +3 Authors, Nan-Yun Peng",
+      "year": 2024,
+      "venue": "International Conference on Learning Representations",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Introduces MRAG-Bench for evaluating retrieval-augmented multimodal models, and reports comparative results across 14 LVLMs with analysis of image vs text augmentation gains."
+    },
+    {
+      "rank": 17,
+      "title": "DomainRAG: A Chinese Benchmark for Evaluating Domain-specific Retrieval-Augmented Generation",
+      "url": "https://api.semanticscholar.org/CorpusId:270370889",
+      "authors": "Shuting Wang, Jiongnan Liu, Jiehan Cheng, +4 Authors, Zhi-Cheng Dou",
+      "year": 2024,
+      "venue": "arXiv.org",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Introduces a domain-specific Chinese RAG benchmark with six ability-focused datasets and evaluates multiple LLMs on expert-domain retrieval and generation tasks."
+    },
+    {
+      "rank": 18,
+      "title": "CoFE-RAG: A Comprehensive Full-chain Evaluation Framework for Retrieval-Augmented Generation with Enhanced Data Diversity",
+      "url": "https://api.semanticscholar.org/CorpusId:273375021",
+      "authors": "Jin-Tao Liu, Rui-Xue Ding, Linhao Zhang, +1 Authors, Fie Huang",
+      "year": 2024,
+      "venue": "arXiv.org",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Proposes a full-chain RAG evaluation framework and benchmark dataset, with experiments benchmarking retrieval, reranking, and generation stages."
+    },
+    {
+      "rank": 19,
+      "title": "Multi-Source Knowledge Pruning for Retrieval-Augmented Generation: A Benchmark and Empirical Study",
+      "url": "https://api.semanticscholar.org/CorpusId:272827997",
+      "authors": "Shuo Yu, Ming-Yue Cheng, Qi Liu, +5 Authors, En-Hong Chen",
+      "year": 2024,
+      "venue": "International Conference on Information and Knowledge Management",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Standardizes a multi-source RAG benchmark, introduces PruningRAG for multi-granularity pruning, and reports experimental results on the dataset."
+    },
+    {
+      "rank": 20,
+      "title": "IRSC: A Zero-shot Evaluation Benchmark for Information Retrieval through Semantic Comprehension in Retrieval-Augmented Generation Scenarios",
+      "url": "https://api.semanticscholar.org/CorpusId:272831924",
+      "authors": "Hai Lin, Shaoxiong Zhan, Junyou Su, +1 Authors, Hui Wang",
+      "year": 2024,
+      "venue": "arXiv.org",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Introduces the IRSC benchmark and SSCI/RCCI metrics for multilingual RAG retrieval tasks, and evaluates embedding models such as Snowflake-Arctic, BGE, GTE, and M3E."
+    }
+  ],
+  "notes": "HTML saved: runs/raw/PILOT-SEM-asta_fast.html. Captured after View steps was expanded and before the diligent follow-up. Scripts, styles, and svg removed."
+}

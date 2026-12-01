@@ -1,0 +1,14 @@
+qid,condition,category,subtype,source,split,class,gold_recall@20,judged_coverage,latency_s,p@10,score,weak_evidence_share
+OWN-HARD-03,asta_diligent,HARD,negation,own,heldout,set_finding,,1.0,215,1.0,0.9485755875406442,0.05
+OWN-HARD-03,asta_fast,HARD,negation,own,heldout,set_finding,,1.0,69.573,1.0,0.9070338372240406,0.2
+OWN-HARD-03,gs_kw,HARD,negation,own,heldout,set_finding,,1.0,3.846,1.0,1.0,0.45
+OWN-HARD-03,gs_raw,HARD,negation,own,heldout,set_finding,,1.0,0.647,1.0,0.8197783394530713,0.5
+OWN-HARD-03,pf_diligent,HARD,negation,own,heldout,set_finding,,1.0,104.24,1.0,1.0,0.35
+OWN-HARD-03,pf_fast,HARD,negation,own,heldout,set_finding,,1.0,41.87,1.0,1.0,0.4
+OWN-HARD-03,scholar_labs,HARD,negation,own,heldout,set_finding,,1.0,6.479,1.0,0.9763079363785949,0.45
+OWN-HARD-04,asta_diligent,HARD,numeric,own,dev,set_finding,1.0,1.0,297,0.2,0.3905745210037927,0.0
+OWN-HARD-04,asta_fast,HARD,numeric,own,dev,set_finding,0.0,1.0,65.296,0.1,0.18063329981345963,0.05
+OWN-HARD-04,gs_raw,HARD,numeric,own,dev,set_finding,0.0,1.0,2.495,0.0,0.0,0.3
+OWN-HARD-04,pf_diligent,HARD,numeric,own,dev,set_finding,1.0,1.0,53.8,0.2,0.19848597923105954,0.05
+OWN-HARD-04,pf_fast,HARD,numeric,own,dev,set_finding,1.0,1.0,39.79,0.2,0.1961938520643657,0.05
+OWN-HARD-04,scholar_labs,HARD,numeric,own,dev,set_finding,1.0,1.0,8.331,0.7,0.7970823825910466,0.16666666666666666

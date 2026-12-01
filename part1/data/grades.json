@@ -1,0 +1,1563 @@
+{
+ "OWN-HARD-03": {
+  "U:42013359be67": {
+   "grade": 2,
+   "level": "none",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "unknown",
+    "c3": "unknown"
+   }
+  },
+  "U:9245a34483cc": {
+   "grade": 3,
+   "level": "none",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "U:a6103a7775b3": {
+   "grade": 2,
+   "level": "none",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "unknown",
+    "c3": "unknown"
+   }
+  },
+  "U:cc8451cdbd3c": {
+   "grade": 3,
+   "level": "none",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "U:fe3c9c3ccb26": {
+   "grade": 1,
+   "level": "none",
+   "verdicts": {
+    "c1": "unknown",
+    "c2": "unknown",
+    "c3": "unknown"
+   }
+  },
+  "W2748058847": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W2793995607": {
+   "grade": 2,
+   "level": "none",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "unknown",
+    "c3": "partial"
+   }
+  },
+  "W2891340679": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W2897955056": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W2920187767": {
+   "grade": 2,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "partial",
+    "c3": "satisfied"
+   }
+  },
+  "W2964427276": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W2979588656": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W3013883343": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W3033722626": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W3035523484": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "not_satisfied"
+   }
+  },
+  "W3037735837": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W3044183127": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W3080925373": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W3092103025": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W3115418111": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W3116873649": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W3134330728": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W3153182568": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "partial"
+   }
+  },
+  "W3153915279": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "partial"
+   }
+  },
+  "W3155877950": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W3163155381": {
+   "grade": 2,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "partial",
+    "c3": "not_satisfied"
+   }
+  },
+  "W3182641134": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W3199150109": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W3200027692": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W3200687128": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4212951676": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4224950663": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4282027681": {
+   "grade": 2,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "partial",
+    "c3": "partial"
+   }
+  },
+  "W4283158550": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4283328594": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4284677642": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4284697165": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4284713500": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4285250682": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4285279339": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4288058249": {
+   "grade": 2,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "partial",
+    "c3": "partial"
+   }
+  },
+  "W4296448351": {
+   "grade": 2,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "partial",
+    "c3": "satisfied"
+   }
+  },
+  "W4296448463": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4297899430": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4298113260": {
+   "grade": 3,
+   "level": "none",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4298289297": {
+   "grade": 2,
+   "level": "none",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "unknown",
+    "c3": "unknown"
+   }
+  },
+  "W4366782941": {
+   "grade": 2,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "partial",
+    "c3": "satisfied"
+   }
+  },
+  "W4367046988": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "unknown"
+   }
+  },
+  "W4367047007": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4378515509": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4379256068": {
+   "grade": 2,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "partial",
+    "c3": "satisfied"
+   }
+  },
+  "W4380323660": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "partial"
+   }
+  },
+  "W4386617521": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4386875523": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4387390297": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4388540026": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4388862874": {
+   "grade": 2,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "satisfied",
+    "c3": "partial"
+   }
+  },
+  "W4391591391": {
+   "grade": 2,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "partial",
+    "c3": "partial"
+   }
+  },
+  "W4392305753": {
+   "grade": 2,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "partial",
+    "c3": "satisfied"
+   }
+  },
+  "W4392357097": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4392460468": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4393281585": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "not_satisfied"
+   }
+  },
+  "W4398169514": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4398186459": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4400065014": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4400261185": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4401958727": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4403155149": {
+   "grade": 2,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "partial",
+    "c3": "unknown"
+   }
+  },
+  "W4403220393": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4403323905": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4403747611": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4404914586": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4405738088": {
+   "grade": 1,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "unknown",
+    "c3": "unknown"
+   }
+  },
+  "W4405864881": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4407753652": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4409671447": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "not_satisfied"
+   }
+  },
+  "W4412378064": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4414034831": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4415378691": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4416197676": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4416535457": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W6960339431": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W7084497587": {
+   "grade": 2,
+   "level": "none",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "unknown",
+    "c3": "unknown"
+   }
+  },
+  "W7112716631": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "partial"
+   }
+  },
+  "W7123408177": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W7132875803": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W7140143761": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W7143539159": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W7211916863": {
+   "grade": 3,
+   "level": "none",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W7214400220": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W7225862525": {
+   "grade": 3,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  }
+ },
+ "OWN-HARD-04": {
+  "U:5f92052fa50e": {
+   "grade": 1,
+   "level": "none",
+   "verdicts": {
+    "c1": "unknown",
+    "c2": "unknown",
+    "c3": "unknown"
+   }
+  },
+  "U:5ff59bdfe98f": {
+   "grade": 0,
+   "level": "none",
+   "verdicts": {
+    "c1": "not_satisfied",
+    "c2": "unknown",
+    "c3": "unknown"
+   }
+  },
+  "U:7346282b8ece": {
+   "grade": 1,
+   "level": "none",
+   "verdicts": {
+    "c1": "unknown",
+    "c2": "unknown",
+    "c3": "unknown"
+   }
+  },
+  "U:ac5d888ec0d3": {
+   "grade": 1,
+   "level": "none",
+   "verdicts": {
+    "c1": "unknown",
+    "c2": "unknown",
+    "c3": "unknown"
+   }
+  },
+  "U:fa5a2a566ec9": {
+   "grade": 1,
+   "level": "none",
+   "verdicts": {
+    "c1": "unknown",
+    "c2": "unknown",
+    "c3": "partial"
+   }
+  },
+  "W3118781290": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "not_satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W3169113923": {
+   "grade": 1,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W3176617251": {
+   "grade": 2,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "partial"
+   }
+  },
+  "W3207699717": {
+   "grade": 2,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "unknown",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4221167110": {
+   "grade": 2,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "unknown",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4224308101": {
+   "grade": 2,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "unknown",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4229005866": {
+   "grade": 2,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4303443398": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4307225507": {
+   "grade": 2,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4308760226": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4323717733": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4353007081": {
+   "grade": 2,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "unknown",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4362655426": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4375959372": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "not_satisfied",
+    "c3": "not_satisfied"
+   }
+  },
+  "W4378713418": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "partial",
+    "c3": "partial"
+   }
+  },
+  "W4379468930": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4385573636": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "not_satisfied",
+    "c3": "partial"
+   }
+  },
+  "W4385574005": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "partial",
+    "c3": "partial"
+   }
+  },
+  "W4386228578": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "partial"
+   }
+  },
+  "W4387725649": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "partial"
+   }
+  },
+  "W4388032098": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "not_satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4388093429": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4389157038": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4389523716": {
+   "grade": 2,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "partial"
+   }
+  },
+  "W4389708455": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4389814663": {
+   "grade": 3,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4390215452": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "partial"
+   }
+  },
+  "W4391632217": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4395443230": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4396700714": {
+   "grade": 1,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "partial",
+    "c3": "partial"
+   }
+  },
+  "W4396815229": {
+   "grade": 2,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "partial"
+   }
+  },
+  "W4399251448": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4399413122": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "not_satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4399758650": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "partial",
+    "c3": "partial"
+   }
+  },
+  "W4399837985": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "partial",
+    "c3": "partial"
+   }
+  },
+  "W4401042685": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "not_satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4401306886": {
+   "grade": 2,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "partial"
+   }
+  },
+  "W4402670220": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4402671223": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "partial"
+   }
+  },
+  "W4402671286": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4402684243": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "partial"
+   }
+  },
+  "W4402705130": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4402705597": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "partial",
+    "c3": "partial"
+   }
+  },
+  "W4402890475": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "not_satisfied",
+    "c2": "partial",
+    "c3": "not_satisfied"
+   }
+  },
+  "W4402955413": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4404782140": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "partial",
+    "c3": "partial"
+   }
+  },
+  "W4404782562": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "not_satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4405842131": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "not_satisfied",
+    "c2": "not_satisfied",
+    "c3": "not_satisfied"
+   }
+  },
+  "W4406032137": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4406366945": {
+   "grade": 0,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "partial",
+    "c3": "not_satisfied"
+   }
+  },
+  "W4409152738": {
+   "grade": 2,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "partial",
+    "c3": "satisfied"
+   }
+  },
+  "W4410061981": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "not_satisfied",
+    "c2": "not_satisfied",
+    "c3": "not_satisfied"
+   }
+  },
+  "W4412889664": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4412945742": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4413147844": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "partial"
+   }
+  },
+  "W4414397450": {
+   "grade": 1,
+   "level": "none",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "unknown",
+    "c3": "unknown"
+   }
+  },
+  "W4414898027": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4415334157": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "not_satisfied",
+    "c2": "not_satisfied",
+    "c3": "not_satisfied"
+   }
+  },
+  "W4415795709": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4415798387": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4415798713": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4416035641": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4416076770": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4416105355": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W4416111891": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "partial",
+    "c3": "partial"
+   }
+  },
+  "W4416176259": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W7101840183": {
+   "grade": 2,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "satisfied",
+    "c3": "partial"
+   }
+  },
+  "W7110811643": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W7124687069": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "partial",
+    "c3": "not_satisfied"
+   }
+  },
+  "W7147601973": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W7152738151": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "partial",
+    "c3": "not_satisfied"
+   }
+  },
+  "W7160157346": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W7162484522": {
+   "grade": 1,
+   "level": "abstract",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "unknown",
+    "c3": "unknown"
+   }
+  },
+  "W7202272092": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "not_satisfied",
+    "c2": "not_satisfied",
+    "c3": "not_satisfied"
+   }
+  },
+  "W7204748981": {
+   "grade": 0,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "partial",
+    "c2": "partial",
+    "c3": "not_satisfied"
+   }
+  },
+  "W7214930272": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  },
+  "W7221822215": {
+   "grade": 1,
+   "level": "fulltext",
+   "verdicts": {
+    "c1": "satisfied",
+    "c2": "not_satisfied",
+    "c3": "satisfied"
+   }
+  }
+ }
+}

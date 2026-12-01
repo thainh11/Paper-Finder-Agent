@@ -1,0 +1,26 @@
+{
+  "run_id": "PILOT-NAV-scholar_labs",
+  "condition": "scholar_labs",
+  "query_text": "the Segment Anything paper",
+  "started_at": "2026-11-25T07:54:50.395Z",
+  "latency_s": 2.73,
+  "account": "google-signed-in",
+  "share_url": "https://scholar.google.com/scholar_labs/search/session/9791267262969176643?hl=en",
+  "raw_capture": [
+    "runs/raw/PILOT-NAV-scholar_labs.html"
+  ],
+  "system_messages": [
+    "Found 0 relevant results",
+    "Scholar Labs is currently not designed for queries like this.",
+    "Suggestions:",
+    "Try a different question",
+    "Try your query on Google Scholar"
+  ],
+  "trace": [
+    "Analyzing your question",
+    "Looking for results..."
+  ],
+  "clarification_reply": null,
+  "results": [],
+  "notes": "Labs refused this navigational query and returned no papers. latency_s is the session_data response duration (2.73s) measured from the Enter that submitted the query. Standing footer 'Scholar Labs is experimental and can make mistakes.' was visible. No clarification question was asked, so the fixed reply was not sent."
+}

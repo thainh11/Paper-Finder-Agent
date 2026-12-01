@@ -1,0 +1,2515 @@
+{
+ "PILOT-NAV-asta_fast": [
+  {
+   "rank": 1,
+   "title": "Segment Anything",
+   "w": "W4390874575",
+   "via": "arxiv_id"
+  }
+ ],
+ "PILOT-NAV-gs_raw": [
+  {
+   "rank": 1,
+   "title": "Segment anything",
+   "w": "W4390874575",
+   "via": "oa_title"
+  },
+  {
+   "rank": 2,
+   "title": "A comprehensive survey on segment anything model for vision and beyond",
+   "w": "W4376653674",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 3,
+   "title": "Segment anything: A review",
+   "w": "W4404240912",
+   "via": "oa_title"
+  },
+  {
+   "rank": 4,
+   "title": "Segment anything, from space?",
+   "w": "W4394597311",
+   "via": "oa_title"
+  },
+  {
+   "rank": 5,
+   "title": "Segment anything is not always perfect: An investigation of sam on different real-world applications",
+   "w": "W4394758452",
+   "via": "doi"
+  },
+  {
+   "rank": 6,
+   "title": "Segment anything without supervision",
+   "w": "W4415800413",
+   "via": "crossref"
+  },
+  {
+   "rank": 7,
+   "title": "Fast segment anything",
+   "w": "W4381714048",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 8,
+   "title": "Segment anything in high quality",
+   "w": "W7133191568",
+   "via": "crossref"
+  },
+  {
+   "rank": 9,
+   "title": "An empirical study on the robustness of the segment anything model (sam)",
+   "w": "W4380361480",
+   "via": "crossref"
+  },
+  {
+   "rank": 10,
+   "title": "The Segment Anything Model (SAM) for accelerating the smart farming revolution",
+   "w": "W4388666409",
+   "via": "crossref"
+  },
+  {
+   "rank": 11,
+   "title": "Stable segment anything model",
+   "w": "W4389116329",
+   "via": "oa_title"
+  },
+  {
+   "rank": 12,
+   "title": "Remote SAMsing: From segment anything to segment everything",
+   "w": "W7160158834",
+   "via": "crossref"
+  },
+  {
+   "rank": 13,
+   "title": "Segment Anything in Context with Vision Foundation Models: Y. Liu et al.",
+   "w": "W4412809105",
+   "via": "doi"
+  },
+  {
+   "rank": 14,
+   "title": "Segment Anything Model",
+   "w": "U:3e3a64d1c04c",
+   "via": "unresolved"
+  },
+  {
+   "rank": 15,
+   "title": "Segment anything model for medical image segmentation: Current applications and future directions",
+   "w": "W4392203599",
+   "via": "crossref"
+  },
+  {
+   "rank": 16,
+   "title": "X-sam: From segment anything to any segmentation",
+   "w": "W7138251283",
+   "via": "oa_title"
+  },
+  {
+   "rank": 17,
+   "title": "Segment anything model for medical image analysis: an experimental study",
+   "w": "W4385481295",
+   "via": "crossref"
+  },
+  {
+   "rank": 18,
+   "title": "Segment anything model can not segment anything: Assessing ai foundation model's generalizability in permafrost mapping",
+   "w": "W4392154986",
+   "via": "crossref"
+  },
+  {
+   "rank": 19,
+   "title": "From sam to cams: Exploring segment anything model for weakly supervised semantic segmentation",
+   "w": "W4402753685",
+   "via": "crossref"
+  },
+  {
+   "rank": 20,
+   "title": "Sam-path: A segment anything model for semantic segmentation in digital pathology",
+   "w": "W4389213185",
+   "via": "doi"
+  }
+ ],
+ "PILOT-NAV-scholar_labs": [],
+ "PILOT-SEM-asta_diligent": [
+  {
+   "rank": 1,
+   "title": "Evaluation of Retrieval-Augmented Generation: A Survey",
+   "w": "W4406771321",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 2,
+   "title": "RAGAs: Automated Evaluation of Retrieval Augmented Generation",
+   "w": "W4411630045",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 3,
+   "title": "Benchmarking Large Language Models in Retrieval-Augmented Generation",
+   "w": "W4393147129",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 4,
+   "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+   "w": "W4389984066",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 5,
+   "title": "MultiHop-RAG: Benchmarking Retrieval-Augmented Generation for Multi-Hop Queries",
+   "w": "W4391376072",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 6,
+   "title": "ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems",
+   "w": "W4401042808",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 7,
+   "title": "Evaluating Retrieval Quality in Retrieval-Augmented Generation",
+   "w": "W4400526126",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 8,
+   "title": "Fact, Fetch, and Reason: A Unified Evaluation of Retrieval-Augmented Generation",
+   "w": "W4411119426",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 9,
+   "title": "Searching for Best Practices in Retrieval-Augmented Generation",
+   "w": "W4404782883",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 10,
+   "title": "Benchmarking Retrieval-Augmented Generation for Medicine",
+   "w": "W4402670290",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 11,
+   "title": "RAGBench: Explainable Benchmark for Retrieval-Augmented Generation Systems",
+   "w": "W4403753183",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 12,
+   "title": "CRUD-RAG: A Comprehensive Chinese Benchmark for Retrieval-Augmented Generation of Large Language Models",
+   "w": "W4403560390",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 13,
+   "title": "A Survey on Retrieval-Augmented Text Generation for Large Language Models",
+   "w": "W4394947112",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 14,
+   "title": "RAGChecker: A Fine-grained Framework for Diagnosing Retrieval-Augmented Generation",
+   "w": "W4415798436",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 15,
+   "title": "CRAG - Comprehensive RAG Benchmark",
+   "w": "W4415799040",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 16,
+   "title": "Graph Retrieval-Augmented Generation: A Survey",
+   "w": "W4416379250",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 17,
+   "title": "InstructRAG: Instructing Retrieval-Augmented Generation via Self-Synthesized Rationales",
+   "w": "W4399913017",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 18,
+   "title": "Enhancing Noise Robustness of Retrieval-Augmented Language Models with Adaptive Adversarial Training",
+   "w": "W4402671700",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 19,
+   "title": "RepoCoder: Repository-Level Code Completion Through Iterative Retrieval and Generation",
+   "w": "W4389519225",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 20,
+   "title": "Astute RAG: Overcoming Imperfect Retrieval Augmentation and Knowledge Conflicts for Large Language Models",
+   "w": "W4412889733",
+   "via": "arxiv_id"
+  }
+ ],
+ "PILOT-SEM-asta_fast": [
+  {
+   "rank": 1,
+   "title": "Benchmarking Large Language Models in Retrieval-Augmented Generation",
+   "w": "W4393147129",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 2,
+   "title": "Evaluation of Retrieval-Augmented Generation: A Survey",
+   "w": "W4406771321",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 3,
+   "title": "RAGAs: Automated Evaluation of Retrieval Augmented Generation",
+   "w": "W4411630045",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 4,
+   "title": "Evaluating Retrieval Quality in Retrieval-Augmented Generation",
+   "w": "W4400526126",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 5,
+   "title": "Searching for Best Practices in Retrieval-Augmented Generation",
+   "w": "W4404782883",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 6,
+   "title": "CRUD-RAG: A Comprehensive Chinese Benchmark for Retrieval-Augmented Generation of Large Language Models",
+   "w": "W4403560390",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 7,
+   "title": "Fact, Fetch, and Reason: A Unified Evaluation of Retrieval-Augmented Generation",
+   "w": "W4411119426",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 8,
+   "title": "RAGBench: Explainable Benchmark for Retrieval-Augmented Generation Systems",
+   "w": "W4403753183",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 9,
+   "title": "Benchmarking Retrieval-Augmented Generation for Medicine",
+   "w": "W4402670290",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 10,
+   "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+   "w": "W4389984066",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 11,
+   "title": "MemoRAG: Boosting Long Context Processing with Global Memory-Enhanced Retrieval Augmentation",
+   "w": "W4410089611",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 12,
+   "title": "UDA: A Benchmark Suite for Retrieval Augmented Generation in Real-world Document Analysis",
+   "w": "W4415797289",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 13,
+   "title": "BERGEN: A Benchmarking Library for Retrieval-Augmented Generation",
+   "w": "W4404781523",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 14,
+   "title": "MTRAG: A Multi-Turn Conversational Benchmark for Evaluating Retrieval-Augmented Generation Systems",
+   "w": "W4412931388",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 15,
+   "title": "MIRAGE: A Metric-Intensive Benchmark for Retrieval-Augmented Generation Evaluation",
+   "w": "W4411113072",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 16,
+   "title": "MRAG-Bench: Vision-Centric Evaluation for Retrieval-Augmented Multimodal Models",
+   "w": "W4403365397",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 17,
+   "title": "DomainRAG: A Chinese Benchmark for Evaluating Domain-specific Retrieval-Augmented Generation",
+   "w": "W4399555009",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 18,
+   "title": "CoFE-RAG: A Comprehensive Full-chain Evaluation Framework for Retrieval-Augmented Generation with Enhanced Data Diversity",
+   "w": "W4403577742",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 19,
+   "title": "Multi-Source Knowledge Pruning for Retrieval-Augmented Generation: A Benchmark and Empirical Study",
+   "w": "W4416016571",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 20,
+   "title": "IRSC: A Zero-shot Evaluation Benchmark for Information Retrieval through Semantic Comprehension in Retrieval-Augmented Generation Scenarios",
+   "w": "W4403795308",
+   "via": "arxiv_id"
+  }
+ ],
+ "PILOT-SEM-gs_kw": [
+  {
+   "rank": 1,
+   "title": "Benchmarking large language models in retrieval-augmented generation",
+   "w": "W4393147129",
+   "via": "oa_title"
+  },
+  {
+   "rank": 2,
+   "title": "Evaluation of retrieval-augmented generation: A survey",
+   "w": "W4406771321",
+   "via": "doi"
+  },
+  {
+   "rank": 3,
+   "title": "Retrieval augmented generation evaluation in the era of large language models: A comprehensive survey",
+   "w": "W6966545553",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 4,
+   "title": "Fact, fetch, and reason: A unified evaluation of retrieval-augmented generation",
+   "w": "W4411119426",
+   "via": "crossref"
+  },
+  {
+   "rank": 5,
+   "title": "Multihop-rag: Benchmarking retrieval-augmented generation for multi-hop queries",
+   "w": "W4391376072",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 6,
+   "title": "Ragbench: Explainable benchmark for retrieval-augmented generation systems",
+   "w": "W4403753183",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 7,
+   "title": "mtRAG: A Multi-Turn Conversational Benchmark for Evaluating Retrieval-Augmented Generation Systems",
+   "w": "W7213303087",
+   "via": "crossref"
+  },
+  {
+   "rank": 8,
+   "title": "BERGEN: A benchmarking library for retrieval-augmented generation",
+   "w": "W4404781523",
+   "via": "crossref"
+  },
+  {
+   "rank": 9,
+   "title": "Mirage: A metric-intensive benchmark for retrieval-augmented generation evaluation",
+   "w": "W4411113072",
+   "via": "crossref"
+  },
+  {
+   "rank": 10,
+   "title": "Benchmarking of retrieval augmented generation: A comprehensive systematic literature review on evaluation dimensions, evaluation metrics and datasets",
+   "w": "W4404720445",
+   "via": "crossref"
+  },
+  {
+   "rank": 11,
+   "title": "Benchmarking retrieval-augmented generation for medicine",
+   "w": "W4402670290",
+   "via": "crossref"
+  },
+  {
+   "rank": 12,
+   "title": "Domainrag: A chinese benchmark for evaluating domain-specific retrieval-augmented generation",
+   "w": "W4399555009",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 13,
+   "title": "MEMERAG: A multilingual end-to-end meta-evaluation benchmark for retrieval augmented generation",
+   "w": "W4412944813",
+   "via": "crossref"
+  },
+  {
+   "rank": 14,
+   "title": "Benchmarking retrieval-augmented multimomal generation for document question answering",
+   "w": "W4415329582",
+   "via": "crossref"
+  },
+  {
+   "rank": 15,
+   "title": "Benchmarking retrieval-augmented generation in multi-modal contexts",
+   "w": "W4415540505",
+   "via": "doi"
+  },
+  {
+   "rank": 16,
+   "title": "Multimodal retrieval augmented generation evaluation benchmark",
+   "w": "W4402834774",
+   "via": "crossref"
+  },
+  {
+   "rank": 17,
+   "title": "RAGPerf: An End-to-End Benchmarking Framework for Retrieval-Augmented Generation Systems",
+   "w": "W7135014373",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 18,
+   "title": "MRAMG-Bench: a comprehensive benchmark for advancing multimodal retrieval-augmented multimodal generation",
+   "w": "W4412377067",
+   "via": "doi"
+  },
+  {
+   "rank": 19,
+   "title": "Beyond benchmarks: Evaluating embedding model similarity for retrieval augmented generation systems",
+   "w": "W4400611590",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 20,
+   "title": "CyberMetric: a benchmark dataset based on retrieval-augmented generation for evaluating LLMs in cybersecurity knowledge",
+   "w": "W4402811916",
+   "via": "crossref"
+  }
+ ],
+ "PILOT-SEM-gs_raw": [
+  {
+   "rank": 1,
+   "title": "Evaluation of retrieval-augmented generation: A survey",
+   "w": "W4406771321",
+   "via": "doi"
+  },
+  {
+   "rank": 2,
+   "title": "Crud-rag: A comprehensive chinese benchmark for retrieval-augmented generation of large language models",
+   "w": "W4403560390",
+   "via": "doi"
+  },
+  {
+   "rank": 3,
+   "title": "Benchmarking large language models in retrieval-augmented generation",
+   "w": "W4393147129",
+   "via": "oa_title"
+  },
+  {
+   "rank": 4,
+   "title": "mtRAG: A Multi-Turn Conversational Benchmark for Evaluating Retrieval-Augmented Generation Systems",
+   "w": "W7213303087",
+   "via": "crossref"
+  },
+  {
+   "rank": 5,
+   "title": "Fact, fetch, and reason: A unified evaluation of retrieval-augmented generation",
+   "w": "W4411119426",
+   "via": "crossref"
+  },
+  {
+   "rank": 6,
+   "title": "Ragbench: Explainable benchmark for retrieval-augmented generation systems",
+   "w": "W4403753183",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 7,
+   "title": "Retrieval augmented generation evaluation in the era of large language models: A comprehensive survey",
+   "w": "W6966545553",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 8,
+   "title": "BERGEN: A benchmarking library for retrieval-augmented generation",
+   "w": "W4404781523",
+   "via": "crossref"
+  },
+  {
+   "rank": 9,
+   "title": "MEMERAG: A multilingual end-to-end meta-evaluation benchmark for retrieval augmented generation",
+   "w": "W4412944813",
+   "via": "crossref"
+  },
+  {
+   "rank": 10,
+   "title": "Benchmarking of retrieval augmented generation: A comprehensive systematic literature review on evaluation dimensions, evaluation metrics and datasets",
+   "w": "W4404720445",
+   "via": "crossref"
+  },
+  {
+   "rank": 11,
+   "title": "Multimodal retrieval augmented generation evaluation benchmark",
+   "w": "W4402834774",
+   "via": "crossref"
+  },
+  {
+   "rank": 12,
+   "title": "Domainrag: A chinese benchmark for evaluating domain-specific retrieval-augmented generation",
+   "w": "W4399555009",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 13,
+   "title": "RAGPerf: An End-to-End Benchmarking Framework for Retrieval-Augmented Generation Systems",
+   "w": "W7135014373",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 14,
+   "title": "Evaluating Retrieval-Augmented Generation for Question Answering with Large Language Models.",
+   "w": "W7239643367",
+   "via": "oa_title"
+  },
+  {
+   "rank": 15,
+   "title": "Ares: An automated evaluation framework for retrieval-augmented generation systems",
+   "w": "W4401042808",
+   "via": "crossref"
+  },
+  {
+   "rank": 16,
+   "title": "Benchmarking retrieval-augmented generation for medicine",
+   "w": "W4402670290",
+   "via": "crossref"
+  },
+  {
+   "rank": 17,
+   "title": "Evaluation of Large Language Models Enhanced with Retrieval-Augmented Generation: A literature review",
+   "w": "W7135067757",
+   "via": "oa_title"
+  },
+  {
+   "rank": 18,
+   "title": "Enhancing retrieval-augmented generation: a study of best practices",
+   "w": "U:220a5d1972d5",
+   "via": "unresolved"
+  },
+  {
+   "rank": 19,
+   "title": "Evaluating retrieval quality in retrieval-augmented generation",
+   "w": "W4400526126",
+   "via": "doi"
+  },
+  {
+   "rank": 20,
+   "title": "Beyond benchmarks: Evaluating embedding model similarity for retrieval augmented generation systems",
+   "w": "W4400611590",
+   "via": "arxiv_id"
+  }
+ ],
+ "PILOT-SEM-scholar_labs": [
+  {
+   "rank": 1,
+   "title": "Evaluation of retrieval-augmented generation: A survey",
+   "w": "W4406771321",
+   "via": "doi"
+  },
+  {
+   "rank": 2,
+   "title": "Benchmarking large language models in retrieval-augmented generation",
+   "w": "W4393147129",
+   "via": "oa_title"
+  },
+  {
+   "rank": 3,
+   "title": "Fact, fetch, and reason: A unified evaluation of retrieval-augmented generation",
+   "w": "W4411119426",
+   "via": "crossref"
+  },
+  {
+   "rank": 4,
+   "title": "Ragas: Automated evaluation of retrieval augmented generation",
+   "w": "W4411630045",
+   "via": "crossref"
+  },
+  {
+   "rank": 5,
+   "title": "Retrieval augmented generation evaluation in the era of large language models: A comprehensive survey",
+   "w": "W6966545553",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 6,
+   "title": "Retrieval-augmented generation: A comprehensive survey of architectures, enhancements, and robustness frontiers",
+   "w": "W4414888095",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 7,
+   "title": "Trustworthiness in retrieval-augmented generation systems: A survey",
+   "w": "W4403702563",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 8,
+   "title": "Multihop-rag: Benchmarking retrieval-augmented generation for multi-hop queries",
+   "w": "W4391376072",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 9,
+   "title": "mtRAG: A Multi-Turn Conversational Benchmark for Evaluating Retrieval-Augmented Generation Systems",
+   "w": "W7213303087",
+   "via": "crossref"
+  },
+  {
+   "rank": 10,
+   "title": "Ares: An automated evaluation framework for retrieval-augmented generation systems",
+   "w": "W4401042808",
+   "via": "crossref"
+  },
+  {
+   "rank": 11,
+   "title": "CORAL: Benchmarking multi-turn conversational retrieval-augmented generation",
+   "w": "W4411113294",
+   "via": "crossref"
+  },
+  {
+   "rank": 12,
+   "title": "RAGEvalX: An Extended Framework for Measuring Core Accuracy, Context Integrity, Robustness, and Practical Statistics in RAG Pipelines",
+   "w": "W7083163620",
+   "via": "crossref"
+  },
+  {
+   "rank": 13,
+   "title": "A survey on knowledge-oriented retrieval-augmented generation",
+   "w": "W6910741274",
+   "via": "doi"
+  },
+  {
+   "rank": 14,
+   "title": "XRAG: eXamining the core-benchmarking foundational components in advanced retrieval-augmented generation",
+   "w": "W4405714935",
+   "via": "crossref"
+  },
+  {
+   "rank": 15,
+   "title": "Long2rag: Evaluating long-context & long-form retrieval-augmented generation with key point recall",
+   "w": "W4404781430",
+   "via": "crossref"
+  },
+  {
+   "rank": 16,
+   "title": "RAGVUE: A Diagnostic View for Explainable and Automated Evaluation of Retrieval-Augmented Generation",
+   "w": "W7140078728",
+   "via": "crossref"
+  },
+  {
+   "rank": 17,
+   "title": "Optimizing open-domain question answering with graph-based retrieval augmented generation",
+   "w": "W4413342373",
+   "via": "doi"
+  },
+  {
+   "rank": 18,
+   "title": "Can llms be trusted for evaluating rag systems? a survey of methods and datasets",
+   "w": "W4412966133",
+   "via": "crossref"
+  },
+  {
+   "rank": 19,
+   "title": "MTRAG-UN: A benchmark for open challenges in multi-turn RAG conversations",
+   "w": "W7166837188",
+   "via": "crossref"
+  },
+  {
+   "rank": 20,
+   "title": "Conversational gold: Evaluating personalized conversational search system using gold nuggets",
+   "w": "W4412377802",
+   "via": "doi"
+  }
+ ],
+ "PILOT-UNMET-asta_fast": [
+  {
+   "rank": 1,
+   "title": "Scalable Methods for 8-bit Training of Neural Networks",
+   "w": "W2803113791",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 2,
+   "title": "Training with Fewer Bits: Unlocking Edge LLMs Training with Stochastic Rounding",
+   "w": "W4416033893",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 3,
+   "title": "Deep Learning with Limited Numerical Precision",
+   "w": "W2963374099",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 4,
+   "title": "Direct Quantized Training of Language Models with Stochastic Rounding",
+   "w": "W4405173573",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 5,
+   "title": "On the convergence of the gradient descent method with stochastic fixed-point rounding errors under the Polyak–Łojasiewicz inequality",
+   "w": "W4407367788",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 6,
+   "title": "ActNN: Reducing Training Memory Footprint via 2-Bit Activation Compressed Training",
+   "w": "W3157971608",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 7,
+   "title": "Low-Precision Training of Large Language Models: Methods, Challenges, and Opportunities",
+   "w": "W4414770345",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 8,
+   "title": "FP4 All the Way: Fully Quantized Training of LLMs",
+   "w": "W4416173890",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 9,
+   "title": "Gradient Decomposition Methods for Training Neural Networks With Non-ideal Synaptic Devices",
+   "w": "W3215918518",
+   "via": "doi"
+  },
+  {
+   "rank": 10,
+   "title": "PV-Tuning: Beyond Straight-Through Estimation for Extreme LLM Compression",
+   "w": "W4415798985",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 11,
+   "title": "A Statistical Framework for Low-bitwidth Training of Deep Neural Networks",
+   "w": "W3097481549",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 12,
+   "title": "Mixed Precision Training With 8-bit Floating Point",
+   "w": "W2946955515",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 13,
+   "title": "Q-GaLore: Quantized GaLore with INT4 Projection and Layer-Adaptive Low-Rank Gradients",
+   "w": "W4400611699",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 14,
+   "title": "Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference",
+   "w": "W2777406049",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 15,
+   "title": "A Simple and Efficient Stochastic Rounding Method for Training Neural Networks in Low Precision",
+   "w": "W3136990171",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 16,
+   "title": "Binarized Neural Networks",
+   "w": "W2267635276",
+   "via": "doi"
+  },
+  {
+   "rank": 17,
+   "title": "Revisiting BFloat16 Training",
+   "w": "W3093151041",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 18,
+   "title": "Hadamard Domain Training with Integers for Class Incremental Quantized Learning",
+   "w": "W4387430829",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 19,
+   "title": "HLHLp: Quantized Neural Networks Training for Reaching Flat Minima in Loss Surface",
+   "w": "W2998574726",
+   "via": "doi"
+  }
+ ],
+ "PILOT-UNMET-gs_raw": [
+  {
+   "rank": 1,
+   "title": "Low-Precision Accelerators for Efficient Deep Learning Training",
+   "w": "U:50cc4b6070ea",
+   "via": "unresolved"
+  }
+ ],
+ "PILOT-UNMET-scholar_labs": [
+  {
+   "rank": 1,
+   "title": "Deep learning with limited numerical precision",
+   "w": "W2963374099",
+   "via": "oa_title"
+  },
+  {
+   "rank": 2,
+   "title": "Training quantized nets: A deeper understanding",
+   "w": "W2963516298",
+   "via": "oa_title"
+  },
+  {
+   "rank": 3,
+   "title": "Training with Fewer Bits: Unlocking Edge LLMs Training with Stochastic Rounding.",
+   "w": "W4416033893",
+   "via": "crossref"
+  },
+  {
+   "rank": 4,
+   "title": "A Metric Driven Approach to Mixed Precision Training",
+   "w": "W4403622705",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 5,
+   "title": "Understanding and optimizing asynchronous low-precision stochastic gradient descent",
+   "w": "W2647836899",
+   "via": "doi"
+  },
+  {
+   "rank": 6,
+   "title": "Accurate neural training with 4-bit matrix multiplications at standard formats",
+   "w": "W4226539834",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 7,
+   "title": "Mixed precision training with 8-bit floating point",
+   "w": "W2946955515",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 8,
+   "title": "Revisiting bfloat16 training",
+   "w": "W3093151041",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 9,
+   "title": "Gradient decomposition methods for training neural networks with non-ideal synaptic devices",
+   "w": "W3215918518",
+   "via": "crossref"
+  },
+  {
+   "rank": 10,
+   "title": "Logarithmic unbiased quantization: Practical 4-bit training in deep learning",
+   "w": "U:bc0362aabf65",
+   "via": "unresolved"
+  }
+ ],
+ "R1-OWN-HARD-03-asta_diligent": [
+  {
+   "rank": 1,
+   "title": "A Survey on the Fairness of Recommender Systems",
+   "w": "W4282027681",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 2,
+   "title": "A survey on popularity bias in recommender systems",
+   "w": "W4400261185",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 3,
+   "title": "Fairness and Diversity in Recommender Systems: A Survey",
+   "w": "W4398169514",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 4,
+   "title": "CPFair: Personalized Consumer and Producer Fairness Re-ranking for Recommender Systems",
+   "w": "W4284677642",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 5,
+   "title": "User-oriented Fairness in Recommendation",
+   "w": "W3153182568",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 6,
+   "title": "Towards Long-term Fairness in Recommendation",
+   "w": "W3116873649",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 7,
+   "title": "A Survey on Fairness-aware Recommender Systems",
+   "w": "W4379256068",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 8,
+   "title": "Fairness in rankings and recommendations: an overview",
+   "w": "W3153915279",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 9,
+   "title": "Understanding Biases in ChatGPT-based Recommender Systems: Provider Fairness, Temporal Stability, and Recency",
+   "w": "W4401958727",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 10,
+   "title": "Bias and Debias in Recommender System: A Survey and Future Directions",
+   "w": "W3092103025",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 11,
+   "title": "TFROM: A Two-sided Fairness-Aware Recommendation Model for Both Customers and Providers",
+   "w": "W3155877950",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 12,
+   "title": "Fairness-Aware Explainable Recommendation over Knowledge Graphs",
+   "w": "W3035523484",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 13,
+   "title": "The Connection Between Popularity Bias, Calibration, and Fairness in Recommendation",
+   "w": "W3080925373",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 14,
+   "title": "Toward Pareto Efficient Fairness-Utility Trade-off in Recommendation through Reinforcement Learning",
+   "w": "W4212951676",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 15,
+   "title": "A Comprehensive Survey on Trustworthy Recommender Systems",
+   "w": "W4297899430",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 16,
+   "title": "Explainable Fairness in Recommendation",
+   "w": "W4224950663",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 17,
+   "title": "Experiments on Generalizability of User-Oriented Fairness in Recommender Systems",
+   "w": "W4284713500",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 18,
+   "title": "A Graph-Based Approach for Mitigating Multi-Sided Exposure Bias in Recommender Systems",
+   "w": "W3182641134",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 19,
+   "title": "ProFairRec: Provider Fairness-aware News Recommendation",
+   "w": "W4284697165",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 20,
+   "title": "Intersectional Two-sided Fairness in Recommendation",
+   "w": "W4391591391",
+   "via": "arxiv_id"
+  }
+ ],
+ "R1-OWN-HARD-03-asta_fast": [
+  {
+   "rank": 1,
+   "title": "A Survey on the Fairness of Recommender Systems",
+   "w": "W4282027681",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 2,
+   "title": "Fairness in recommender systems: research landscape and future directions",
+   "w": "W4366782941",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 3,
+   "title": "User-oriented Fairness in Recommendation",
+   "w": "W3153182568",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 4,
+   "title": "Towards Long-term Fairness in Recommendation",
+   "w": "W3116873649",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 5,
+   "title": "Towards Personalized Fairness based on Causal Notion",
+   "w": "W3163155381",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 6,
+   "title": "TFROM: A Two-sided Fairness-Aware Recommendation Model for Both Customers and Providers",
+   "w": "W3155877950",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 7,
+   "title": "Fairness-Aware Explainable Recommendation over Knowledge Graphs",
+   "w": "W3035523484",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 8,
+   "title": "The Connection Between Popularity Bias, Calibration, and Fairness in Recommendation",
+   "w": "W3080925373",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 9,
+   "title": "Fairness in Recommendation Ranking through Pairwise Comparisons",
+   "w": "W2920187767",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 10,
+   "title": "A survey on popularity bias in recommender systems",
+   "w": "W4400261185",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 11,
+   "title": "A Comprehensive Survey on Trustworthy Recommender Systems",
+   "w": "W4297899430",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 12,
+   "title": "Experiments on Generalizability of User-Oriented Fairness in Recommender Systems",
+   "w": "W4284713500",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 13,
+   "title": "Towards a Fair Marketplace: Counterfactual Evaluation of the trade-off between Relevance, Fairness & Satisfaction in Recommendation Systems",
+   "w": "W2897955056",
+   "via": "doi"
+  },
+  {
+   "rank": 14,
+   "title": "Explainable Fairness in Recommendation",
+   "w": "W4224950663",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 15,
+   "title": "Balanced Neighborhoods for Multi-sided Fairness in Recommendation",
+   "w": "W2793995607",
+   "via": "oa_title"
+  },
+  {
+   "rank": 16,
+   "title": "A Graph-Based Approach for Mitigating Multi-Sided Exposure Bias in Recommender Systems",
+   "w": "W3182641134",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 17,
+   "title": "Controlling Popularity Bias in Learning-to-Rank Recommendation",
+   "w": "W2748058847",
+   "via": "doi"
+  },
+  {
+   "rank": 18,
+   "title": "A Multi-Objective Optimization Framework for Multi-Stakeholder Fairness-Aware Recommendation",
+   "w": "W4296448351",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 19,
+   "title": "Long-term Dynamics of Fairness Intervention in Connection Recommender Systems",
+   "w": "W4288058249",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 20,
+   "title": "Popularity Bias in Recommendation: A Multi-stakeholder Perspective",
+   "w": "W6960339431",
+   "via": "arxiv_id"
+  }
+ ],
+ "R1-OWN-HARD-03-gs_kw": [
+  {
+   "rank": 1,
+   "title": "A graph-based approach for mitigating multi-sided exposure bias in recommender systems",
+   "w": "W3182641134",
+   "via": "doi"
+  },
+  {
+   "rank": 2,
+   "title": "Provider fairness and beyond-accuracy trade-offs in recommender systems",
+   "w": "W4386617521",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 3,
+   "title": "Candidate Retrieval for Provider Fairness under Severe Recommendation Imbalance",
+   "w": "W7214400220",
+   "via": "doi"
+  },
+  {
+   "rank": 4,
+   "title": "Multisided fairness under limited item availability in recommender systems",
+   "w": "W4416535457",
+   "via": "crossref"
+  },
+  {
+   "rank": 5,
+   "title": "The unfairness of popularity bias in book recommendation",
+   "w": "W4285279339",
+   "via": "doi"
+  },
+  {
+   "rank": 6,
+   "title": "Understanding and mitigating multi-sided exposure bias in recommender systems",
+   "w": "W3200687128",
+   "via": "doi"
+  },
+  {
+   "rank": 7,
+   "title": "User-item matching for recommendation fairness",
+   "w": "W3199150109",
+   "via": "crossref"
+  },
+  {
+   "rank": 8,
+   "title": "A two-stage calibration approach for mitigating bias and fairness in recommender systems",
+   "w": "W4398186459",
+   "via": "doi"
+  },
+  {
+   "rank": 9,
+   "title": "The unfairness of popularity bias in recommendation",
+   "w": "W2964427276",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 10,
+   "title": "Towards Fair Exposure in Recommender Systems: a Global Exposure-Aware Matrix Factorization Approach",
+   "w": "U:cc8451cdbd3c",
+   "via": "unresolved"
+  },
+  {
+   "rank": 11,
+   "title": "Correcting Popularity Bias in Recommender Systems via Item Loss Equalization",
+   "w": "W4403323905",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 12,
+   "title": "Evaluation measures of individual item fairness for recommender systems: A critical study",
+   "w": "W4388540026",
+   "via": "doi"
+  },
+  {
+   "rank": 13,
+   "title": "User-centered evaluation of popularity bias in recommender systems",
+   "w": "W3134330728",
+   "via": "doi"
+  },
+  {
+   "rank": 14,
+   "title": "TWIX: Balancing Fairness and Utility in Item Exposure for Recommendation Systems",
+   "w": "W4415378691",
+   "via": "crossref"
+  },
+  {
+   "rank": 15,
+   "title": "A Fairness-Aware Multi-Objective Recommendation Framework for Mitigating Creator Popularity Bias and Balancing User Utility and Engagement",
+   "w": "W7211916863",
+   "via": "crossref"
+  },
+  {
+   "rank": 16,
+   "title": "The Impact of Popularity Bias and Perceived Fairness on Intention to Use Recommender System in Indonesian E-Commerce",
+   "w": "W7140143761",
+   "via": "crossref"
+  },
+  {
+   "rank": 17,
+   "title": "Biases in recommendation system",
+   "w": "W3200027692",
+   "via": "doi"
+  },
+  {
+   "rank": 18,
+   "title": "Multi-sided exposure bias in recommendation",
+   "w": "W3037735837",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 19,
+   "title": "Explaining recommendation fairness from a user/item perspective",
+   "w": "W4403155149",
+   "via": "doi"
+  },
+  {
+   "rank": 20,
+   "title": "Longitudinal impact of preference biases on recommender systems' performance",
+   "w": "W4388862874",
+   "via": "doi"
+  }
+ ],
+ "R1-OWN-HARD-03-gs_raw": [
+  {
+   "rank": 1,
+   "title": "A deep dive into fairness, bias, threats, and privacy in recommender systems: Insights and future research",
+   "w": "W4403747611",
+   "via": "doi"
+  },
+  {
+   "rank": 2,
+   "title": "Bias and debias in recommender system: A survey and future directions",
+   "w": "W3092103025",
+   "via": "doi"
+  },
+  {
+   "rank": 3,
+   "title": "Understanding biases in ChatGPT-based recommender systems: Provider fairness, temporal stability, and recency",
+   "w": "W4401958727",
+   "via": "doi"
+  },
+  {
+   "rank": 4,
+   "title": "The multisided complexity of fairness in recommender systems",
+   "w": "W4283328594",
+   "via": "crossref"
+  },
+  {
+   "rank": 5,
+   "title": "Fairness in recommender systems: research landscape and future directions: Y. Deldjoo et al.",
+   "w": "W4366782941",
+   "via": "doi"
+  },
+  {
+   "rank": 6,
+   "title": "Fairness in recommender systems: evaluation approaches and assurance strategies",
+   "w": "W4380323660",
+   "via": "doi"
+  },
+  {
+   "rank": 7,
+   "title": "Fairness in recommender systems",
+   "w": "W4298289297",
+   "via": "doi"
+  },
+  {
+   "rank": 8,
+   "title": "A review on individual and multistakeholder fairness in tourism recommender systems",
+   "w": "W4378515509",
+   "via": "crossref"
+  },
+  {
+   "rank": 9,
+   "title": "Bias vs Bias Dawn of Justice: A Fair Fight in Recommendation Systems",
+   "w": "W7084497587",
+   "via": "doi"
+  },
+  {
+   "rank": 10,
+   "title": "Fairness, unbias and user privacy in recommender systems",
+   "w": "U:a6103a7775b3",
+   "via": "unresolved"
+  },
+  {
+   "rank": 11,
+   "title": "Interplay between upsampling and regularization for provider fairness in recommender systems",
+   "w": "W3033722626",
+   "via": "doi"
+  },
+  {
+   "rank": 12,
+   "title": "Consumer-side fairness in recommender systems: a systematic survey of methods and evaluation: B. Vassøy, H. Langseth",
+   "w": "W4393281585",
+   "via": "doi"
+  },
+  {
+   "rank": 13,
+   "title": "Scoping fairness objectives and identifying fairness metrics for recommender systems: The practitioners' perspective",
+   "w": "W4367046988",
+   "via": "doi"
+  },
+  {
+   "rank": 14,
+   "title": "Controlling the Fairness/Accuracy Tradeoff in Recommender Systems",
+   "w": "U:42013359be67",
+   "via": "unresolved"
+  },
+  {
+   "rank": 15,
+   "title": "Provider fairness and beyond-accuracy trade-offs in recommender systems",
+   "w": "W4386617521",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 16,
+   "title": "4.2 Fairness Evaluation",
+   "w": "U:fe3c9c3ccb26",
+   "via": "unresolved"
+  },
+  {
+   "rank": 17,
+   "title": "Fairness in search systems",
+   "w": "W4405738088",
+   "via": "oa_title"
+  },
+  {
+   "rank": 18,
+   "title": "Examining the impact of multi-objective recommender systems on providers bias",
+   "w": "W7132875803",
+   "via": "oa_title"
+  },
+  {
+   "rank": 19,
+   "title": "Measuring the Immeasurable Perspectives on Best Practices When Operationalizing Machine Learning Fairness for Recommender Systems",
+   "w": "W7112716631",
+   "via": "oa_title"
+  },
+  {
+   "rank": 20,
+   "title": "Unmasking gender bias in recommendation systems and enhancing category-aware fairness",
+   "w": "W4409671447",
+   "via": "doi"
+  }
+ ],
+ "R1-OWN-HARD-03-pf_diligent": [
+  {
+   "rank": 1,
+   "title": "Popularity Bias in Recommender Systems: The Search for Fairness in the Long Tail",
+   "w": "W4407753652",
+   "via": "doi"
+  },
+  {
+   "rank": 2,
+   "title": "Correcting Popularity Bias in Recommender Systems via Item Loss Equalization",
+   "w": "W4403323905",
+   "via": "doi"
+  },
+  {
+   "rank": 3,
+   "title": "Mitigating Popularity Bias for Users and Items with Fairness-centric Adaptive Recommendation",
+   "w": "W4296448463",
+   "via": "doi"
+  },
+  {
+   "rank": 4,
+   "title": "The many facets of fairness in recommender systems: Consumers, providers and items",
+   "w": "W4416197676",
+   "via": "doi"
+  },
+  {
+   "rank": 5,
+   "title": "FairSort: Learning to Fair Rank for Personalized Recommendations in Two-Sided Platforms",
+   "w": "W4404914586",
+   "via": "doi"
+  },
+  {
+   "rank": 6,
+   "title": "Potential Factors Leading to Popularity Unfairness in Recommender Systems: A User-Centered Analysis",
+   "w": "W4387390297",
+   "via": "doi"
+  },
+  {
+   "rank": 7,
+   "title": "Enhancing recommender systems with provider fairness through preference distribution awareness",
+   "w": "W4405864881",
+   "via": "doi"
+  },
+  {
+   "rank": 8,
+   "title": "Understanding and mitigating multi-sided exposure bias in recommender systems",
+   "w": "W3200687128",
+   "via": "doi"
+  },
+  {
+   "rank": 9,
+   "title": "Unfair Exposure of Artists in Music Recommendation",
+   "w": "W3013883343",
+   "via": "doi"
+  },
+  {
+   "rank": 10,
+   "title": "Evaluating unfairness of popularity bias in recommender systems: A comprehensive user-centric analysis",
+   "w": "W4298113260",
+   "via": "doi"
+  },
+  {
+   "rank": 11,
+   "title": "The Impact of Popularity Bias on Fairness and Calibration in Recommendation",
+   "w": "W2979588656",
+   "via": "doi"
+  },
+  {
+   "rank": 12,
+   "title": "TFROM: A Two-sided Fairness-Aware Recommendation Model for Both Customers and Providers",
+   "w": "W3155877950",
+   "via": "doi"
+  },
+  {
+   "rank": 13,
+   "title": "Opening the Black Box: Interpretable Remedies for Popularity Bias in Recommender Systems",
+   "w": "W4414034831",
+   "via": "doi"
+  },
+  {
+   "rank": 14,
+   "title": "Personalizing Fairness-aware Re-ranking",
+   "w": "W2891340679",
+   "via": "doi"
+  },
+  {
+   "rank": 15,
+   "title": "Addressing the Multistakeholder Impact of Popularity Bias in Recommendation Through Calibration",
+   "w": "W3044183127",
+   "via": "doi"
+  },
+  {
+   "rank": 16,
+   "title": "The Connection Between Popularity Bias, Calibration, and Fairness in Recommendation",
+   "w": "W3080925373",
+   "via": "doi"
+  },
+  {
+   "rank": 17,
+   "title": "Unbiased Collaborative Filtering with Fair Sampling",
+   "w": "W4412378064",
+   "via": "doi"
+  },
+  {
+   "rank": 18,
+   "title": "P-MMF: Provider Max-min Fairness Re-ranking in Recommender System",
+   "w": "W4367047007",
+   "via": "doi"
+  },
+  {
+   "rank": 19,
+   "title": "Metrics for Popularity Bias in Dynamic Recommender Systems",
+   "w": "W4392305753",
+   "via": "doi"
+  },
+  {
+   "rank": 20,
+   "title": "The Unfairness of Active Users and Popularity Bias in Point-of-Interest Recommendation",
+   "w": "W4285250682",
+   "via": "doi"
+  }
+ ],
+ "R1-OWN-HARD-03-pf_fast": [
+  {
+   "rank": 1,
+   "title": "Popularity Bias in Recommender Systems: The Search for Fairness in the Long Tail",
+   "w": "W4407753652",
+   "via": "doi"
+  },
+  {
+   "rank": 2,
+   "title": "Correcting Popularity Bias in Recommender Systems via Item Loss Equalization",
+   "w": "W4403323905",
+   "via": "doi"
+  },
+  {
+   "rank": 3,
+   "title": "Mitigating Popularity Bias for Users and Items with Fairness-centric Adaptive Recommendation",
+   "w": "W4296448463",
+   "via": "doi"
+  },
+  {
+   "rank": 4,
+   "title": "The many facets of fairness in recommender systems: Consumers, providers and items",
+   "w": "W4416197676",
+   "via": "doi"
+  },
+  {
+   "rank": 5,
+   "title": "FairSort: Learning to Fair Rank for Personalized Recommendations in Two-Sided Platforms",
+   "w": "W4404914586",
+   "via": "doi"
+  },
+  {
+   "rank": 6,
+   "title": "Potential Factors Leading to Popularity Unfairness in Recommender Systems: A User-Centered Analysis",
+   "w": "W4387390297",
+   "via": "doi"
+  },
+  {
+   "rank": 7,
+   "title": "Enhancing recommender systems with provider fairness through preference distribution awareness",
+   "w": "W4405864881",
+   "via": "doi"
+  },
+  {
+   "rank": 8,
+   "title": "Understanding and mitigating multi-sided exposure bias in recommender systems",
+   "w": "W3200687128",
+   "via": "doi"
+  },
+  {
+   "rank": 9,
+   "title": "Unfair Exposure of Artists in Music Recommendation",
+   "w": "W3013883343",
+   "via": "doi"
+  },
+  {
+   "rank": 10,
+   "title": "Evaluating unfairness of popularity bias in recommender systems: A comprehensive user-centric analysis",
+   "w": "W4298113260",
+   "via": "doi"
+  },
+  {
+   "rank": 11,
+   "title": "The Impact of Popularity Bias on Fairness and Calibration in Recommendation",
+   "w": "W2979588656",
+   "via": "doi"
+  },
+  {
+   "rank": 12,
+   "title": "TFROM: A Two-sided Fairness-Aware Recommendation Model for Both Customers and Providers",
+   "w": "W3155877950",
+   "via": "doi"
+  },
+  {
+   "rank": 13,
+   "title": "Opening the Black Box: Interpretable Remedies for Popularity Bias in Recommender Systems",
+   "w": "W4414034831",
+   "via": "doi"
+  },
+  {
+   "rank": 14,
+   "title": "Personalizing Fairness-aware Re-ranking",
+   "w": "W2891340679",
+   "via": "doi"
+  },
+  {
+   "rank": 15,
+   "title": "Addressing the Multistakeholder Impact of Popularity Bias in Recommendation Through Calibration",
+   "w": "W3044183127",
+   "via": "doi"
+  },
+  {
+   "rank": 16,
+   "title": "The Connection Between Popularity Bias, Calibration, and Fairness in Recommendation",
+   "w": "W3080925373",
+   "via": "doi"
+  },
+  {
+   "rank": 17,
+   "title": "Metrics for Popularity Bias in Dynamic Recommender Systems",
+   "w": "W4392305753",
+   "via": "doi"
+  },
+  {
+   "rank": 18,
+   "title": "The Unfairness of Active Users and Popularity Bias in Point-of-Interest Recommendation",
+   "w": "W4285250682",
+   "via": "doi"
+  },
+  {
+   "rank": 19,
+   "title": "Evaluation Measures of Individual Item Fairness for Recommender Systems: A Critical Study",
+   "w": "W4388540026",
+   "via": "doi"
+  },
+  {
+   "rank": 20,
+   "title": "Providing Item-side Individual Fairness for Deep Recommender Systems",
+   "w": "W4283158550",
+   "via": "doi"
+  }
+ ],
+ "R1-OWN-HARD-03-scholar_labs": [
+  {
+   "rank": 1,
+   "title": "A survey on popularity bias in recommender systems: A. Klimashevskaia et al.",
+   "w": "W4400261185",
+   "via": "doi"
+  },
+  {
+   "rank": 2,
+   "title": "A survey on the fairness of recommender systems",
+   "w": "W4282027681",
+   "via": "doi"
+  },
+  {
+   "rank": 3,
+   "title": "Fairness and diversity in recommender systems: a survey",
+   "w": "W4398169514",
+   "via": "doi"
+  },
+  {
+   "rank": 4,
+   "title": "Cpfair: Personalized consumer and producer fairness re-ranking for recommender systems",
+   "w": "W4284677642",
+   "via": "doi"
+  },
+  {
+   "rank": 5,
+   "title": "Popularity-opportunity bias in collaborative filtering",
+   "w": "W3115418111",
+   "via": "doi"
+  },
+  {
+   "rank": 6,
+   "title": "The connection between popularity bias, calibration, and fairness in recommendation",
+   "w": "W3080925373",
+   "via": "doi"
+  },
+  {
+   "rank": 7,
+   "title": "A personalized framework for consumer and producer group fairness optimization in recommender systems",
+   "w": "W4392460468",
+   "via": "doi"
+  },
+  {
+   "rank": 8,
+   "title": "The multisided complexity of fairness in recommender systems",
+   "w": "W4283328594",
+   "via": "crossref"
+  },
+  {
+   "rank": 9,
+   "title": "Dynamic feedback loops in recommender systems: Analyzing fairness, popularity bias, and user group disparities",
+   "w": "W7123408177",
+   "via": "doi"
+  },
+  {
+   "rank": 10,
+   "title": "A graph-based approach for mitigating multi-sided exposure bias in recommender systems",
+   "w": "W3182641134",
+   "via": "doi"
+  },
+  {
+   "rank": 11,
+   "title": "Performative debias with fair-exposure optimization driven by strategic agents in recommender systems",
+   "w": "W4400065014",
+   "via": "doi"
+  },
+  {
+   "rank": 12,
+   "title": "Fairness for All: Investigating Harms to Within-Group Individuals in Producer Fairness Re-ranking Optimization--A Reproducibility Study",
+   "w": "W4386875523",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 13,
+   "title": "Multisided fairness under limited item availability in recommender systems",
+   "w": "W4416535457",
+   "via": "crossref"
+  },
+  {
+   "rank": 14,
+   "title": "Towards Equitable Multi-Stakeholder Recommendation Systems through Fairness Utility Optimization",
+   "w": "W7143539159",
+   "via": "crossref"
+  },
+  {
+   "rank": 15,
+   "title": "A comparative evaluation of popularity debiasing methods for mitigating feedback loops in recommendation",
+   "w": "U:9245a34483cc",
+   "via": "unresolved"
+  },
+  {
+   "rank": 16,
+   "title": "Permutation-Aware Exposure Fairness Via Bi-Level Optimization for Provider in Recommender Systems",
+   "w": "W7225862525",
+   "via": "crossref"
+  },
+  {
+   "rank": 17,
+   "title": "A two-stage calibration approach for mitigating bias and fairness in recommender systems",
+   "w": "W4398186459",
+   "via": "doi"
+  },
+  {
+   "rank": 18,
+   "title": "Promoting two-sided fairness with adaptive weights for providers and customers in recommendation",
+   "w": "W4403220393",
+   "via": "doi"
+  },
+  {
+   "rank": 19,
+   "title": "Fairsort: Learning to fair rank for personalized recommendations in two-sided platforms",
+   "w": "W4404914586",
+   "via": "crossref"
+  },
+  {
+   "rank": 20,
+   "title": "Balanced quality score: Measuring popularity debiasing in recommendation",
+   "w": "W4392357097",
+   "via": "doi"
+  }
+ ],
+ "R1-OWN-HARD-04-asta_diligent": [
+  {
+   "rank": 1,
+   "title": "BLOOM: A 176B-Parameter Open-Access Multilingual Language Model",
+   "w": "W4308760226",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 2,
+   "title": "The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only",
+   "w": "W4379468930",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 3,
+   "title": "The BigScience ROOTS Corpus: A 1.6TB Composite Multilingual Dataset",
+   "w": "W4307225507",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 4,
+   "title": "Decoding the Diversity: A Review of the Indic AI Research Landscape",
+   "w": "W4399758650",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 5,
+   "title": "From Test-Taking to Test-Making: Examining LLM Authoring of Commonsense Assessment Items",
+   "w": "W4404782140",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 6,
+   "title": "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
+   "w": "W4415798387",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 7,
+   "title": "Foundation models in robotics: Applications, challenges, and the future",
+   "w": "W4402890475",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 8,
+   "title": "What Language Model to Train if You Have One Million GPU Hours?",
+   "w": "W4385574005",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 9,
+   "title": "A Survey of Large Language Models for European Languages",
+   "w": "W4402705597",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 10,
+   "title": "Parameter-efficient fine-tuning of large language models using semantic knowledge tuning",
+   "w": "W4405842131",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 11,
+   "title": "YAYI 2: Multilingual Open-Source Large Language Models",
+   "w": "W4390215452",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 12,
+   "title": "Approximating Language Model Training Data from Weights",
+   "w": "W4415334157",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 13,
+   "title": "Augmented Large Language Models with Parametric Knowledge Guiding",
+   "w": "W4375959372",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 14,
+   "title": "Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling",
+   "w": "W4362655426",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 15,
+   "title": "PaLM: Scaling Language Modeling with Pathways",
+   "w": "W4224308101",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 16,
+   "title": "Skywork: A More Open Bilingual Foundation Model",
+   "w": "W4388093429",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 17,
+   "title": "The Llama 3 Herd of Models",
+   "w": "W4401306886",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 18,
+   "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+   "w": "W4396815229",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 19,
+   "title": "Impact of Pretraining Term Frequencies on Few-Shot Numerical Reasoning",
+   "w": "W4385573636",
+   "via": "doi"
+  },
+  {
+   "rank": 20,
+   "title": "OpenCoder: The Open Cookbook for Top-Tier Code Large Language Models",
+   "w": "W4412889664",
+   "via": "arxiv_id"
+  }
+ ],
+ "R1-OWN-HARD-04-asta_fast": [
+  {
+   "rank": 1,
+   "title": "Extending the Pre-Training of BLOOM for Improved Support of Traditional Chinese: Models, Methods and Results",
+   "w": "W4323717733",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 2,
+   "title": "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
+   "w": "W4415798387",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 3,
+   "title": "Parameter-efficient fine-tuning in large language models: a survey of methodologies",
+   "w": "W4410061981",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 4,
+   "title": "On the Tool Manipulation Capability of Open-source Large Language Models",
+   "w": "W4378713418",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 5,
+   "title": "WuDaoCorpora: A super large-scale Chinese corpora for pre-training language models",
+   "w": "W3169113923",
+   "via": "doi"
+  },
+  {
+   "rank": 6,
+   "title": "TigerBot: An Open Multilingual Multitask LLM",
+   "w": "W4389814663",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 7,
+   "title": "Approximating Language Model Training Data from Weights",
+   "w": "W4415334157",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 8,
+   "title": "Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling",
+   "w": "W4362655426",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 9,
+   "title": "OLMoE: Open Mixture-of-Experts Language Models",
+   "w": "W4402955413",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 10,
+   "title": "OpenCoder: The Open Cookbook for Top-Tier Code Large Language Models",
+   "w": "W4412889664",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 11,
+   "title": "Skywork: A More Open Bilingual Foundation Model",
+   "w": "W4388093429",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 12,
+   "title": "OpenELM: An Efficient Language Model Family with Open Training and Inference Framework",
+   "w": "W4395443230",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 13,
+   "title": "Aya Model: An Instruction Finetuned Open-Access Multilingual Language Model",
+   "w": "W4402671223",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 14,
+   "title": "Latxa: An Open Language Model and Evaluation Suite for Basque",
+   "w": "W4402684243",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 15,
+   "title": "GLM-130B: An Open Bilingual Pre-trained Model",
+   "w": "W4303443398",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 16,
+   "title": "SoTaNa: The Open-Source Software Development Assistant",
+   "w": "W4386228578",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 17,
+   "title": "Not-Just-Scaling Laws: Towards a Better Understanding of the Downstream Impact of Language Model Design Decisions",
+   "w": "W4416111891",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 18,
+   "title": "TeleChat: An Open-source Billingual Large Language Model",
+   "w": "W4402670220",
+   "via": "doi"
+  },
+  {
+   "rank": 19,
+   "title": "EVA-CLIP-18B: Scaling CLIP to 18 Billion Parameters",
+   "w": "W4391632217",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 20,
+   "title": "PCMind-2.1-Kaiyuan-2B Technical Report",
+   "w": "W7110811643",
+   "via": "arxiv_id"
+  }
+ ],
+ "R1-OWN-HARD-04-gs_raw": [
+  {
+   "rank": 1,
+   "title": "GPT-5 and open-weight large language models: Advances in reasoning, transparency, and control",
+   "w": "W4414397450",
+   "via": "crossref"
+  },
+  {
+   "rank": 2,
+   "title": "Exploring Open-Weight Foundation Models: A Systematic Review from Transformers to Multimodal AI",
+   "w": "W7162484522",
+   "via": "crossref"
+  },
+  {
+   "rank": 3,
+   "title": "Data-Centric Alignment of Large Language Models: A Survey of Corpus-Level Safety, Filtering, and Synthetic Data Approaches",
+   "w": "U:5ff59bdfe98f",
+   "via": "unresolved"
+  },
+  {
+   "rank": 4,
+   "title": "Apertus 1.5: From Open Text Models to Open Multimodal Reasoners",
+   "w": "W7221822215",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 5,
+   "title": "2 OLMo 2 Furious",
+   "w": "W4406032137",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 6,
+   "title": "The End of the Foundation Model Era: Open-Weight Models, Sovereign AI, and Inference as Infrastructure",
+   "w": "W7152738151",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 7,
+   "title": "HEPToolBench 1.2: Testing How Reliably Language Models Can Drive Particle Physics Software",
+   "w": "W7204748981",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 8,
+   "title": "The common pile v0. 1: An 8tb dataset of public domain and openly licensed text",
+   "w": "W4416076770",
+   "via": "crossref"
+  },
+  {
+   "rank": 9,
+   "title": "Map-neo: Highly capable and transparent bilingual large language model series",
+   "w": "W4399251448",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 10,
+   "title": "Llemma: An open language model for mathematics",
+   "w": "W4387725649",
+   "via": "oa_title"
+  },
+  {
+   "rank": 11,
+   "title": "Flexolmo: Open language models for flexible data use",
+   "w": "W4416105355",
+   "via": "crossref"
+  },
+  {
+   "rank": 12,
+   "title": "Privacy-ensuring open-weights large language models are competitive with closed-weights GPT-4o in extracting chest radiography findings from free-text reports",
+   "w": "W4406366945",
+   "via": "doi"
+  },
+  {
+   "rank": 13,
+   "title": "Datacomp-lm: In search of the next generation of training sets for language models",
+   "w": "W4415798713",
+   "via": "oa_title"
+  },
+  {
+   "rank": 14,
+   "title": "Olmoe: Open mixture-of-experts language models",
+   "w": "W4402955413",
+   "via": "oa_title"
+  },
+  {
+   "rank": 15,
+   "title": "Deep ignorance: Filtering pretraining data builds tamper-resistant safeguards into open-weight llms",
+   "w": "W4416176259",
+   "via": "oa_title"
+  },
+  {
+   "rank": 16,
+   "title": "Open-Weight AI Models May Increase Biological Misuse Risks",
+   "w": "U:7346282b8ece",
+   "via": "unresolved"
+  },
+  {
+   "rank": 17,
+   "title": "Selecting Language Models for Social Science: Start Small, Start Open, and Validate",
+   "w": "W7124687069",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 18,
+   "title": "Who Uses Open-Weight Models? China and the Shifting Geography of AI in Science",
+   "w": "W7202272092",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 19,
+   "title": "Molmo and pixmo: Open weights and open data for state-of-the-art vision-language models",
+   "w": "W4413147844",
+   "via": "crossref"
+  },
+  {
+   "rank": 20,
+   "title": "Exploring the Influence of Synthetic Training Data Diversity on the Behavior of Fine-Tuned Large Language Models",
+   "w": "U:5f92052fa50e",
+   "via": "unresolved"
+  }
+ ],
+ "R1-OWN-HARD-04-pf_diligent": [
+  {
+   "rank": 1,
+   "title": "The Falcon Series of Open Language Models",
+   "w": "W4389157038",
+   "via": "doi"
+  },
+  {
+   "rank": 2,
+   "title": "Common Corpus: The Largest Collection of Ethical Data for LLM Pre-Training",
+   "w": "W4414898027",
+   "via": "doi"
+  },
+  {
+   "rank": 3,
+   "title": "Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research",
+   "w": "W4402671286",
+   "via": "doi"
+  },
+  {
+   "rank": 4,
+   "title": "RedPajama: an Open Dataset for Training Large Language Models",
+   "w": "W4415795709",
+   "via": "doi"
+  },
+  {
+   "rank": 5,
+   "title": "BLOOM: A 176B-Parameter Open-Access Multilingual Language Model",
+   "w": "W4308760226",
+   "via": "doi"
+  },
+  {
+   "rank": 6,
+   "title": "Zyda: A 1.3T Dataset for Open Language Modeling",
+   "w": "W4399413122",
+   "via": "doi"
+  },
+  {
+   "rank": 7,
+   "title": "What Language Model to Train if You Have One Million GPU Hours?",
+   "w": "W4385574005",
+   "via": "doi"
+  },
+  {
+   "rank": 8,
+   "title": "The Common Pile v0.1: An 8TB Dataset of Public Domain and Openly Licensed Text",
+   "w": "W4416076770",
+   "via": "doi"
+  },
+  {
+   "rank": 9,
+   "title": "DataComp-LM: In search of the next generation of training sets for language models",
+   "w": "W4415798713",
+   "via": "doi"
+  },
+  {
+   "rank": 10,
+   "title": "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
+   "w": "W4415798387",
+   "via": "doi"
+  },
+  {
+   "rank": 11,
+   "title": "Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling",
+   "w": "W4362655426",
+   "via": "doi"
+  },
+  {
+   "rank": 12,
+   "title": "Data, Data Everywhere: A Guide for Pretraining Dataset Construction",
+   "w": "W4404782562",
+   "via": "doi"
+  },
+  {
+   "rank": 13,
+   "title": "The Pile: An 800GB Dataset of Diverse Text for Language Modeling",
+   "w": "W3118781290",
+   "via": "doi"
+  },
+  {
+   "rank": 14,
+   "title": "WuDaoCorpora: A super large-scale Chinese corpora for pre-training language models",
+   "w": "W3169113923",
+   "via": "doi"
+  },
+  {
+   "rank": 15,
+   "title": "The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only",
+   "w": "W4379468930",
+   "via": "doi"
+  },
+  {
+   "rank": 16,
+   "title": "Very Large-Scale Multilingual Resources for LLMs and MT. Mono- and Bi-lingual Data, Multilingual Evaluation, and Pre-Trained Models",
+   "w": "W7160157346",
+   "via": "doi"
+  },
+  {
+   "rank": 17,
+   "title": "daVinci-LLM:Towards the Science of Pretraining",
+   "w": "W7147601973",
+   "via": "doi"
+  },
+  {
+   "rank": 18,
+   "title": "LLM360: Towards Fully Transparent Open-Source LLMs",
+   "w": "W4389708455",
+   "via": "doi"
+  },
+  {
+   "rank": 19,
+   "title": "OLMoE: Open Mixture-of-Experts Language Models",
+   "w": "W4402955413",
+   "via": "doi"
+  },
+  {
+   "rank": 20,
+   "title": "Multilingual Language Model Pretraining using Machine-translated Data",
+   "w": "W4416035641",
+   "via": "doi"
+  }
+ ],
+ "R1-OWN-HARD-04-pf_fast": [
+  {
+   "rank": 1,
+   "title": "The Falcon Series of Open Language Models",
+   "w": "W4389157038",
+   "via": "doi"
+  },
+  {
+   "rank": 2,
+   "title": "Common Corpus: The Largest Collection of Ethical Data for LLM Pre-Training",
+   "w": "W4414898027",
+   "via": "doi"
+  },
+  {
+   "rank": 3,
+   "title": "Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research",
+   "w": "W4402671286",
+   "via": "doi"
+  },
+  {
+   "rank": 4,
+   "title": "RedPajama: an Open Dataset for Training Large Language Models",
+   "w": "W4415795709",
+   "via": "doi"
+  },
+  {
+   "rank": 5,
+   "title": "BLOOM: A 176B-Parameter Open-Access Multilingual Language Model",
+   "w": "W4308760226",
+   "via": "doi"
+  },
+  {
+   "rank": 6,
+   "title": "Zyda: A 1.3T Dataset for Open Language Modeling",
+   "w": "W4399413122",
+   "via": "doi"
+  },
+  {
+   "rank": 7,
+   "title": "The Common Pile v0.1: An 8TB Dataset of Public Domain and Openly Licensed Text",
+   "w": "W4416076770",
+   "via": "doi"
+  },
+  {
+   "rank": 8,
+   "title": "DataComp-LM: In search of the next generation of training sets for language models",
+   "w": "W4415798713",
+   "via": "doi"
+  },
+  {
+   "rank": 9,
+   "title": "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
+   "w": "W4415798387",
+   "via": "doi"
+  },
+  {
+   "rank": 10,
+   "title": "Data, Data Everywhere: A Guide for Pretraining Dataset Construction",
+   "w": "W4404782562",
+   "via": "doi"
+  },
+  {
+   "rank": 11,
+   "title": "The Pile: An 800GB Dataset of Diverse Text for Language Modeling",
+   "w": "W3118781290",
+   "via": "doi"
+  },
+  {
+   "rank": 12,
+   "title": "WuDaoCorpora: A super large-scale Chinese corpora for pre-training language models",
+   "w": "W3169113923",
+   "via": "doi"
+  },
+  {
+   "rank": 13,
+   "title": "Very Large-Scale Multilingual Resources for LLMs and MT. Mono- and Bi-lingual Data, Multilingual Evaluation, and Pre-Trained Models",
+   "w": "W7160157346",
+   "via": "doi"
+  },
+  {
+   "rank": 14,
+   "title": "daVinci-LLM:Towards the Science of Pretraining",
+   "w": "W7147601973",
+   "via": "doi"
+  },
+  {
+   "rank": 15,
+   "title": "LLM360: Towards Fully Transparent Open-Source LLMs",
+   "w": "W4389708455",
+   "via": "doi"
+  },
+  {
+   "rank": 16,
+   "title": "MAP-Neo: Highly Capable and Transparent Bilingual Large Language Model Series",
+   "w": "W4399251448",
+   "via": "doi"
+  },
+  {
+   "rank": 17,
+   "title": "YuLan-Mini: Pushing the Limits of Open Data-efficient Language Model",
+   "w": "W4412945742",
+   "via": "doi"
+  },
+  {
+   "rank": 18,
+   "title": "BaichuanSEED: Sharing the Potential of ExtensivE Data Collection and Deduplication by Introducing a Competitive Large Language Model Baseline",
+   "w": "W4402705130",
+   "via": "doi"
+  },
+  {
+   "rank": 19,
+   "title": "It's All Training: A Fully Synthetic Single-Stage Recipe for LLMs",
+   "w": "W7214930272",
+   "via": "doi"
+  },
+  {
+   "rank": 20,
+   "title": "A Pretrainer’s Guide to Training Data: Measuring the Effects of Data Age, Domain Coverage, Quality, & Toxicity",
+   "w": "W4401042685",
+   "via": "doi"
+  }
+ ],
+ "R1-OWN-HARD-04-scholar_labs": [
+  {
+   "rank": 1,
+   "title": "Bloom: A 176b-parameter open-access multilingual language model",
+   "w": "W4308760226",
+   "via": "oa_title"
+  },
+  {
+   "rank": 2,
+   "title": "The bigscience roots corpus: A 1.6 tb composite multilingual dataset",
+   "w": "U:fa5a2a566ec9",
+   "via": "unresolved"
+  },
+  {
+   "rank": 3,
+   "title": "Glm-130b: An open bilingual pre-trained model",
+   "w": "W4303443398",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 4,
+   "title": "Opt: Open pre-trained transformer language models",
+   "w": "W4229005866",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 5,
+   "title": "xTrimoPGLM: unified 100-billion-parameter pretrained transformer for deciphering the language of proteins",
+   "w": "W4409152738",
+   "via": "crossref"
+  },
+  {
+   "rank": 6,
+   "title": "What language model to train if you have one million GPU hours?",
+   "w": "W4385574005",
+   "via": "crossref"
+  },
+  {
+   "rank": 7,
+   "title": "Bloom: A 176b-parameter open-access multilingual language model",
+   "w": "W4308760226",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 8,
+   "title": "The falcon series of open language models",
+   "w": "W4389157038",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 9,
+   "title": "A literature survey on open source large language models",
+   "w": "W4396700714",
+   "via": "doi"
+  },
+  {
+   "rank": 10,
+   "title": "Every activation boosted: Scaling general reasoner to 1 trillion open language foundation",
+   "w": "W7101840183",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 11,
+   "title": "Tigerbot: An open multilingual multitask llm",
+   "w": "W4389814663",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 12,
+   "title": "Fp8-lm: Training fp8 large language models",
+   "w": "W4388032098",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 13,
+   "title": "xTrimoPGLM: unified 100B-scale pre-trained transformer for deciphering the language of protein",
+   "w": "W4409152738",
+   "via": "crossref"
+  },
+  {
+   "rank": 14,
+   "title": "Internlm: A multilingual language model with progressively enhanced capabilities",
+   "w": "U:ac5d888ec0d3",
+   "via": "unresolved"
+  },
+  {
+   "rank": 15,
+   "title": "Cpm-2: Large-scale cost-effective pre-trained language models",
+   "w": "W3176617251",
+   "via": "crossref"
+  },
+  {
+   "rank": 16,
+   "title": "Using deepspeed and megatron to train megatron-turing nlg 530b, a large-scale generative language model",
+   "w": "W4221167110",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 17,
+   "title": "Pangu-{\\Sigma}: Towards trillion parameter language model with sparse heterogeneous computing",
+   "w": "W4353007081",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 18,
+   "title": "Yuan 1.0: Large-scale pre-trained language model in zero-shot and few-shot learning",
+   "w": "W3207699717",
+   "via": "arxiv_id"
+  },
+  {
+   "rank": 19,
+   "title": "FinGPT: Large generative models for a small language",
+   "w": "W4389523716",
+   "via": "crossref"
+  },
+  {
+   "rank": 20,
+   "title": "Chatglm: A family of large language models from glm-130b to glm-4 all tools",
+   "w": "W4399837985",
+   "via": "arxiv_id"
+  }
+ ]
+}

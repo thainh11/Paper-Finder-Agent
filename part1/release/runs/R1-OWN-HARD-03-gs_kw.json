@@ -1,0 +1,219 @@
+{
+  "run_id": "R1-OWN-HARD-03-gs_kw",
+  "condition": "gs_kw",
+  "query_text": "recommender systems fairness \"popularity bias\" OR \"provider fairness\" OR \"item exposure fairness\" -gender -race",
+  "started_at": "2026-11-25T09:53:51.943Z",
+  "latency_s": 3.846,
+  "system_reported_s": 0.525,
+  "account": "google-signed-in",
+  "share_url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=recommender+systems+fairness+%22popularity+bias%22+OR+%22provider+fairness%22+OR+%22item+exposure+fairness%22+-gender+-race&btnG=",
+  "raw_capture": [
+    "runs/raw/R1-OWN-HARD-03-gs_kw.html"
+  ],
+  "system_messages": [],
+  "trace": [],
+  "clarification_reply": null,
+  "results": [
+    {
+      "rank": 1,
+      "title": "A graph-based approach for mitigating multi-sided exposure bias in recommender systems",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3470948",
+      "authors": "M Mansoury , H Abdollahpouri , M Pechenizkiy …",
+      "year": 2021,
+      "venue": "… on Information Systems …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 2,
+      "title": "Provider fairness and beyond-accuracy trade-offs in recommender systems",
+      "url": "https://arxiv.org/abs/2309.04250",
+      "authors": "S Karimi, HA Rahmani , M Naghiaei , L Safari",
+      "year": 2023,
+      "venue": "arXiv preprint arXiv …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 3,
+      "title": "Candidate Retrieval for Provider Fairness under Severe Recommendation Imbalance",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3773078.3831819",
+      "authors": "P Dokoupil , L Boratto , L Peška",
+      "year": 2026,
+      "venue": "… Conference on Recommender Systems",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 4,
+      "title": "Multisided fairness under limited item availability in recommender systems",
+      "url": "https://www.sciencedirect.com/science/article/pii/S002002552501062X",
+      "authors": "R Shafiloo , M Stratigi , J Peltonen , K Stefanidis",
+      "year": 2025,
+      "venue": "Information Sciences",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 5,
+      "title": "The unfairness of popularity bias in book recommendation",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-09316-6_7",
+      "authors": "M Naghiaei , HA Rahmani , M Dehghan",
+      "year": 2022,
+      "venue": "… in Search and Recommendation",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 6,
+      "title": "Understanding and mitigating multi-sided exposure bias in recommender systems",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3566100.3566103",
+      "authors": "M Mansoury",
+      "year": 2022,
+      "venue": "ACM SIGWEB Newsletter",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 7,
+      "title": "User-item matching for recommendation fairness",
+      "url": "https://ieeexplore.ieee.org/abstract/document/9541152/",
+      "authors": "Q Dong, SS Xie, WJ Li",
+      "year": 2021,
+      "venue": "IEEE Access",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 8,
+      "title": "A two-stage calibration approach for mitigating bias and fairness in recommender systems",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3605098.3636092",
+      "authors": "R Souza , M Manzato",
+      "year": 2024,
+      "venue": "Proceedings of the 39th ACM/SIGAPP …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 9,
+      "title": "The unfairness of popularity bias in recommendation",
+      "url": "https://arxiv.org/abs/1907.13286",
+      "authors": "H Abdollahpouri , M Mansoury , R Burke …",
+      "year": 2019,
+      "venue": "arXiv preprint arXiv …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 10,
+      "title": "Towards Fair Exposure in Recommender Systems: a Global Exposure-Aware Matrix Factorization Approach",
+      "url": "https://jidmis.org/index.php/jidmis/article/view/5396",
+      "authors": "MS Alshammari",
+      "year": 2026,
+      "venue": "Journal of Intelligent Decision Making and Information …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 11,
+      "title": "Correcting Popularity Bias in Recommender Systems via Item Loss Equalization",
+      "url": "https://arxiv.org/abs/2410.04830",
+      "authors": "J Prent, M Mansoury",
+      "year": 2024,
+      "venue": "arXiv preprint arXiv:2410.04830",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 12,
+      "title": "Evaluation measures of individual item fairness for recommender systems: A critical study",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3631943",
+      "authors": "TV Rampisela , M Maistro , T Ruotsalo …",
+      "year": 2024,
+      "venue": "… Recommender Systems",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 13,
+      "title": "User-centered evaluation of popularity bias in recommender systems",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3450613.3456821",
+      "authors": "H Abdollahpouri , M Mansoury , R Burke …",
+      "year": 2021,
+      "venue": "Proceedings of the 29th …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 14,
+      "title": "TWIX: Balancing Fairness and Utility in Item Exposure for Recommendation Systems",
+      "url": "https://sol.sbc.org.br/index.php/sbbd/article/view/37255",
+      "authors": "MS Maria de Lourdes , IC Chaves …",
+      "year": 2025,
+      "venue": "Simpósio Brasileiro de …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 15,
+      "title": "A Fairness-Aware Multi-Objective Recommendation Framework for Mitigating Creator Popularity Bias and Balancing User Utility and Engagement",
+      "url": "https://ijsrem.com/uploads/production/IJSREM67102_1788776911876.pdf",
+      "authors": "MA Srinivasan, G Satyavathy",
+      "year": 2026,
+      "venue": null,
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 16,
+      "title": "The Impact of Popularity Bias and Perceived Fairness on Intention to Use Recommender System in Indonesian E-Commerce",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11435608/",
+      "authors": "VC Dewi, N Legowo",
+      "year": 2026,
+      "venue": "2026 30th International Conference on …",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 17,
+      "title": "Biases in recommendation system",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3460231.3473897",
+      "authors": "S Bhadani",
+      "year": 2021,
+      "venue": "… of the 15th ACM conference on recommender systems",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 18,
+      "title": "Multi-sided exposure bias in recommendation",
+      "url": "https://arxiv.org/abs/2006.15772",
+      "authors": "H Abdollahpouri , M Mansoury",
+      "year": 2006,
+      "venue": "arXiv preprint arXiv:2006.15772",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 19,
+      "title": "Explaining recommendation fairness from a user/item perspective",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3698877",
+      "authors": "J Li , Y Ren , M Sanderson , K Deng",
+      "year": 2024,
+      "venue": "… Transactions on Information Systems",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 20,
+      "title": "Longitudinal impact of preference biases on recommender systems' performance",
+      "url": "https://pubsonline.informs.org/doi/abs/10.1287/isre.2021.0133",
+      "authors": "M Zhou , J Zhang …",
+      "year": 2024,
+      "venue": "Information Systems …",
+      "system_relevance": null,
+      "system_explanation": null
+    }
+  ],
+  "notes": "No year filter. Full 111-character keyword query. latency_s is from the stamp taken just before focusing Search until domContentLoaded. system_reported_s is domContentLoaded alone (0.525s). 20 results. HTML is the result list."
+}

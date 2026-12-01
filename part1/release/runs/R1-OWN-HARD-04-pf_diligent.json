@@ -1,0 +1,376 @@
+{
+ "run_id": "R1-OWN-HARD-04-pf_diligent",
+ "condition": "pf_diligent",
+ "qid": "OWN-HARD-04",
+ "round": "1",
+ "query_text": "Open-weight language models with more than 100 billion parameters whose pretraining data composition is publicly documented",
+ "started_at": "2026-11-26T03:04:56+00:00",
+ "latency_s": 53.8,
+ "system_reported_s": 53.8,
+ "account": "n/a (local agent)",
+ "system_messages": [],
+ "trace": [
+  {
+   "t": 0.0,
+   "step": "analyze",
+   "query": "Open-weight language models with more than 100 billion parameters whose pretraining data composition is publicly documented",
+   "intent": "set",
+   "title_guess": null,
+   "criteria": [
+    {
+     "name": "Model Scale and Openness",
+     "description": "The paper introduces an open-weight large language model with a parameter count exceeding 100 billion.",
+     "weight": 0.4
+    },
+    {
+     "name": "Data Transparency",
+     "description": "The paper explicitly documents the composition, sources, or statistics of the pretraining dataset used for the model.",
+     "weight": 0.6
+    }
+   ],
+   "year_min": null,
+   "year_max": null,
+   "venues": [],
+   "authors": [],
+   "ranking": "relevance",
+   "keyword_queries": [
+    "open-weight LLM 100B parameters",
+    "pretraining data composition documentation",
+    "large language model dataset statistics",
+    "open source LLM training data details"
+   ],
+   "semantic_queries": [
+    "A technical report describing a large open-weight language model and detailing the specific sources and proportions of its pretraining data.",
+    "A paper that releases a massive language model and provides a comprehensive breakdown of the corpus used for pretraining, including data mixing ratios.",
+    "Documentation of a high-parameter open-source LLM that explicitly lists the datasets and their weights used during the pretraining phase."
+   ]
+  },
+  {
+   "t": 0.09,
+   "step": "retrieve",
+   "channels": [
+    "kw:0",
+    "kw:1",
+    "kw:2",
+    "kw:3",
+    "sem:0",
+    "sem:1",
+    "sem:2",
+    "arxiv"
+   ],
+   "new_papers": 302,
+   "pool": 302
+  },
+  {
+   "t": 17.0,
+   "step": "judge",
+   "round": "initial",
+   "judged": 100,
+   "perfect": 1,
+   "high": 0,
+   "somewhat": 38
+  },
+  {
+   "t": 19.54,
+   "step": "expand",
+   "round": 1,
+   "seeds": [
+    "The Falcon Series of Open Language Models"
+   ],
+   "refined_queries": [
+    "LLM training corpus breakdown",
+    "open model data provenance",
+    "pretraining mixture transparency"
+   ],
+   "new_papers": 319,
+   "pool": 621
+  },
+  {
+   "t": 53.76,
+   "step": "judge",
+   "round": "r1",
+   "judged": 80,
+   "perfect": 0,
+   "high": 0,
+   "somewhat": 14
+  },
+  {
+   "t": 53.8,
+   "step": "expand",
+   "round": 2,
+   "seeds": [],
+   "refined_queries": [
+    "LLM training corpus breakdown",
+    "open model data provenance",
+    "pretraining mixture transparency"
+   ],
+   "new_papers": 0,
+   "pool": 621
+  },
+  {
+   "t": 53.8,
+   "step": "done",
+   "returned": 53,
+   "cost": {
+    "llm_calls": 121,
+    "llm_cached": 62,
+    "prompt_tokens": 104747,
+    "completion_tokens": 14641,
+    "emb_texts": 308,
+    "openalex_calls": 8,
+    "openalex_cached": 10,
+    "openalex_credits": 135,
+    "arxiv_calls": 0
+   }
+  }
+ ],
+ "clarification_reply": null,
+ "results": [
+  {
+   "rank": 1,
+   "title": "The Falcon Series of Open Language Models",
+   "url": "https://doi.org/10.48550/arxiv.2311.16867",
+   "authors": "Ebtesam Almazrouei, Hamza Alobeidli, Abdulaziz Alshamsi, Alessandro Cappelli, Ruxandra Cojocaru, Merouane Abdelkader Debbah, Étienne Goffinet, Daniel Hesslow",
+   "year": 2023,
+   "venue": "arXiv",
+   "system_relevance": "Perfectly Relevant",
+   "system_explanation": "Introduces open-weight Falcon models up to 180B parameters and explicitly documents the pretraining dataset composition and scale."
+  },
+  {
+   "rank": 2,
+   "title": "Common Corpus: The Largest Collection of Ethical Data for LLM Pre-Training",
+   "url": "https://doi.org/10.48550/arxiv.2506.01732",
+   "authors": "Pierre-Carl Langlais, Chizhov, Pavel, Arnett, Catherine, Rosas-Hinostroza, Carlos, Nee, Mattia, Jones, Eliot Krzystof, Irène Girard, David Mach",
+   "year": 2026,
+   "venue": "International Conference on Learning Representations",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Introduces Common Corpus, a 2T token open dataset for LLM pre-training, with detailed documentation of data provenance, sources, and curation processes."
+  },
+  {
+   "rank": 3,
+   "title": "Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research",
+   "url": "https://doi.org/10.18653/v1/2024.acl-long.840",
+   "authors": "Luca Soldaini, Rodney Kinney, Akshita Bhagia, Dustin Schwenk, David Atkinson, Russell Authur, Ben Bogin, Khyathi Raghavi Chandu",
+   "year": 2024,
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Introduces Dolma, an open corpus of 3 trillion tokens for pretraining, explicitly documenting dataset composition and sources."
+  },
+  {
+   "rank": 4,
+   "title": "RedPajama: an Open Dataset for Training Large Language Models",
+   "url": "https://doi.org/10.52202/079017-3697",
+   "authors": "Maurice Weber, Daniel Y. Fu, Quentin G. Anthony, Yonatan Oren, Shane Adams, Anton Alexandrov, Xiaozhong Lyu, Huu Nguyen",
+   "year": 2024,
+   "venue": "neural information processing systems",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses open datasets (RedPajama-V1/V2) to provide transparency in LLM training data composition and sources, facilitating reproducible model development."
+  },
+  {
+   "rank": 5,
+   "title": "BLOOM: A 176B-Parameter Open-Access Multilingual Language Model",
+   "url": "https://doi.org/10.48550/arxiv.2211.05100",
+   "authors": "Workshop, BigScience, :, Scao, Teven Le, Angela Fan, Akiki, Christopher, Ellie Pavlick, Ilić, Suzana, Hesslow, Daniel",
+   "year": 2022,
+   "venue": "arXiv",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses a 176B-parameter open-access model trained on the ROOTS corpus. Perfectly matches model scale/openness criteria; somewhat relevant to data transparency as it names the corpus and language count but lacks detailed composition statistics."
+  },
+  {
+   "rank": 6,
+   "title": "Zyda: A 1.3T Dataset for Open Language Modeling",
+   "url": "https://doi.org/10.48550/arxiv.2406.01981",
+   "authors": "Yury Tokpanov, Beren Millidge, Paolo Glorioso, Jonathan Pilault, Ibrahim, Adam, James C. R. Whittington, Quentin G. Anthony",
+   "year": 2024,
+   "venue": "arXiv",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Introduces Zyda, a 1.3T token open dataset for LLM pretraining, explicitly documenting its composition from integrated open-source datasets."
+  },
+  {
+   "rank": 7,
+   "title": "What Language Model to Train if You Have One Million GPU Hours?",
+   "url": "https://doi.org/10.48550/arxiv.2210.15424",
+   "authors": "Teven Le Scao, Wang, Thomas, Daniel Hesslow, Lucile Saulnier, Stas Bekman, M Saiful Bari, Biderman, Stella, Hady Elsahar",
+   "year": 2022,
+   "venue": "arXiv",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Introduces BLOOM, an open-access 100B+ parameter model. It documents pretraining corpus impacts but does not explicitly detail the full dataset composition or statistics."
+  },
+  {
+   "rank": 8,
+   "title": "The Common Pile v0.1: An 8TB Dataset of Public Domain and Openly Licensed Text",
+   "url": "https://doi.org/10.52202/085713-1918",
+   "authors": "Nikhil Kandpal, Brian Lester, Colin Raffel, Sebastian Majstorovic, Stella Biderman, Baber Abbasi, Luca Soldaini, Enrico Shippole",
+   "year": 2025,
+   "venue": "neural information processing systems",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses openly licensed text to create an 8TB dataset, explicitly documenting its 30 sources and composition for LLM pretraining."
+  },
+  {
+   "rank": 9,
+   "title": "DataComp-LM: In search of the next generation of training sets for language models",
+   "url": "https://doi.org/10.52202/079017-0455",
+   "authors": "Jeffrey Ji-Peng Li, Alex Fang, Georgios Smyrnis, Maor Ivgi, Matt Jordan, Samir Yitzhak Gadre, Hritik Bansal, Etash Guha",
+   "year": 2024,
+   "venue": "neural information processing systems",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses Common Crawl to create a 240T token dataset for language model training, explicitly documenting data sources and scale."
+  },
+  {
+   "rank": 10,
+   "title": "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
+   "url": "https://doi.org/10.52202/079017-0970",
+   "authors": "Guilherme Penedo, Hynek Kydlíček, Loubna Ben Allal, Anton Lozhkov, Margaret Mitchell, Colin Raffel, Leandro von Werra, Thomas Wolf",
+   "year": 2024,
+   "venue": "neural information processing systems",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses Common Crawl to create FineWeb, a 15-trillion token dataset, explicitly documenting curation strategies and releasing code to advance pretraining data transparency."
+  },
+  {
+   "rank": 11,
+   "title": "Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling",
+   "url": "https://doi.org/10.48550/arxiv.2304.01373",
+   "authors": "Stella Biderman, Hailey Schoelkopf, Quentin Anthony, Herbie Bradley, Kyle O'Brien, Eric Hallahan, Mohammad Aflah Khan, Shivanshu Purohit",
+   "year": 2023,
+   "venue": "International Conference on Machine Learning",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses a suite of 16 LLMs (up to 12B params) trained on public data with exact dataloaders provided, facilitating analysis of training dynamics and scaling."
+  },
+  {
+   "rank": 12,
+   "title": "Data, Data Everywhere: A Guide for Pretraining Dataset Construction",
+   "url": "https://doi.org/10.18653/v1/2024.emnlp-main.596",
+   "authors": "Jupinder Parmar, Shrimai Prabhumoye, Joseph Jennings, Bo Liu, Aastha Jhunjhunwala, Zhilin Wang, Mostofa Ali Patwary, Mohammad Shoeybi",
+   "year": 2024,
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses systematic study to document pretraining dataset construction, sources, and quality attributes, addressing the lack of open information on effective pretraining set development."
+  },
+  {
+   "rank": 13,
+   "title": "The Pile: An 800GB Dataset of Diverse Text for Language Modeling",
+   "url": "https://doi.org/10.48550/arxiv.2101.00027",
+   "authors": "Leo Gao, Stella Biderman, Sid Black, Laurence Golding, Travis A. Hoppe, Charles Wilmer Foster, Jason Phang, Horace He",
+   "year": 2021,
+   "venue": "arXiv",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Documents the composition and sources of the 825 GiB Pile dataset, explicitly detailing its 22 diverse subsets for language model training."
+  },
+  {
+   "rank": 14,
+   "title": "WuDaoCorpora: A super large-scale Chinese corpora for pre-training language models",
+   "url": "https://doi.org/10.1016/j.aiopen.2021.06.001",
+   "authors": "Sha Yuan, Hanyu Zhao, Zhengxiao Du, Ming Ding, Xiao Liu, Yukuo Cen, Xu Zou, Zhilin Yang",
+   "year": 2021,
+   "venue": "AI Open",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Introduces WuDaoCorpora, a 3TB Chinese dataset, explicitly documenting its size and character count to support large-scale pre-training."
+  },
+  {
+   "rank": 15,
+   "title": "The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only",
+   "url": "https://doi.org/10.48550/arxiv.2306.01116",
+   "authors": "Guilherme Penedo, Quentin Malartic, Daniel Hesslow, Cojocaru, Ruxandra, Alessandro Cappelli, Hamza Alobeidli, Pannier, Baptiste, Ebtesam Almazrouei",
+   "year": 2023,
+   "venue": "arXiv",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Documents the composition and statistics of the RefinedWeb pretraining dataset, including source (CommonCrawl) and size (5T tokens)."
+  },
+  {
+   "rank": 16,
+   "title": "Very Large-Scale Multilingual Resources for LLMs and MT. Mono- and Bi-lingual Data, Multilingual Evaluation, and Pre-Trained Models",
+   "url": "https://doi.org/10.63317/25xbdofco9od",
+   "authors": "Stephan Oepen, Nikolay Arefyev, Mikko Aulamo, Marta Bañón, Maja Buljan, Laurie Burchell, Lucas Georges Gabriel Charpentier, Pinzhen Chen",
+   "year": 2026,
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses open-source pipelines to document the composition and sources of a 30-trillion token multilingual pretraining dataset, providing high transparency on data derivation and filtering."
+  },
+  {
+   "rank": 17,
+   "title": "daVinci-LLM:Towards the Science of Pretraining",
+   "url": "https://doi.org/10.48550/arxiv.2603.27164",
+   "authors": "Yiwei Qin, Yixiu Liu, Tiantian Mi, Muhang Xie, Zhen Huang, Weiye Si, Pengrui Lu, Siyuan Feng",
+   "year": 2026,
+   "venue": "arXiv",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses a 3B-parameter model to study pretraining science with full data pipeline transparency, but does not meet the >100B parameter scale criterion."
+  },
+  {
+   "rank": 18,
+   "title": "LLM360: Towards Fully Transparent Open-Source LLMs",
+   "url": "https://doi.org/10.48550/arxiv.2312.06550",
+   "authors": "Zhengzhong Liu, Aurick Qiao, Willie Neiswanger, Hongyi Wang, Tan, Bowen, Tianhua Tao, Junbo Li, Wang, Yuqi",
+   "year": 2023,
+   "venue": "arXiv",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses an open-source initiative to release 7B LLMs with full training data and code, explicitly documenting dataset composition to ensure transparency."
+  },
+  {
+   "rank": 19,
+   "title": "OLMoE: Open Mixture-of-Experts Language Models",
+   "url": "https://doi.org/10.48550/arxiv.2409.02060",
+   "authors": "Niklas Muennighoff, Luca Soldaini, Dirk Groeneveld, Kyle Lo, Jacob Morrison, Sewon Min, Weijia Shi, Walsh, Pete",
+   "year": 2025,
+   "venue": "International Conference on Learning Representations",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses sparse Mixture-of-Experts to create a 7B parameter open model. It is not a perfect match for the scale criterion as it has fewer than 100B parameters, but it perfectly matches data transparency by releasing training data."
+  },
+  {
+   "rank": 20,
+   "title": "Multilingual Language Model Pretraining using Machine-translated Data",
+   "url": "https://doi.org/10.18653/v1/2025.emnlp-main.1426",
+   "authors": "Jiayi Wang, Yao Lu, Maurice Weber, Max Ryabinin, David Ifeoluwa Adelani, Yihong Chen, Raphael Tang, Pontus Stenetorp",
+   "year": 2025,
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses machine-translated data to pretrain a 1.3B model; explicitly documents the source (FineWeb-Edu) and size (1.7T tokens) of the pretraining corpus."
+  }
+ ],
+ "n_returned": 53,
+ "cost": {
+  "llm_calls": 121,
+  "llm_cached": 62,
+  "prompt_tokens": 104747,
+  "completion_tokens": 14641,
+  "emb_texts": 308,
+  "openalex_calls": 8,
+  "openalex_cached": 10,
+  "openalex_credits": 135,
+  "arxiv_calls": 0
+ },
+ "analysis": {
+  "query": "Open-weight language models with more than 100 billion parameters whose pretraining data composition is publicly documented",
+  "intent": "set",
+  "title_guess": null,
+  "criteria": [
+   {
+    "name": "Model Scale and Openness",
+    "description": "The paper introduces an open-weight large language model with a parameter count exceeding 100 billion.",
+    "weight": 0.4
+   },
+   {
+    "name": "Data Transparency",
+    "description": "The paper explicitly documents the composition, sources, or statistics of the pretraining dataset used for the model.",
+    "weight": 0.6
+   }
+  ],
+  "year_min": null,
+  "year_max": null,
+  "venues": [],
+  "authors": [],
+  "ranking": "relevance",
+  "keyword_queries": [
+   "open-weight LLM 100B parameters",
+   "pretraining data composition documentation",
+   "large language model dataset statistics",
+   "open source LLM training data details"
+  ],
+  "semantic_queries": [
+   "A technical report describing a large open-weight language model and detailing the specific sources and proportions of its pretraining data.",
+   "A paper that releases a massive language model and provides a comprehensive breakdown of the corpus used for pretraining, including data mixing ratios.",
+   "Documentation of a high-parameter open-source LLM that explicitly lists the datasets and their weights used during the pretraining phase."
+  ]
+ },
+ "notes": "Automatic run of part2/paperfinder (PROTOCOL.md D14); latency_s is wall time of find_papers."
+}

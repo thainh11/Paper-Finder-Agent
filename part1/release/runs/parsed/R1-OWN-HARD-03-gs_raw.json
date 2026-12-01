@@ -1,0 +1,189 @@
+{
+ "system": "gs",
+ "results": [
+  {
+   "rank": 1,
+   "title": "A deep dive into fairness, bias, threats, and privacy in recommender systems: Insights and future research",
+   "url": "https://dl.acm.org/doi/abs/10.1145/3821405",
+   "authors": "F Roy , X Ding, KKR Choo",
+   "year": 2026,
+   "venue": "ACM Computing Surveys",
+   "snippet": "… recommender algorithms often amplify popularity bias and … P- fairness seeks to correct provider - side imbalances by allocating … Unlike other types, s- fairness focuses on indirect but …"
+  },
+  {
+   "rank": 2,
+   "title": "Bias and debias in recommender system: A survey and future directions",
+   "url": "https://dl.acm.org/doi/abs/10.1145/3564284",
+   "authors": "J Chen , H Dong , X Wang , F Feng , M Wang …",
+   "year": 2023,
+   "venue": "… on Information Systems",
+   "snippet": "… obstacle to making recommender systems more entrenched within … Here we would like to make a discussion: (1) Popularity bias … 131], provider - side fairness to make items from different …"
+  },
+  {
+   "rank": 3,
+   "title": "Understanding biases in ChatGPT-based recommender systems: Provider fairness, temporal stability, and recency",
+   "url": "https://dl.acm.org/doi/abs/10.1145/3690655",
+   "authors": "Y Deldjoo",
+   "year": 2025,
+   "venue": "ACM Transactions on Recommender Systems",
+   "snippet": "… This paper focuses on the emerging role of LLMs, speciically … possible biases against speciic races , genders, popular brands, … provider side , to understand how these biases manifest in …"
+  },
+  {
+   "rank": 4,
+   "title": "The multisided complexity of fairness in recommender systems",
+   "url": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/21742",
+   "authors": "N Sonboli , R Burke , M Ekstrand , R Mehrotra",
+   "year": 2022,
+   "venue": "AI magazine",
+   "snippet": "… , without discrimination based on race , ethnicity , gender , or other … , we can determine if there are observable biases among … focus on consumer-side and provider - side fairness does not …"
+  },
+  {
+   "rank": 5,
+   "title": "Fairness in recommender systems: research landscape and future directions: Y. Deldjoo et al.",
+   "url": "https://link.springer.com/article/10.1007/s11257-023-09364-z",
+   "authors": "Y Deldjoo , D Jannach , A Bellogin , A Difonzo …",
+   "year": 2024,
+   "venue": "User Modeling and User …",
+   "snippet": "… of popularity bias in recommender systems , such a bias may lead … , a number of papers were returned which focused on fair … then presented that leverages consumer and provider - side …"
+  },
+  {
+   "rank": 6,
+   "title": "Fairness in recommender systems: evaluation approaches and assurance strategies",
+   "url": "https://dl.acm.org/doi/abs/10.1145/3604558",
+   "authors": "Y Wu , J Cao , G Xu",
+   "year": 2023,
+   "venue": "ACM Transactions on Knowledge Discovery from …",
+   "snippet": "… the focus of these systems . The interests of users in rec… the fairness of the recommended items, that is , the provider - side … found that correcting for one effect ( popularity bias ) can change …"
+  },
+  {
+   "rank": 7,
+   "title": "Fairness in recommender systems",
+   "url": "https://link.springer.com/chapter/10.1007/978-1-0716-2197-4_18",
+   "authors": "MD Ekstrand , A Das , R Burke , F Diaz",
+   "year": 2012,
+   "venue": "Recommender systems handbook",
+   "snippet": "… Work on popularity bias [15], along with attempts to ensure … The author gender project focuses on provider fairness as … , for provider - side fairness we are concerned with the utility of …"
+  },
+  {
+   "rank": 8,
+   "title": "A review on individual and multistakeholder fairness in tourism recommender systems",
+   "url": "https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2023.1168692/full",
+   "authors": "A Banerjee , P Banik, W Wörndl",
+   "year": 2023,
+   "venue": "Frontiers in big Data",
+   "snippet": "… discriminate based on gender , ethnicity , or other protected … We categorize fairness into four groups— C- Fairness , which focuses … from popularity bias and exposure bias . In the context of …"
+  },
+  {
+   "rank": 9,
+   "title": "Bias vs Bias Dawn of Justice: A Fair Fight in Recommendation Systems",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-032-05962-8_15",
+   "authors": "TA Kheya , MR Bouadjenek , S Aryal",
+   "year": 2025,
+   "venue": "Joint European Conference on …",
+   "snippet": "… focused on binary-sensitive attributes. In this paper , we address these issues by proposing a fairness … on consumers, it also implicitly accounts for the provider - side since we include item …"
+  },
+  {
+   "rank": 10,
+   "title": "Fairness, unbias and user privacy in recommender systems",
+   "url": "https://hellanicus.lib.aegean.gr/items/e7a41a25-98ec-43eb-ab43-ed415255d89b",
+   "authors": "P Tzianara",
+   "year": 2023,
+   "venue": null,
+   "snippet": "… There are no problems for the provider side , because the profit … Popularity bias in recommender systems is the equivalent of … that use collaborative filtering usually focus on popular items …"
+  },
+  {
+   "rank": 11,
+   "title": "Interplay between upsampling and regularization for provider fairness in recommender systems",
+   "url": "https://link.springer.com/article/10.1007/s11257-021-09294-8",
+   "authors": "L Boratto , G Fenu, M Marras",
+   "year": 2021,
+   "venue": "User Modeling and User-Adapted …",
+   "snippet": "… (eg, gender or race ), are being disproportionately affected by … To this end, we focus on a walk-through example of the … Despite working on the provider side , our upsampling extends …"
+  },
+  {
+   "rank": 12,
+   "title": "Consumer-side fairness in recommender systems: a systematic survey of methods and evaluation: B. Vassøy, H. Langseth",
+   "url": "https://link.springer.com/article/10.1007/s10462-023-10663-5",
+   "authors": "B Vassøy, H Langseth",
+   "year": 2024,
+   "venue": "Artificial Intelligence Review",
+   "snippet": "… are not discriminated against based on aspects such as race , … focuses on mitigating popularity bias , which occurs when … for mitigating popularity bias and ensuring provider - side fairness …"
+  },
+  {
+   "rank": 13,
+   "title": "Scoping fairness objectives and identifying fairness metrics for recommender systems: The practitioners' perspective",
+   "url": "https://dl.acm.org/doi/abs/10.1145/3543507.3583204",
+   "authors": "JJ Smith , L Beattie , H Cramer",
+   "year": 2023,
+   "venue": "Proceedings of the ACM web conference …",
+   "snippet": "… , 43], sexist stereotyping [21], or racial bias [1]. This realization has … Consumer-side or provider - side fairness can sometimes … We also recommend that future research focuses on …"
+  },
+  {
+   "rank": 14,
+   "title": "Controlling the Fairness/Accuracy Tradeoff in Recommender Systems",
+   "url": "https://search.proquest.com/openview/cbead732d695acef578e851eac7628ee/1?pq-origsite=gscholar&cbl=18750&diss=y",
+   "authors": "N Sonboli",
+   "year": 2022,
+   "venue": null,
+   "snippet": "… accuracy will often lead to reinforcing popularity bias [62]. It … Other provider side fairness concerns might arise in this context, … on group fairness , focusing on increasing group fairness for …"
+  },
+  {
+   "rank": 15,
+   "title": "Provider fairness and beyond-accuracy trade-offs in recommender systems",
+   "url": "https://arxiv.org/abs/2309.04250",
+   "authors": "S Karimi, HA Rahmani , M Naghiaei , L Safari",
+   "year": 2023,
+   "venue": "arXiv preprint arXiv …",
+   "snippet": "… concerns over potential provider - side fairness issues. These … , recommendation systems often suffer from popularity bias , … the field of recommendation systems has primarily focused on …"
+  },
+  {
+   "rank": 16,
+   "title": "4.2 Fairness Evaluation",
+   "url": "https://christinebauer.eu/publications/bauer-2024-dagstuhl-perspectives-fairness/bauer-2024-dagstuhl-perspectives-fairness.pdf",
+   "authors": "M Ekstrand , A Ferraro , M Maistro , M Slokom …",
+   "year": null,
+   "venue": "… Recommender Systems …",
+   "snippet": "… Provider - side fairness is an item-side entity concern which … For consumers, we can consider gender , ethnicity , age group, … Although we focus on quantitative analysis, this work could …"
+  },
+  {
+   "rank": 17,
+   "title": "Fairness in search systems",
+   "url": "https://www.emerald.com/ftinr/article/18/3/262/1328689",
+   "authors": "Y Fang , A Singh , Z Tao",
+   "year": 2024,
+   "venue": "Foundations and Trends® in Information …",
+   "snippet": "… , our primary focus is on fairness , although we will also touch … Take popularity bias or position bias as an example . Initially, … a survey on bias and debias in recommender systems , which …"
+  },
+  {
+   "rank": 18,
+   "title": "Examining the impact of multi-objective recommender systems on providers bias",
+   "url": "https://researchportal.tuni.fi/en/publications/examining-the-impact-of-multi-objective-recommender-systems-on-pr/",
+   "authors": "R Shafiloo , K Stefanidis",
+   "year": 2024,
+   "venue": "Workshops of the EDBT/ICDT Joint …",
+   "snippet": "… address item-side fairness , provider - side fairness often remains … popularity bias on the item-side, on providers’ fairness . Our … In this section, our initial focus is to introduce the algorithms …"
+  },
+  {
+   "rank": 19,
+   "title": "Measuring the Immeasurable Perspectives on Best Practices When Operationalizing Machine Learning Fairness for Recommender Systems",
+   "url": "https://search.proquest.com/openview/a622af12a89199e3bf8598ab6ca34be2/1?pq-origsite=gscholar&cbl=18750&diss=y",
+   "authors": "JJ Smith",
+   "year": 2025,
+   "venue": null,
+   "snippet": "… definitions and metrics for machine learning has focused on … For example , many group provider - side fairness metrics seek to … arises in recommendation is through popularity bias , when …"
+  },
+  {
+   "rank": 20,
+   "title": "Unmasking gender bias in recommendation systems and enhancing category-aware fairness",
+   "url": "https://dl.acm.org/doi/abs/10.1145/3696410.3714528",
+   "authors": "TA Kheya , MR Bouadjenek , S Aryal",
+   "year": 2025,
+   "venue": "Proceedings of the ACM on Web …",
+   "snippet": "… Unlike the work by [36] that focuses on provider - side fairness , we focus … provider - side fairness by utilizing proportions of item brands, for example , and can help quantify popularity bias …"
+  }
+ ],
+ "system_messages": [],
+ "trace": [],
+ "warnings": [],
+ "total_text": null
+}

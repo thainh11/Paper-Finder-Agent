@@ -1,0 +1,189 @@
+{
+ "system": "gs",
+ "results": [
+  {
+   "rank": 1,
+   "title": "GPT-5 and open-weight large language models: Advances in reasoning, transparency, and control",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0306437925001061",
+   "authors": "M Leon",
+   "year": 2025,
+   "venue": "Information Systems",
+   "snippet": "… The public release of open - weight models marks a departure … GLaM, GPT-OSS models trade lower active parameter counts for … to prioritize dataset documentation and governance [33]. …"
+  },
+  {
+   "rank": 2,
+   "title": "Exploring Open-Weight Foundation Models: A Systematic Review from Transformers to Multimodal AI",
+   "url": "https://ieeexplore.ieee.org/abstract/document/11532795/",
+   "authors": "C Tayachi , O Dridi, M Barkaoui…",
+   "year": 2026,
+   "venue": "2026 6th Middle East …",
+   "snippet": "… large language models (LLMs) and vision language models have … scale pretrained model whose trained parameters are publicly … supports applications such as document analysis, code …"
+  },
+  {
+   "rank": 3,
+   "title": "Data-Centric Alignment of Large Language Models: A Survey of Corpus-Level Safety, Filtering, and Synthetic Data Approaches",
+   "url": "https://om-intelligence.ch/papers/data-centric-alignment-of-llms.pdf",
+   "authors": "O Müller",
+   "year": 2026,
+   "venue": null,
+   "snippet": "… as a data -centric endeavour, one that begins with the pretraining … Trained on over 100 billion tokens of safety-curated data , the … 4.5 documented the persistent tension in pretraining data …"
+  },
+  {
+   "rank": 4,
+   "title": "Apertus 1.5: From Open Text Models to Open Multimodal Reasoners",
+   "url": "https://arxiv.org/abs/2610.15542",
+   "authors": "P Apertus, Y Xu , Y Turki , V Sabolčec, V Pyatkin …",
+   "year": 2026,
+   "venue": "arXiv preprint arXiv …",
+   "snippet": "… in the open, by public institutions, on documented data , is the … For paired continued- pretraining data , we retain informative … sources with open - weight vision- language models . The …"
+  },
+  {
+   "rank": 5,
+   "title": "2 OLMo 2 Furious",
+   "url": "https://arxiv.org/abs/2501.00656",
+   "authors": "T OLMo, P Walsh, L Soldaini , D Groeneveld …",
+   "year": 2024,
+   "venue": "arXiv preprint arXiv …",
+   "snippet": "… of our fully open language models . OLMo 2 includes a family … pretraining data mixture introduces a new, specialized data … -Instruct models are competitive with open - weight only models …"
+  },
+  {
+   "rank": 6,
+   "title": "The End of the Foundation Model Era: Open-Weight Models, Sovereign AI, and Inference as Infrastructure",
+   "url": "https://arxiv.org/abs/2604.06217",
+   "authors": "JJ Grogan",
+   "year": 2026,
+   "venue": "arXiv preprint arXiv:2604.06217",
+   "snippet": "… structurally true: pre - training large language models at scale … to 100 million — an order-of-magnitude increase over GPT-3… All three are documented in public technical reports available …"
+  },
+  {
+   "rank": 7,
+   "title": "HEPToolBench 1.2: Testing How Reliably Language Models Can Drive Particle Physics Software",
+   "url": "https://arxiv.org/abs/2608.28232",
+   "authors": "A Singh , SK Vempati",
+   "year": 2026,
+   "venue": "arXiv preprint arXiv:2608.28232",
+   "snippet": "… We classify a deployment as open - weight only when weights for the corresponding model … tools have public documentation that may have appeared in model pretraining data . Prior …"
+  },
+  {
+   "rank": 8,
+   "title": "The common pile v0. 1: An 8tb dataset of public domain and openly licensed text",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/52acc050138d6f40dad6f12f91a4ce22-Abstract-Datasets_and_Benchmarks_Track.html",
+   "authors": "N Kandpal , B Lester , C Raffel…",
+   "year": 2026,
+   "venue": "Advances in …",
+   "snippet": "… large language model (LLM) development is pretraining [73… After filtering, we perform global document -level fuzzy … first trained per-source language models using the procedure outlined …"
+  },
+  {
+   "rank": 9,
+   "title": "Map-neo: Highly capable and transparent bilingual large language model series",
+   "url": "https://arxiv.org/abs/2405.19327",
+   "authors": "G Zhang , S Qu , J Liu , C Zhang , C Lin , CL Yu …",
+   "year": 2024,
+   "venue": "arXiv preprint arXiv …",
+   "snippet": "… (Right) models compared to both popular open - weight and … , we introduce Matrix, a bilingual pre - training corpus of 4.5T … released, applicable to a broader range of document recognition …"
+  },
+  {
+   "rank": 10,
+   "title": "Llemma: An open language model for mathematics",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/b225f5c7cd13615e9558c3931fa4e66f-Abstract-Conference.html",
+   "authors": "Z Azerbayev , H Schoelkopf , K Paster …",
+   "year": 2024,
+   "venue": "International …",
+   "snippet": "… open - weight language models at the time of writing. We conclude that continued pretraining … test example and a training document did not imply that the model generated a memorized …"
+  },
+  {
+   "rank": 11,
+   "title": "Flexolmo: Open language models for flexible data use",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/f2621bfa8b39cd3c5a361273aa7ec4db-Abstract-Conference.html",
+   "authors": "W Shi , A Bhagia , K Farhat …",
+   "year": 2026,
+   "venue": "Advances in …",
+   "snippet": "… Pretraining language models (LMs) typically requires … trained by the owner of Di, who also has access to Mpub. … , we consider that document to be extracted. To validate our …"
+  },
+  {
+   "rank": 12,
+   "title": "Privacy-ensuring open-weights large language models are competitive with closed-weights GPT-4o in extracting chest radiography findings from free-text reports",
+   "url": "https://pubs.rsna.org/doi/abs/10.1148/radiol.240895",
+   "authors": "S Nowak , B Wulff, YC Layer, M Theis , A Isaak , B Salam…",
+   "year": 2025,
+   "venue": "Radiology",
+   "snippet": "… The radiologist’s assessment is documented in a report that … of the chat generative pretrained transformer, or ChatGPT, on … prompting of 17 open - weight large language models (LLMs) …"
+  },
+  {
+   "rank": 13,
+   "title": "Datacomp-lm: In search of the next generation of training sets for language models",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/19e4ea30dded58259665db375885e412-Abstract-Datasets_and_Benchmarks_Track.html",
+   "authors": "J Li, A Fang , G Smyrnis , M Ivgi …",
+   "year": 2024,
+   "venue": "Advances in …",
+   "snippet": "… open weight models such as the Llama, Mistral, or Gemma … available, and the corresponding model documentation only … of our pretraining data with evaluation data influences our …"
+  },
+  {
+   "rank": 14,
+   "title": "Olmoe: Open mixture-of-experts language models",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/9b224ace8963c9385ad5e2b5c9039b97-Abstract-Conference.html",
+   "authors": "N Muennighoff , L Soldaini , D Groeneveld …",
+   "year": 2025,
+   "venue": "International …",
+   "snippet": "… OLMOE-1B-7B has 7 billion (B) parameters but uses only 1B per input token. We pretrain it … We refer to our pretraining dataset as OLMOE-MIX. We train for a total of 5.133T tokens (1.3 …"
+  },
+  {
+   "rank": 15,
+   "title": "Deep ignorance: Filtering pretraining data builds tamper-resistant safeguards into open-weight llms",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/3bf80b34f731313b8292f4578e820c90-Abstract-Conference.html",
+   "authors": "K O'Brien , S Casper , Q Anthony …",
+   "year": 2026,
+   "venue": "International …",
+   "snippet": "… document in the training dataset to see if it contains two or … ) who experiment with training language models on data … We only study unimodal 6.9B parameter language models without …"
+  },
+  {
+   "rank": 16,
+   "title": "Open-Weight AI Models May Increase Biological Misuse Risks",
+   "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA5100/RRA5112-1/RAND_RRA5112-1.pdf",
+   "authors": "S DEV , CO BARKAN, A HAKIM, B HOLLISTER, J LEE …",
+   "year": 2026,
+   "venue": null,
+   "snippet": "… We document the methodology of our finetuning pipelines in … to use or modify an open weight large language model (LLM) for … of existing open - weight LLMs to pre - training custom-built …"
+  },
+  {
+   "rank": 17,
+   "title": "Selecting Language Models for Social Science: Start Small, Start Open, and Validate",
+   "url": "https://arxiv.org/abs/2601.10926",
+   "authors": "DS Stoltz , MA Taylor , S Kumar",
+   "year": 2026,
+   "venue": "arXiv preprint arXiv:2601.10926",
+   "snippet": "… For our purposes, each pretrained language model has two … one of the most well-known open weight models called Llama, … , as dataset construction is often poorly documented , this …"
+  },
+  {
+   "rank": 18,
+   "title": "Who Uses Open-Weight Models? China and the Shifting Geography of AI in Science",
+   "url": "https://arxiv.org/abs/2608.11090",
+   "authors": "ZO Dunivin",
+   "year": 2026,
+   "venue": "arXiv preprint arXiv:2608.11090",
+   "snippet": "… in most papers, rather than denoting the language model , … The decomposition’s sample- composition component is … conditions recorded during extraction: explicit LLM language …"
+  },
+  {
+   "rank": 19,
+   "title": "Molmo and pixmo: Open weights and open data for state-of-the-art vision-language models",
+   "url": "https://ieeexplore.ieee.org/abstract/document/11092508/",
+   "authors": "M Deitke , C Clark , S Lee , R Tripathi …",
+   "year": 2025,
+   "venue": "2025 IEEE/CVF …",
+   "snippet": "… strongest open - weight models rely heavily on synthetic data … of highquality pre - training data , featuring a diverse set of … We thank Prolific and MTurk annotators who helped generate …"
+  },
+  {
+   "rank": 20,
+   "title": "Exploring the Influence of Synthetic Training Data Diversity on the Behavior of Fine-Tuned Large Language Models",
+   "url": "https://studenttheses.uu.nl/items/3aa4f18d-e408-4339-8a8e-4e67aab975bc",
+   "authors": "M Schaffelder",
+   "year": 2025,
+   "venue": null,
+   "snippet": "… , and mathematical formulas for this document and, in a limited … effects of synthetic data inclusion in pre - training datasets is … safety guardrails from open - weight models . Lermen et al. [43…"
+  }
+ ],
+ "system_messages": [],
+ "trace": [],
+ "warnings": [],
+ "total_text": null
+}

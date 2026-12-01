@@ -1,0 +1,254 @@
+{
+  "run_id": "R1-OWN-HARD-03-asta_diligent",
+  "condition": "asta_diligent",
+  "query_text": "Fairness in recommender systems papers that do not focus on gender or race, for example popularity bias or provider-side fairness",
+  "started_at": "2026-11-25T09:49:29.997Z",
+  "latency_s": 215,
+  "system_reported_s": null,
+  "account": "asta-signed-in",
+  "share_url": "https://asta.allen.ai/chat/00000000-0000-4000-8000-50359f86f22a",
+  "raw_capture": [
+    "runs/raw/R1-OWN-HARD-03-asta_diligent.html"
+  ],
+  "system_messages": [
+    "An extensive set of papers on fairness in recommender systems (excluding gender or race, focusing on popularity bias, provider-side fairness, and other non-demographic concerns) has been found. Key examples include:",
+    "The full result set contains many more recent and highly cited works. For a comprehensive literature review or deeper analysis, switch to Deep search."
+  ],
+  "trace": [
+    "Running a deep search",
+    "Running similarity-based search",
+    "Expanding search criteria for \"fairness in recommender systems excluding gender or race, focusing on popularity bias, provider-side fairness, or other non-demographic fairness concerns\"",
+    "Searching using expanded criteria",
+    "Searching by keyword",
+    "Searching Semantic Scholar for \"fairness recommender systems popularity bias provider side fairness non demographic fairness\"",
+    "Attempting to associate \"popularity bias\"",
+    "with a paper",
+    "Attempting to locate: \"popularity bias\"",
+    "Looking for citations near \"popularity bias\"",
+    "Asking an LLM for suggested papers",
+    "Received 1 suggestions",
+    "Verifying the existence of one LLM suggested paper on Semantic Scholar",
+    "Searching semantic scholar",
+    "Found papers: Managing Popularity Bias in Recommender Systems with Personalized Re-ranking.",
+    "Attempting to fetch citing papers",
+    "Asking an LLM for suggested papers",
+    "Received 5 suggestions",
+    "Verifying the existence of 5 LLM suggested papers on Semantic Scholar",
+    "Following citations that were mentioned in relevant passages",
+    "Assessing relevance of snippets and documents",
+    "Found 12 relevant papers.",
+    "Found 32 perfectly relevant papers.",
+    "Following citations that were mentioned in relevant passages",
+    "Looking at papers that were cited by relevant papers",
+    "Looking at papers that cite promising papers",
+    "Assessing relevance of snippets and documents",
+    "Found 6 relevant papers.",
+    "Found 16 perfectly relevant papers.",
+    "Sorting and ranking papers",
+    "Finalizing search stage"
+  ],
+  "clarification_reply": null,
+  "results": [
+    {
+      "rank": 1,
+      "title": "A Survey on the Fairness of Recommender Systems",
+      "url": "https://api.semanticscholar.org/CorpusId:249461574",
+      "authors": "Yi-Fan Wang, Wei-Zhi Ma, M. Zhang, +1 authors, Shao-Ping Ma",
+      "year": 2022,
+      "venue": "ACM Trans. Inf. Syst.",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Surveys non-demographic fairness in recommender systems, especially item/user/provider fairness, and reviews definitions, metrics, datasets, and methods such as exposure-based fairness and re-ranking."
+    },
+    {
+      "rank": 2,
+      "title": "A survey on popularity bias in recommender systems",
+      "url": "https://api.semanticscholar.org/CorpusId:260378994",
+      "authors": "Anastasiia Klimashevskaia, D. Jannach, M. Elahi, Christoph Trattner",
+      "year": 2023,
+      "venue": "User modeling and user-adapted interaction",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Surveys popularity bias fairness in recommender systems, covering non-demographic notions like user, item, and provider fairness plus metrics and mitigation methods."
+    },
+    {
+      "rank": 3,
+      "title": "Fairness and Diversity in Recommender Systems: A Survey",
+      "url": "https://api.semanticscholar.org/CorpusId:259501626",
+      "authors": "Yu-Ying Zhao, Yu Wang, Yunchao Liu, +2 authors, Tyler Derr",
+      "year": 2023,
+      "venue": "ACM Transactions on Intelligent Systems and Technology",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Surveys non-demographic fairness in recommender systems, especially item-level exposure fairness and popularity bias, and connects these notions to diversity metrics and evaluation."
+    },
+    {
+      "rank": 4,
+      "title": "CPFair: Personalized Consumer and Producer Fairness Re-ranking for Recommender Systems",
+      "url": "https://api.semanticscholar.org/CorpusId:248227254",
+      "authors": "Mohammadmehdi Naghiaei, Hossein A. Rahmani, Yashar Deldjoo",
+      "year": 2022,
+      "venue": "Annual International ACM SIGIR Conference on Research and Development in Information Retrieval",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Uses optimization-based reranking to jointly improve consumer relevance fairness and producer exposure fairness, with metrics and experiments on popularity/long-tail bias across datasets."
+    },
+    {
+      "rank": 5,
+      "title": "User-oriented Fairness in Recommendation",
+      "url": "https://api.semanticscholar.org/CorpusId:233324503",
+      "authors": "Yunqi Li, H. Chen, Zuo-Hui Fu, +1 authors, Yong-Feng Zhang",
+      "year": 2021,
+      "venue": "The Web Conference",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Uses user-activity groups to study recommendation-quality disparities and proposes a fairness-constrained re-ranking method, with experiments showing improved group fairness and overall performance."
+    },
+    {
+      "rank": 6,
+      "title": "Towards Long-term Fairness in Recommendation",
+      "url": "https://api.semanticscholar.org/CorpusId:231573387",
+      "authors": "Ying-Qiang Ge, Shuchang Liu, Ruo-Yuan Gao, +7 authors, Yongfeng Zhang",
+      "year": 2021,
+      "venue": "Web Search and Data Mining",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Uses dynamic fairness learning to balance exposure across popularity-based item groups, with a fairness-constrained reinforcement learning approach and empirical evaluation on long-term fairness."
+    },
+    {
+      "rank": 7,
+      "title": "A Survey on Fairness-aware Recommender Systems",
+      "url": "https://api.semanticscholar.org/CorpusId:259000153",
+      "authors": "Di Jin, Luzhi Wang, He Zhang, +3 authors, Shi-Rui Pan",
+      "year": 2023,
+      "venue": "Information Fusion",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Surveys fairness-aware recommender systems beyond demographics, covering provider-side, popularity, exposure, and ranking fairness, plus methods, metrics, and evaluations across recommendation stages."
+    },
+    {
+      "rank": 8,
+      "title": "Fairness in rankings and recommendations: an overview",
+      "url": "https://api.semanticscholar.org/CorpusId:233219774",
+      "authors": "Evaggelia Pitoura, Kostas Stefanidis, Georgia Koutrika",
+      "year": 2021,
+      "venue": "The VLDB journal",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Surveys fairness definitions and methods for rankings/recommendations, emphasizing item-side, provider-side, and consumer-side fairness rather than demographic parity alone."
+    },
+    {
+      "rank": 9,
+      "title": "Understanding Biases in ChatGPT-based Recommender Systems: Provider Fairness, Temporal Stability, and Recency",
+      "url": "https://api.semanticscholar.org/CorpusId:267061186",
+      "authors": "Yashar Deldjoo",
+      "year": 2024,
+      "venue": "Trans. Recomm. Syst.",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Uses prompt engineering to study provider/item-side fairness in ChatGPT-based recommender systems, with evaluations of catalog coverage, temporal stability, and recency rather than user demographics."
+    },
+    {
+      "rank": 10,
+      "title": "Bias and Debias in Recommender System: A Survey and Future Directions",
+      "url": "https://api.semanticscholar.org/CorpusId:222177417",
+      "authors": "Jiawei Chen, Hande Dong, Xiang Wang, +2 authors, Xiang-Nan He",
+      "year": 2020,
+      "venue": "ACM Trans. Inf. Syst.",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Surveys recommender-system bias and debiasing, emphasizing popularity, exposure, and provider-side fairness, and organizes existing mitigation methods and fairness formulations."
+    },
+    {
+      "rank": 11,
+      "title": "TFROM: A Two-sided Fairness-Aware Recommendation Model for Both Customers and Providers",
+      "url": "https://api.semanticscholar.org/CorpusId:233296725",
+      "authors": "Yao Wu, Jian Cao, Guan-Dong Xu, Yu-Dong Tan",
+      "year": 2021,
+      "venue": "Annual International ACM SIGIR Conference on Research and Development in Information Retrieval",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Uses post-processing re-ranking to balance customer recommendation quality with provider exposure fairness, including offline and online variants evaluated on real datasets."
+    },
+    {
+      "rank": 12,
+      "title": "Fairness-Aware Explainable Recommendation over Knowledge Graphs",
+      "url": "https://api.semanticscholar.org/CorpusId:219260017",
+      "authors": "Zuo-Hui Fu, Yikun Xian, Ruo-Yuan Gao, +7 authors, Gerard de Melo",
+      "year": 2020,
+      "venue": "Annual International ACM SIGIR Conference on Research and Development in Information Retrieval",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Uses heuristic re-ranking to reduce recommendation unfairness for inactive versus active users in explainable knowledge-graph recommenders, evaluating both recommendation quality and fairness."
+    },
+    {
+      "rank": 13,
+      "title": "The Connection Between Popularity Bias, Calibration, and Fairness in Recommendation",
+      "url": "https://api.semanticscholar.org/CorpusId:221246043",
+      "authors": "Himan Abdollahpouri, Masoud Mansoury, R. Burke, B. Mobasher",
+      "year": 2020,
+      "venue": "ACM Conference on Recommender Systems",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Uses miscalibration to study fairness across users, linking popularity bias to unequal recommendation quality and evaluating the effect on different user groups."
+    },
+    {
+      "rank": 14,
+      "title": "Toward Pareto Efficient Fairness-Utility Trade-off in Recommendation through Reinforcement Learning",
+      "url": "https://api.semanticscholar.org/CorpusId:245650819",
+      "authors": "Ying-Qiang Ge, Xiaoting Zhao, Lu Yu, +3 authors, Yong-Feng Zhang",
+      "year": 2022,
+      "venue": "Web Search and Data Mining",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Uses multi-objective reinforcement learning to optimize the fairness-utility trade-off for item popularity fairness in recommendation, a non-demographic fairness concern."
+    },
+    {
+      "rank": 15,
+      "title": "A Comprehensive Survey on Trustworthy Recommender Systems",
+      "url": "https://api.semanticscholar.org/CorpusId:252407646",
+      "authors": "Wenqi Fan, Xiangyu Zhao, Xiao Chen, +7 authors, Qing Li",
+      "year": 2022,
+      "venue": "arXiv.org",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Surveys recommender-system fairness beyond demographics, including provider/item fairness and popularity bias, and reviews bias-mitigation methods and fairness metrics."
+    },
+    {
+      "rank": 16,
+      "title": "Explainable Fairness in Recommendation",
+      "url": "https://api.semanticscholar.org/CorpusId:248376909",
+      "authors": "Ying-Qiang Ge, Juntao Tan, Yangchun Zhu, +6 authors, Yongfeng Zhang",
+      "year": 2022,
+      "venue": "Annual International ACM SIGIR Conference on Research and Development in Information Retrieval",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Uses counterfactual explanations to diagnose and improve exposure unfairness from item popularity bias, with a framework aimed at fairer recommendation without major performance loss."
+    },
+    {
+      "rank": 17,
+      "title": "Experiments on Generalizability of User-Oriented Fairness in Recommender Systems",
+      "url": "https://api.semanticscholar.org/CorpusId:248834298",
+      "authors": "Hossein A. Rahmani, Mohammadmehdi Naghiaei, Mahdi Dehghan, Mohammad Aliannejadi",
+      "year": 2022,
+      "venue": "Annual International ACM SIGIR Conference on Research and Development in Information Retrieval",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Uses user-activity-based fairness re-ranking and evaluates trade-offs with NDCG, novelty, item exposure, and popularity bias across domains and base models."
+    },
+    {
+      "rank": 18,
+      "title": "A Graph-Based Approach for Mitigating Multi-Sided Exposure Bias in Recommender Systems",
+      "url": "https://api.semanticscholar.org/CorpusId:235765325",
+      "authors": "Masoud Mansoury, Himan Abdollahpouri, Mykola Pechenizkiy, +1 authors, Robin D. Burke",
+      "year": 2021,
+      "venue": "ACM Trans. Inf. Syst.",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Uses a graph-based reranking method to improve supplier/item exposure fairness, mitigate popularity bias, and evaluate fairness metrics without demographic factors."
+    },
+    {
+      "rank": 19,
+      "title": "ProFairRec: Provider Fairness-aware News Recommendation",
+      "url": "https://api.semanticscholar.org/CorpusId:248085349",
+      "authors": "Tao Qi, Fang-Zhao Wu, Chuhan Wu, +4 authors, Xing Xie",
+      "year": 2022,
+      "venue": "Annual International ACM SIGIR Conference on Research and Development in Information Retrieval",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Uses adversarial learning and provider-fair representations to improve news recommendation fairness for providers, with experiments showing better provider fairness and minor accuracy loss."
+    },
+    {
+      "rank": 20,
+      "title": "Intersectional Two-sided Fairness in Recommendation",
+      "url": "https://api.semanticscholar.org/CorpusId:267412266",
+      "authors": "Yifan Wang, Peijie Sun, Wei-Zhi Ma, +3 authors, Shao-Ping Ma",
+      "year": 2024,
+      "venue": "The Web Conference",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Uses intersectional user-item groups to detect and mitigate two-sided recommendation unfairness, proposing ITFR with loss balancing and score normalization and evaluating it on public datasets."
+    }
+  ],
+  "notes": "Same thread as asta_fast. Follow-up sent verbatim. The UI said 'Running a deep search'; Deep search was not selected. Page lists 106 papers. A check at 120s was still searching; the 106-paper list was present at 215s, so latency_s is that first observation, and the true stop is inside (120, 215]. No second 'Researched for' line, so system_reported_s is null. HTML contains both turns; the record is the last turn. Scripts, styles, and svg removed."
+}

@@ -1,0 +1,212 @@
+{
+ "system": "scholar_labs",
+ "results": [
+  {
+   "rank": 1,
+   "title": "Bloom: A 176b-parameter open-access multilingual language model",
+   "url": "https://www.research.ed.ac.uk/en/publications/bloom-a-176b-parameter-open-access-multilingual-language-model/",
+   "authors": "T Le Scao , A Fan , C Akiki, E Pavlick , S Ilić, D Hesslow…",
+   "year": 2022,
+   "venue": null,
+   "system_explanation": "Presents BLOOM, an open-access language model with 176 billion parameters, making it over the 100 billion parameter threshold requested. Open Access: Details the model's public availability by stating that BLOOM and its code are released under a Responsible AI License, fulfilling the open-weight or open-access requirement. Pretraining Data Composition: Documents the pretraining data composition, noting that BLOOM was trained on the ROOTS corpus, which includes hundreds of sources in 46 natural and 13 programming languages.",
+   "snippet": null
+  },
+  {
+   "rank": 2,
+   "title": "The bigscience roots corpus: A 1.6 tb composite multilingual dataset",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/ce9e92e3de2372a4b93353eb7f3dc0bd-Abstract-Datasets_and_Benchmarks.html",
+   "authors": "H Laurençon , L Saulnier , T Wang …",
+   "year": 2022,
+   "venue": "Advances in …",
+   "system_explanation": "Details the creation and curation of the Responsible Open-science Open-collaboration Text Sources (ROOTS) corpus, a 1.6 TB dataset across 59 languages, which was used to train the BLOOM language model. Describes BLOOM Model: Informs that the BLOOM language model, which was trained on the documented ROOTS corpus, contains 176 billion parameters and is an open-science, open-access multilingual model. Releases Corpus Subset: Explains that a large initial subset of the corpus and analyses of it are being released, empowering large-scale modeling projects with both the data and processing tools.",
+   "snippet": null
+  },
+  {
+   "rank": 3,
+   "title": "Glm-130b: An open bilingual pre-trained model",
+   "url": "https://arxiv.org/abs/2210.02414",
+   "authors": "A Zeng , X Liu , Z Du , Z Wang , H Lai , M Ding …",
+   "year": 2022,
+   "venue": "arXiv preprint arXiv …",
+   "system_explanation": "Introduces GLM-130B, a 130 billion parameter bilingual (English and Chinese) pre-trained language model that is open-source. Pre-training Transparency: Provides details on the pre-training process, including design choices, training strategies, and engineering efforts, and makes the code and training logs publicly accessible. Corpora Composition Details: Mentions that the training corpora composition and details for Multi-task Instruction Prompting are provided in the paper and repository.",
+   "snippet": null
+  },
+  {
+   "rank": 4,
+   "title": "Opt: Open pre-trained transformer language models",
+   "url": "https://arxiv.org/abs/2205.01068",
+   "authors": "S Zhang , S Roller , N Goyal , M Artetxe , M Chen …",
+   "year": 2022,
+   "venue": "arXiv preprint arXiv …",
+   "system_explanation": "Introduces Open Pre-trained Transformers (OPT), a suite of decoder-only pre-trained transformers, including a 175 billion parameter model (OPT-175B). Full Model Sharing: Aims to fully and responsibly share the models, ranging from 125 million to 175 billion parameters, to enable reproducible and responsible research at scale. Pretraining Data Details: Describes applying the latest best practices in data collection and training efficiency and notes that the validation set is sampled proportionally to each dataset's size in the pretraining corpus, implying documentation of data composition.",
+   "snippet": null
+  },
+  {
+   "rank": 5,
+   "title": "xTrimoPGLM: unified 100-billion-parameter pretrained transformer for deciphering the language of proteins",
+   "url": "https://www.nature.com/articles/s41592-025-02636-z",
+   "authors": "B Chen , X Cheng , P Li , Y Geng , J Gong, S Li , Z Bei …",
+   "year": 2025,
+   "venue": "Nature …",
+   "system_explanation": "Introduces the xTrimoPGLM, a unified protein language model with 100 billion parameters, developed through an innovative pretraining framework that addresses protein understanding and generation tasks concurrently. Open-Weight Availability: States that the trained weights for the xTrimoPGLM model are publicly available on Hugging Face. Pretraining Data Composition: Details the pretraining dataset composition, noting it comprises approximately 940 million unique protein sequences, totaling roughly 200 billion residues, and that the model was trained over 1 trillion tokens.",
+   "snippet": null
+  },
+  {
+   "rank": 6,
+   "title": "What language model to train if you have one million GPU hours?",
+   "url": "https://aclanthology.org/2022.findings-emnlp.54/",
+   "authors": "T Le Scao , T Wang , D Hesslow , S Bekman …",
+   "year": 2022,
+   "venue": "Findings of the …",
+   "system_explanation": "Describes the development of BLOOM, a Big Science Large Open-science Open-access Multilingual language model, which is a 176 billion parameter model. Architecture and Training: Details the process of selecting an architecture and training setup for a multilingual 100 billion plus parameter model (BLOOM), using a fixed compute budget. Pre-training Data Impact: Performs an ablation study comparing different modeling practices and the impact of various popular pre-training corpora on zero-shot generalization.",
+   "snippet": null
+  },
+  {
+   "rank": 7,
+   "title": "Bloom: A 176b-parameter open-access multilingual language model",
+   "url": "https://arxiv.org/abs/2211.05100",
+   "authors": "BS Workshop, TL Scao , A Fan , C Akiki…",
+   "year": 2022,
+   "venue": "arXiv preprint arXiv …",
+   "system_explanation": "Presents BLOOM as a 176 billion parameter open-access language model, meeting the criteria for size and accessibility. Pretraining Data Composition: Details the training on the ROOTS corpus, a dataset consisting of hundreds of sources in 46 natural and 13 programming languages (59 in total), thereby publicly documenting the pretraining data composition. Collaboration and Release: Developed and released by a collaboration of hundreds of researchers, it is one of the largest multilingual language models released publicly.",
+   "snippet": null
+  },
+  {
+   "rank": 8,
+   "title": "The falcon series of open language models",
+   "url": "https://arxiv.org/abs/2311.16867",
+   "authors": "E Almazrouei, H Alobeidli, A Alshamsi …",
+   "year": 2023,
+   "venue": "arXiv preprint arXiv …",
+   "system_explanation": "Introduces the Falcon series, which includes the Falcon-180B model with 180 billion parameters, meeting the criterion of having over 100 billion parameters. Confirms Open-Weight Status: Releases the Falcon-7B, 40B, and 180B models under a permissive license, classifying them as open-weight language models. Documents Pretraining Data: Documents that the models are trained on a diverse high-quality corpus, predominantly assembled from web data, and releases a 600 billion token extract of the web dataset, documenting the pretraining data composition.",
+   "snippet": null
+  },
+  {
+   "rank": 9,
+   "title": "A literature survey on open source large language models",
+   "url": "https://dl.acm.org/doi/abs/10.1145/3647782.3647803",
+   "authors": "S Kukreja , T Kumar , A Purohit, A Dasgupta…",
+   "year": 2024,
+   "venue": "Proceedings of the 2024 …",
+   "system_explanation": "Mentions that the Open Pre-trained Transformer (OPT) model by Meta AI has an iteration, OPT-175B, with 175 billion parameters and was trained on unannotated text. Surveys Open-Source LLMs: Reviews open-source large language models released in a specific three-month window that have more than 70 billion training parameters, focusing on pre-training data collection, pre-processing, and model architecture. Defines LLMs: Explains that the research community introduced the term Large Language Models (LLMs) to distinguish Pre-trained Language Models (PLMs) with hundreds of billions or more parameters that are trained on massive text data.",
+   "snippet": null
+  },
+  {
+   "rank": 10,
+   "title": "Every activation boosted: Scaling general reasoner to 1 trillion open language foundation",
+   "url": "https://arxiv.org/abs/2510.22115",
+   "authors": "L Team, A Li , B Liu, B Hu , B Li, B Zeng, B Ye …",
+   "year": 2025,
+   "venue": "arXiv preprint arXiv …",
+   "system_explanation": "Introduces the Ling-1T model, which ranges up to 1 trillion total parameters and is designed as an open and efficient foundation model. Pre-training Data Curation: Details the pre-training data preparation, which includes an emphasis on building an efficient data processing infrastructure and curating corpus that broadly covers high-quality universal data, including general knowledge, code, math, and multilingual content. Reasoning-Oriented Datasets: Employs a corpus that prioritizes the Ling Math and Ling Code datasets, which are tailored for mathematical reasoning and code generation, yielding notable gains on reasoning benchmarks.",
+   "snippet": null
+  },
+  {
+   "rank": 11,
+   "title": "Tigerbot: An open multilingual multitask llm",
+   "url": "https://arxiv.org/abs/2312.08688",
+   "authors": "Y Chen , W Cai, L Wu, X Li, Z Xin, C Fu",
+   "year": 2023,
+   "venue": "arXiv preprint arXiv:2312.08688",
+   "system_explanation": "Introduces the TigerBot family of large language models, including a 180 billion parameter model, that are publicly released for free research and commercial use. Public Data Documentation: Details the pretraining data composition, which includes 25 public and proprietary datasets, such as C4, RefinedWeb, BookCorpus, and WuDao, with a Chinese-to-English ratio of roughly 5:5. Model Pretraining Origin: Reports that the 180 billion parameter model was pretrained from BLOOM, while other models in the family were continually pretrained from Llama-2 variants.",
+   "snippet": null
+  },
+  {
+   "rank": 12,
+   "title": "Fp8-lm: Training fp8 large language models",
+   "url": "https://arxiv.org/abs/2310.18313",
+   "authors": "H Peng , K Wu , Y Wei , G Zhao , Y Yang, Z Liu …",
+   "year": 2023,
+   "venue": "arXiv preprint arXiv …",
+   "system_explanation": "Applies the proposed FP8 low-precision framework to the pre-training of GPT-style models with up to 175 billion parameters. Open-Source Codebase: Presents an open-source FP8 GPT training codebase based on Megatron-LM. Publicly Documented Data: Provides details of the pre-training data composition, including the number of tokens from each source and associated sampling weights in Appendix A.3/Table 10.",
+   "snippet": null
+  },
+  {
+   "rank": 13,
+   "title": "xTrimoPGLM: unified 100B-scale pre-trained transformer for deciphering the language of protein",
+   "url": "https://www.biorxiv.org/content/10.1101/2023.07.05.547496.abstract",
+   "authors": "B Chen , X Cheng , P Li , Y Geng , J Gong, S Li , Z Bei …",
+   "year": 2023,
+   "venue": "Biorxiv",
+   "system_explanation": "Proposes the xTrimoPGLM, a unified protein language model scaled up to 100 billion parameters and trained on 1 trillion tokens. Dual Task Framework: Addresses the tasks of both protein understanding and generation concurrently through an innovative pre-training framework that integrates autoencoding and autoregressive objectives. Public Data/Weights: Details the pre-training dataset composition, which comprised approximately 940 million unique protein sequences, and notes that the trained weight for the model is publicly available.",
+   "snippet": null
+  },
+  {
+   "rank": 14,
+   "title": "Internlm: A multilingual language model with progressively enhanced capabilities",
+   "url": "https://raw.githubusercontent.com/InternLM/InternLM-techreport/main/InternLM.pdf",
+   "authors": "ILM Team",
+   "year": 2023,
+   "venue": null,
+   "system_explanation": "Introduces InternLM, a 104 billion parameter multilingual foundational language model pre-trained on a large corpus of 1.6 trillion tokens. Progressive Pretraining Scheme: Explains that the model was pre-trained using a multi-phase progressive scheme where data combinations and learning settings were adjusted across phases. Training Dataset Composition: Details the training dataset composition, which includes data from web pages, books, academic papers, and code, with the specific composition for the 1.6T token subset listed in Table 1 of the full manuscript.",
+   "snippet": null
+  },
+  {
+   "rank": 15,
+   "title": "Cpm-2: Large-scale cost-effective pre-trained language models",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2666651021000310",
+   "authors": "Z Zhang , Y Gu , X Han , S Chen , C Xiao , Z Sun , Y Yao …",
+   "year": 2021,
+   "venue": "AI Open",
+   "system_explanation": "Describes pre-training two models: an encoder-decoder bilingual model with 11 billion parameters (CPM-2) and its Mixture-of-Experts (MoE) version with 198 billion parameters, with source code and model parameters available on GitHub. Accelerated Pre-training Process: Details the pre-training process using knowledge inheritance across three stages: Chinese pre-training, bilingual pre-training, and MoE pre-training, to accelerate the overall process. Documented Data Composition: Mentions that the initial pre-training stage used only Chinese texts, and the subsequent bilingual stage carefully designed a 1:2 ratio of English to Chinese data to maintain language knowledge and capture new English knowledge.",
+   "snippet": null
+  },
+  {
+   "rank": 16,
+   "title": "Using deepspeed and megatron to train megatron-turing nlg 530b, a large-scale generative language model",
+   "url": "https://arxiv.org/abs/2201.11990",
+   "authors": "S Smith , M Patwary , B Norick , P LeGresley …",
+   "year": 2022,
+   "venue": "arXiv preprint arXiv …",
+   "system_explanation": "Introduces Megatron-Turing NLG 530B (MT-NLG), a transformer-based language model containing 530 billion parameters, which is more than the 100 billion parameter threshold specified in the question. Documents Training Data: Details the training process, including the design of the training corpus and data curation techniques, which is the publicly documented pretraining data composition sought by the question. Describes Collaboration: Presents a model developed through a joint effort between Microsoft and NVIDIA, which is often a proxy for models that are publicly accessible or whose details are disclosed, meeting the spirit of \"open-weight.\"",
+   "snippet": null
+  },
+  {
+   "rank": 17,
+   "title": "Pangu-{\\Sigma}: Towards trillion parameter language model with sparse heterogeneous computing",
+   "url": "https://arxiv.org/abs/2303.10845",
+   "authors": "X Ren , P Zhou , X Meng, X Huang, Y Wang…",
+   "year": 2023,
+   "venue": "arXiv preprint arXiv …",
+   "system_explanation": "Introduces PanGu-Σ, a language model with 1.085 trillion parameters, developed using sparse heterogeneous computing. Pretraining Data Size: Details the pretraining of the PanGu-Σ model, consuming 329 billion tokens in more than 40 natural and programming languages. Pretraining Data Composition: Specifies the pretraining dataset composition with large amounts of data in four major domains: Chinese, English, Bilingual (Chinese and English), and code, along with smaller portions from 26 other monolingual natural languages, 6 programming languages, and textual data from finance, health, law, and poetry.",
+   "snippet": null
+  },
+  {
+   "rank": 18,
+   "title": "Yuan 1.0: Large-scale pre-trained language model in zero-shot and few-shot learning",
+   "url": "https://arxiv.org/abs/2110.04725",
+   "authors": "S Wu, X Zhao, T Yu, R Zhang, C Shen, H Liu…",
+   "year": 2021,
+   "venue": "arXiv preprint arXiv …",
+   "system_explanation": "Proposes Yuan 1.0, a singleton language model containing 245 billion parameters, which exceeds the 100 billion parameter threshold specified in the research question. Pretraining Data Filtering: Details the construction of a 5TB high-quality Chinese corpus using a Massive Data Filtering System (MDFS) designed to clean and filter raw data for pre-training. Pretraining Data Size: Reports that the current largest high-quality Chinese corpus built for Yuan 1.0 contains 5TB of high-quality texts, making it the largest Chinese text dataset compared to several other well-known corpuses.",
+   "snippet": null
+  },
+  {
+   "rank": 19,
+   "title": "FinGPT: Large generative models for a small language",
+   "url": "https://aclanthology.org/2023.emnlp-main.164/",
+   "authors": "R Luukkonen, V Komulainen, J Luoma …",
+   "year": 2023,
+   "venue": "Proceedings of the …",
+   "system_explanation": "Introduces BLUUMI, a 176 billion parameter model created by continuing the pretraining of the multilingual BLOOM model on a mix of its original training data and Finnish. Pretraining Data Composition: Details the process of compiling an extensive dataset for Finnish, combining web crawls, news, social media, and eBooks, used to train the language models. Open-Weight Models: States that the models and tools developed are openly available, aligning with the \"open-weight\" requirement.",
+   "snippet": null
+  },
+  {
+   "rank": 20,
+   "title": "Chatglm: A family of large language models from glm-130b to glm-4 all tools",
+   "url": "https://arxiv.org/abs/2406.12793",
+   "authors": "T Glm, A Zeng , B Xu , B Wang , C Zhang , D Yin…",
+   "year": 2024,
+   "venue": "arXiv preprint arXiv …",
+   "system_explanation": "Introduces GLM-130B, a 130 billion parameter model which the researchers open-sourced along with its pre-training details in August 2022, meeting the criteria for size and open-sourcing. Pre-training Data Composition: Details the pre-training data composition by stating that GLM-4 models were pre-trained on ten trillions of tokens, mostly in Chinese and English, plus a small corpus from 24 other languages. Model Size Range: Explains that the model series includes development of models with 1.5B, 3B, 12B, 32B, 66B, and 130B parameters, which helped validate scaling laws.",
+   "snippet": null
+  }
+ ],
+ "system_messages": [
+  "Found 20 relevant results"
+ ],
+ "trace": [],
+ "warnings": [],
+ "n_found": 20,
+ "more_results_button": true
+}

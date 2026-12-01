@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Part 1 manual run record (one file per run: runs/<run_id>.json)",
+  "type": "object",
+  "required": ["run_id", "condition", "query_text", "started_at", "latency_s", "results", "raw_capture"],
+  "properties": {
+    "run_id": {"type": "string", "description": "Matches data/run_sheet.csv"},
+    "condition": {"enum": ["asta_fast", "asta_diligent", "gs_raw", "gs_kw", "scholar_labs"]},
+    "query_text": {"type": "string", "description": "Exactly what was typed"},
+    "started_at": {"type": "string", "format": "date-time", "description": "UTC time the query was submitted"},
+    "latency_s": {"type": "number", "description": "Submit -> final result list visible, hand stopwatch, same definition for every system (PROTOCOL D12). Pilot rows are exempt"},
+    "system_reported_s": {"type": ["number", "null"], "description": "Time the system itself reports (Asta 'Researched for N s', Labs session_data duration, Scholar domContentLoaded); never used as latency"},
+    "more_results_clicks": {"type": "integer", "minimum": 0, "description": "Scholar Labs only: times 'More results' was clicked (PROTOCOL D11)"},
+    "more_results_exhausted": {"type": "boolean", "description": "Scholar Labs only: true if a click did not add papers and the button stayed"},
+    "account": {"type": "string", "description": "signed-out | account alias (Scholar Labs / Asta login)"},
+    "share_url": {"type": ["string", "null"], "description": "Asta share link / Scholar Labs URL"},
+    "raw_capture": {"type": "array", "items": {"type": "string"},
+                    "description": "Paths of saved HTML pages and screenshots under runs/raw/"},
+    "system_messages": {"type": "array", "items": {"type": "string"},
+                        "description": "Verbatim text the system showed besides the list: clarification questions, warnings, 'no results', refusals"},
+    "trace": {"type": "array", "items": {"type": "string"},
+              "description": "Visible intermediate steps (Asta progress messages, Scholar Labs decomposition), verbatim"},
+    "clarification_reply": {"type": ["string", "null"], "description": "Always 'Please proceed with your best interpretation.' if the system asked"},
+    "results": {
+      "type": "array",
+      "description": "Ranked list as displayed, top 20 at most",
+      "items": {
+        "type": "object",
+        "required": ["rank", "title"],
+        "properties": {
+          "rank": {"type": "integer", "minimum": 1},
+          "title": {"type": "string"},
+          "url": {"type": ["string", "null"]},
+          "authors": {"type": ["string", "null"]},
+          "year": {"type": ["integer", "null"]},
+          "venue": {"type": ["string", "null"]},
+          "system_relevance": {"type": ["string", "null"], "description": "Asta tier label / Scholar Labs badge, verbatim"},
+          "system_explanation": {"type": ["string", "null"], "description": "Per-paper 'why relevant' text, verbatim"}
+        }
+      }
+    },
+    "notes": {"type": "string"}
+  }
+}

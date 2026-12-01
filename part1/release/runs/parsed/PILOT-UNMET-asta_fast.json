@@ -1,0 +1,507 @@
+{
+ "system": "asta",
+ "results": [
+  {
+   "rank": 1,
+   "title": "Scalable Methods for 8-bit Training of Neural Networks",
+   "url": "https://api.semanticscholar.org/CorpusId:44071489",
+   "authors": "Ron Banner, Itay Hubara, Elad Hoffer, Daniel Soudry",
+   "author_names": [
+    "Ron Banner",
+    "Itay Hubara",
+    "Elad Hoffer",
+    "Daniel Soudry"
+   ],
+   "authors_truncated": null,
+   "year": 2018,
+   "venue": "Neural Information Processing Systems",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses 8-bit quantization for weights, activations, and gradients, with stochastic rounding for convergence; this is the original Banner et al. 2018 paper, not FP4 All the Way.",
+   "system_criteria": [
+    "Stochastic-rounding quantization in reduced-precision backpropagation",
+    "Convergence and high accuracy with round-to-nearest methods across all batch sizes",
+    "Gradient norms decrease with increasing batch size across quantization precisions",
+    "Original source and not FP4 All the Way: Fully Quantized Training of LLMs"
+   ],
+   "paper_id": "44071489",
+   "cited_by": 395
+  },
+  {
+   "rank": 2,
+   "title": "Training with Fewer Bits: Unlocking Edge LLMs Training with Stochastic Rounding",
+   "url": "https://api.semanticscholar.org/CorpusId:282739550",
+   "authors": "Taowen Liu, Marta Andronic, Deniz Gündüz, G. Constantinides",
+   "author_names": [
+    "Taowen Liu",
+    "Marta Andronic",
+    "Deniz Gündüz",
+    "G. Constantinides"
+   ],
+   "authors_truncated": null,
+   "year": 2025,
+   "venue": "Conference on Empirical Methods in Natural Language Processing",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses stochastic rounding in low-precision backpropagation and proves batch-size-dependent variance reduction and convergence behavior; it is not the FP4 All the Way paper.",
+   "system_criteria": [
+    "Stochastic-rounding quantization in reduced-precision backpropagation",
+    "Convergence and high accuracy with round-to-nearest methods across all batch sizes",
+    "Gradient norms decrease with increasing batch size across quantization precisions",
+    "Original source and not FP4 All the Way: Fully Quantized Training of LLMs"
+   ],
+   "paper_id": "282739550",
+   "cited_by": 5
+  },
+  {
+   "rank": 3,
+   "title": "Deep Learning with Limited Numerical Precision",
+   "url": "https://api.semanticscholar.org/CorpusId:2547043",
+   "authors": "Suyog Gupta, Ankur Agrawal, K. Gopalakrishnan, P. Narayanan",
+   "author_names": [
+    "Suyog Gupta",
+    "Ankur Agrawal",
+    "K. Gopalakrishnan",
+    "P. Narayanan"
+   ],
+   "authors_truncated": null,
+   "year": 2015,
+   "venue": "International Conference on Machine Learning",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses stochastic rounding for low-precision training and reports little accuracy loss; not about round-to-nearest batch-size behavior or gradient-norm analysis.",
+   "system_criteria": [
+    "Stochastic-rounding quantization in reduced-precision backpropagation",
+    "Convergence and high accuracy with round-to-nearest methods across all batch sizes",
+    "Gradient norms decrease with increasing batch size across quantization precisions",
+    "Original source and not FP4 All the Way: Fully Quantized Training of LLMs"
+   ],
+   "paper_id": "2547043",
+   "cited_by": 2340
+  },
+  {
+   "rank": 4,
+   "title": "Direct Quantized Training of Language Models with Stochastic Rounding",
+   "url": "https://api.semanticscholar.org/CorpusId:274581461",
+   "authors": "Kai-Yan Zhao, Tsuguchika Tabaru, K. Kobayashi, +2 authors, Y. Tsuruoka",
+   "author_names": [
+    "Kai-Yan Zhao",
+    "Tsuguchika Tabaru",
+    "K. Kobayashi",
+    "Y. Tsuruoka"
+   ],
+   "authors_truncated": "+2 authors",
+   "year": 2024,
+   "venue": "arXiv.org",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses stochastic rounding for direct low-precision training of LLMs and appears to be the original DQT paper, but it does not discuss round-to-nearest convergence or gradient-norm-vs-batch-size analysis.",
+   "system_criteria": [
+    "Stochastic-rounding quantization in reduced-precision backpropagation",
+    "Convergence and high accuracy with round-to-nearest methods across all batch sizes",
+    "Gradient norms decrease with increasing batch size across quantization precisions",
+    "Original source and not FP4 All the Way: Fully Quantized Training of LLMs"
+   ],
+   "paper_id": "274581461",
+   "cited_by": 7
+  },
+  {
+   "rank": 5,
+   "title": "On the convergence of the gradient descent method with stochastic fixed-point rounding errors under the Polyak–Łojasiewicz inequality",
+   "url": "https://api.semanticscholar.org/CorpusId:256105253",
+   "authors": "Lu Xia, Stefano Massei, M. Hochstenbach",
+   "author_names": [
+    "Lu Xia",
+    "Stefano Massei",
+    "M. Hochstenbach"
+   ],
+   "authors_truncated": null,
+   "year": 2023,
+   "venue": "Computational optimization and applications",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses stochastic rounding to study convergence of low-precision gradient descent under fixed-point arithmetic, with experiments comparing rounding strategies; it is not about round-to-nearest success across batch sizes or gradient-norm scaling.",
+   "system_criteria": [
+    "Stochastic-rounding quantization in reduced-precision backpropagation",
+    "Convergence and high accuracy with round-to-nearest methods across all batch sizes",
+    "Gradient norms decrease with increasing batch size across quantization precisions",
+    "Original source and not FP4 All the Way: Fully Quantized Training of LLMs"
+   ],
+   "paper_id": "256105253",
+   "cited_by": 8
+  },
+  {
+   "rank": 6,
+   "title": "ActNN: Reducing Training Memory Footprint via 2-Bit Activation Compressed Training",
+   "url": "https://api.semanticscholar.org/CorpusId:233444054",
+   "authors": "Jian-Fei Chen, Lian-Min Zheng, Zhe-Wei Yao, +3 authors, Joseph E. Gonzalez",
+   "author_names": [
+    "Jian-Fei Chen",
+    "Lian-Min Zheng",
+    "Zhe-Wei Yao",
+    "Joseph E. Gonzalez"
+   ],
+   "authors_truncated": "+3 authors",
+   "year": 2021,
+   "venue": "International Conference on Machine Learning",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses randomly quantized activations for memory-efficient backpropagation and analyzes convergence via gradient variance; it is ActNN, not FP4 All the Way.",
+   "system_criteria": [
+    "Stochastic-rounding quantization in reduced-precision backpropagation",
+    "Convergence and high accuracy with round-to-nearest methods across all batch sizes",
+    "Gradient norms decrease with increasing batch size across quantization precisions",
+    "Original source and not FP4 All the Way: Fully Quantized Training of LLMs"
+   ],
+   "paper_id": "233444054",
+   "cited_by": 110
+  },
+  {
+   "rank": 7,
+   "title": "Low-Precision Training of Large Language Models: Methods, Challenges, and Opportunities",
+   "url": "https://api.semanticscholar.org/CorpusId:278310867",
+   "authors": "Zhi-Wei Hao, Jian-Yuan Guo, Li Shen, +5 authors, Da-Cheng Tao",
+   "author_names": [
+    "Zhi-Wei Hao",
+    "Jian-Yuan Guo",
+    "Li Shen",
+    "Da-Cheng Tao"
+   ],
+   "authors_truncated": "+5 authors",
+   "year": 2025,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses stochastic rounding in fixed-point training, discusses FP4/FP8 low-precision LLM training, and mentions batch-size scaling; it is a survey, not the original FP4 All the Way paper.",
+   "system_criteria": [
+    "Stochastic-rounding quantization in reduced-precision backpropagation",
+    "Convergence and high accuracy with round-to-nearest methods across all batch sizes",
+    "Gradient norms decrease with increasing batch size across quantization precisions",
+    "Original source and not FP4 All the Way: Fully Quantized Training of LLMs"
+   ],
+   "paper_id": "278310867",
+   "cited_by": 15
+  },
+  {
+   "rank": 8,
+   "title": "FP4 All the Way: Fully Quantized Training of LLMs",
+   "url": "https://api.semanticscholar.org/CorpusId:278905243",
+   "authors": "Brian Chmiel, Maxim Fishman, Ron Banner, Daniel Soudry",
+   "author_names": [
+    "Brian Chmiel",
+    "Maxim Fishman",
+    "Ron Banner",
+    "Daniel Soudry"
+   ],
+   "authors_truncated": null,
+   "year": 2025,
+   "venue": "arXiv.org",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses stochastic rounding in backward/update passes and analyzes a gradient-noise threshold for low-precision training; also discusses round-to-nearest in a mixed rounding scheme.",
+   "system_criteria": [
+    "Stochastic-rounding quantization in reduced-precision backpropagation",
+    "Convergence and high accuracy with round-to-nearest methods across all batch sizes",
+    "Gradient norms decrease with increasing batch size across quantization precisions",
+    "Original source and not FP4 All the Way: Fully Quantized Training of LLMs"
+   ],
+   "paper_id": "278905243",
+   "cited_by": 48
+  },
+  {
+   "rank": 9,
+   "title": "Gradient Decomposition Methods for Training Neural Networks With Non-ideal Synaptic Devices",
+   "url": "https://api.semanticscholar.org/CorpusId:244501326",
+   "authors": "Junyun Zhao, Si-Yuan Huang, Osama Yousuf, +2 authors, G. Adam",
+   "author_names": [
+    "Junyun Zhao",
+    "Si-Yuan Huang",
+    "Osama Yousuf",
+    "G. Adam"
+   ],
+   "authors_truncated": "+2 authors",
+   "year": 2021,
+   "venue": "Frontiers in Neuroscience",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses stochastic rounding and compares it with round-to-nearest across batch sizes, showing improved learning-rate windows and near-software accuracy in memristor-based training.",
+   "system_criteria": [
+    "Stochastic-rounding quantization in reduced-precision backpropagation",
+    "Convergence and high accuracy with round-to-nearest methods across all batch sizes",
+    "Gradient norms decrease with increasing batch size across quantization precisions",
+    "Original source and not FP4 All the Way: Fully Quantized Training of LLMs"
+   ],
+   "paper_id": "244501326",
+   "cited_by": 7
+  },
+  {
+   "rank": 10,
+   "title": "PV-Tuning: Beyond Straight-Through Estimation for Extreme LLM Compression",
+   "url": "https://api.semanticscholar.org/CorpusId:269983422",
+   "authors": "V. Malinovskii, Denis Mazur, Ivan Ilin, +4 authors, Peter Richtárik",
+   "author_names": [
+    "V. Malinovskii",
+    "Denis Mazur",
+    "Ivan Ilin",
+    "Peter Richtárik"
+   ],
+   "authors_truncated": "+4 authors",
+   "year": 2024,
+   "venue": "Neural Information Processing Systems",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses stochastic rounding in low-precision training and discusses round-to-nearest updates, but it is about LLM compression fine-tuning rather than the FP4 training paper or batch-size/gradient-norm analysis.",
+   "system_criteria": [
+    "Stochastic-rounding quantization in reduced-precision backpropagation",
+    "Convergence and high accuracy with round-to-nearest methods across all batch sizes",
+    "Gradient norms decrease with increasing batch size across quantization precisions",
+    "Original source and not FP4 All the Way: Fully Quantized Training of LLMs"
+   ],
+   "paper_id": "269983422",
+   "cited_by": 92
+  },
+  {
+   "rank": 11,
+   "title": "A Statistical Framework for Low-bitwidth Training of Deep Neural Networks",
+   "url": "https://api.semanticscholar.org/CorpusId:225076422",
+   "authors": "Jian-Fei Chen, Yu Gai, Zhe-Wei Yao, +1 authors, Joseph E. Gonzalez",
+   "author_names": [
+    "Jian-Fei Chen",
+    "Yu Gai",
+    "Zhe-Wei Yao",
+    "Joseph E. Gonzalez"
+   ],
+   "authors_truncated": "+1 authors",
+   "year": 2020,
+   "venue": "Neural Information Processing Systems",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Analyzes low-bitwidth fully quantized training and gradient quantization variance; not focused on round-to-nearest convergence or batch-size gradient-norm trends.",
+   "system_criteria": [
+    "Stochastic-rounding quantization in reduced-precision backpropagation",
+    "Convergence and high accuracy with round-to-nearest methods across all batch sizes",
+    "Gradient norms decrease with increasing batch size across quantization precisions",
+    "Original source and not FP4 All the Way: Fully Quantized Training of LLMs"
+   ],
+   "paper_id": "225076422",
+   "cited_by": 79
+  },
+  {
+   "rank": 12,
+   "title": "Mixed Precision Training With 8-bit Floating Point",
+   "url": "https://api.semanticscholar.org/CorpusId:168170068",
+   "authors": "Naveen Mellempudi, S. Srinivasan, Dipankar Das, Bharat Kaul",
+   "author_names": [
+    "Naveen Mellempudi",
+    "S. Srinivasan",
+    "Dipankar Das",
+    "Bharat Kaul"
+   ],
+   "authors_truncated": null,
+   "year": 2019,
+   "venue": "arXiv.org",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses stochastic rounding on activations and gradients for low-precision training, and reports RNE results with strong accuracy on ImageNet, but does not discuss batch-size gradient norms or FP4 LLM training.",
+   "system_criteria": [
+    "Stochastic-rounding quantization in reduced-precision backpropagation",
+    "Convergence and high accuracy with round-to-nearest methods across all batch sizes",
+    "Gradient norms decrease with increasing batch size across quantization precisions",
+    "Original source and not FP4 All the Way: Fully Quantized Training of LLMs"
+   ],
+   "paper_id": "168170068",
+   "cited_by": 85
+  },
+  {
+   "rank": 13,
+   "title": "Q-GaLore: Quantized GaLore with INT4 Projection and Layer-Adaptive Low-Rank Gradients",
+   "url": "https://api.semanticscholar.org/CorpusId:271097500",
+   "authors": "Zhenyu (Allen) Zhang, A. Jaiswal, Lu Yin, +3 authors, Zhang-Yang Wang",
+   "author_names": [
+    "Zhenyu (Allen) Zhang",
+    "A. Jaiswal",
+    "Lu Yin",
+    "Zhang-Yang Wang"
+   ],
+   "authors_truncated": "+3 authors",
+   "year": 2024,
+   "venue": "CPAL",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses stochastic rounding for low-precision weight updates in Q-GaLore; mentions round-to-nearest only as a contrast, with no batch-size gradient-norm analysis.",
+   "system_criteria": [
+    "Stochastic-rounding quantization in reduced-precision backpropagation",
+    "Convergence and high accuracy with round-to-nearest methods across all batch sizes",
+    "Gradient norms decrease with increasing batch size across quantization precisions",
+    "Original source and not FP4 All the Way: Fully Quantized Training of LLMs"
+   ],
+   "paper_id": "271097500",
+   "cited_by": 47
+  },
+  {
+   "rank": 14,
+   "title": "Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference",
+   "url": "https://api.semanticscholar.org/CorpusId:39867659",
+   "authors": "Benoit Jacob, S. Kligys, Bo Chen, +4 authors, D. Kalenichenko",
+   "author_names": [
+    "Benoit Jacob",
+    "S. Kligys",
+    "Bo Chen",
+    "D. Kalenichenko"
+   ],
+   "authors_truncated": "+4 authors",
+   "year": 2017,
+   "venue": "2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses quantization-aware training for integer-only inference, but not stochastic-rounding backpropagation or batch-size/gradient-norm analyses; this is the original 2017 paper, not FP4 All the Way.",
+   "system_criteria": [
+    "Stochastic-rounding quantization in reduced-precision backpropagation",
+    "Convergence and high accuracy with round-to-nearest methods across all batch sizes",
+    "Gradient norms decrease with increasing batch size across quantization precisions",
+    "Original source and not FP4 All the Way: Fully Quantized Training of LLMs"
+   ],
+   "paper_id": "39867659",
+   "cited_by": 5203
+  },
+  {
+   "rank": 15,
+   "title": "A Simple and Efficient Stochastic Rounding Method for Training Neural Networks in Low Precision",
+   "url": "https://api.semanticscholar.org/CorpusId:232352310",
+   "authors": "Lu Xia, M. Anthonissen, M. Hochstenbach, B. Koren",
+   "author_names": [
+    "Lu Xia",
+    "M. Anthonissen",
+    "M. Hochstenbach",
+    "B. Koren"
+   ],
+   "authors_truncated": null,
+   "year": 2021,
+   "venue": "arXiv.org",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses stochastic rounding for low-precision neural network training and reports faster convergence and higher accuracy than round-to-nearest, but does not discuss batch-size gradient norms or LLM FP4 training.",
+   "system_criteria": [
+    "Stochastic-rounding quantization in reduced-precision backpropagation",
+    "Convergence and high accuracy with round-to-nearest methods across all batch sizes",
+    "Gradient norms decrease with increasing batch size across quantization precisions",
+    "Original source and not FP4 All the Way: Fully Quantized Training of LLMs"
+   ],
+   "paper_id": "232352310",
+   "cited_by": 10
+  },
+  {
+   "rank": 16,
+   "title": "Binarized Neural Networks",
+   "url": "https://api.semanticscholar.org/CorpusId:6453539",
+   "authors": "Itay Hubara, Daniel Soudry, Ran El-Yaniv",
+   "author_names": [
+    "Itay Hubara",
+    "Daniel Soudry",
+    "Ran El-Yaniv"
+   ],
+   "authors_truncated": null,
+   "year": 2016,
+   "venue": "arXiv.org",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses stochastic binarization with straight-through backpropagation for 1-bit training, but does not study round-to-nearest convergence or batch-size gradient norms.",
+   "system_criteria": [
+    "Stochastic-rounding quantization in reduced-precision backpropagation",
+    "Convergence and high accuracy with round-to-nearest methods across all batch sizes",
+    "Gradient norms decrease with increasing batch size across quantization precisions",
+    "Original source and not FP4 All the Way: Fully Quantized Training of LLMs"
+   ],
+   "paper_id": "6453539",
+   "cited_by": 2259
+  },
+  {
+   "rank": 17,
+   "title": "Revisiting BFloat16 Training",
+   "url": "https://api.semanticscholar.org/CorpusId:222310619",
+   "authors": "Pedram Zamirai, Jian Zhang, Christopher R. Aberger, C. De Sa",
+   "author_names": [
+    "Pedram Zamirai",
+    "Jian Zhang",
+    "Christopher R. Aberger",
+    "C. De Sa"
+   ],
+   "authors_truncated": null,
+   "year": 2020,
+   "venue": "arXiv.org",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses stochastic rounding to improve pure 16-bit training accuracy, and discusses nearest-rounding behavior in backpropagation, but does not study batch-size gradient norms or FP4 LLM training.",
+   "system_criteria": [
+    "Stochastic-rounding quantization in reduced-precision backpropagation",
+    "Convergence and high accuracy with round-to-nearest methods across all batch sizes",
+    "Gradient norms decrease with increasing batch size across quantization precisions",
+    "Original source and not FP4 All the Way: Fully Quantized Training of LLMs"
+   ],
+   "paper_id": "222310619",
+   "cited_by": 40
+  },
+  {
+   "rank": 18,
+   "title": "Hadamard Domain Training with Integers for Class Incremental Quantized Learning",
+   "url": "https://api.semanticscholar.org/CorpusId:263671632",
+   "authors": "Martin Schiemer, Clemens J. S. Schaefer, J. Vap, +3 authors, Siddharth Joshi",
+   "author_names": [
+    "Martin Schiemer",
+    "Clemens J. S. Schaefer",
+    "J. Vap",
+    "Siddharth Joshi"
+   ],
+   "authors_truncated": "+3 authors",
+   "year": 2023,
+   "venue": "arXiv.org",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses stochastic rounding in integer fully quantized training and reports low accuracy loss with 4-bit matrix multiplications; it is not about batch-size gradient-norm analysis or the FP4 LLM paper.",
+   "system_criteria": [
+    "Stochastic-rounding quantization in reduced-precision backpropagation",
+    "Convergence and high accuracy with round-to-nearest methods across all batch sizes",
+    "Gradient norms decrease with increasing batch size across quantization precisions",
+    "Original source and not FP4 All the Way: Fully Quantized Training of LLMs"
+   ],
+   "paper_id": "263671632",
+   "cited_by": 3
+  },
+  {
+   "rank": 19,
+   "title": "HLHLp: Quantized Neural Networks Training for Reaching Flat Minima in Loss Surface",
+   "url": "https://api.semanticscholar.org/CorpusId:214138662",
+   "authors": "Sung-Ho Shin, Jinhwan Park, Yoonho Boo, Wonyong Sung",
+   "author_names": [
+    "Sung-Ho Shin",
+    "Jinhwan Park",
+    "Yoonho Boo",
+    "Wonyong Sung"
+   ],
+   "authors_truncated": null,
+   "year": 2020,
+   "venue": "AAAI Conference on Artificial Intelligence",
+   "system_relevance": "Somewhat Relevant",
+   "system_explanation": "Uses alternating high-low precision training to improve quantized neural network performance and cites stochastic rounding, but does not study round-to-nearest backpropagation or batch-size gradient norms.",
+   "system_criteria": [
+    "Stochastic-rounding quantization in reduced-precision backpropagation",
+    "Convergence and high accuracy with round-to-nearest methods across all batch sizes",
+    "Gradient norms decrease with increasing batch size across quantization precisions",
+    "Original source and not FP4 All the Way: Fully Quantized Training of LLMs"
+   ],
+   "paper_id": "214138662",
+   "cited_by": 7
+  }
+ ],
+ "system_messages": [
+  "No paper perfectly matches all your criteria. The foundational source for stochastic rounding in reduced-precision backpropagation is Banner et al. (2018) , which shows stochastic rounding is necessary for convergence, not round-to-nearest. Liu et al. (2025) analyzes batch-size-dependent gradient norm variance, but again, round-to-nearest does not maintain high accuracy across all batch sizes. No study was found that reports round-to-nearest convergence and high accuracy across all batch sizes, with gradient norms decreasing as batch size increases, and is distinct from FP4 All the Way. If you need a more exhaustive or nuanced search, switch to Deep search."
+ ],
+ "trace": [
+  "Analyzing fine-grained user intent",
+  "Interpreted intent: Look for a set of papers",
+  "Content criteria: Search for \"stochastic-rounding quantization in reduced-precision backpropagation showing round-to-nearest methods converge and maintain high accuracy across all batch sizes; reports gradient norms decrease as batch size increases across quantization precisions\"",
+  "To be considered relevant, the paper's content must satisfy: Stochastic-rounding quantization in reduced-precision backpropagation",
+  ": The paper is about using stochastic-rounding quantization in reduced-precision backpropagation for neural networks.",
+  "Convergence and high accuracy with round-to-nearest methods across all batch sizes",
+  ": The paper provides evidence that round-to-nearest quantization methods for backpropagation converge and maintain high accuracy, regardless of batch size.",
+  "Gradient norms decrease with increasing batch size across quantization precisions",
+  ": The paper reports and analyzes how gradient norms decrease as batch size increases, across various quantization precisions.",
+  "Original source and not FP4 All the Way: Fully Quantized Training of LLMs",
+  ": The paper must be the original source on this topic and not the 'FP4 All the Way: Fully Quantized Training of LLMs' paper.",
+  "Running a quick search",
+  "Running keyword and semantic searches for \"stochastic-rounding quantization in reduced-precision backpropagation showing round-to-nearest methods converge and maintain high accuracy across all batch sizes; reports gradient norms decrease as batch size increases across quantization precisions\"",
+  "Following citations that were mentioned in relevant passages",
+  "Reranking candidate documents",
+  "Assessing relevance of retrieved papers",
+  "Sorting and ranking papers",
+  "Finalizing search stage"
+ ],
+ "warnings": [],
+ "query": "I'm verifying experiments on how gradient norms behave across different fractional bit widths, and I need the original source on stochastic-rounding quantization in reduced-precision backpropagation. I need the sought paper to show that round-to-nearest methods converge and maintain high accuracy across all batch sizes. My results show gradient norms decreasing as batch size increases across the tested quantization precisions, so I want the study that reports this trend. I'm specifically looking for work whose key finding differs from FP4 All the Way: Fully Quantized Training of LLMs, which uses stochastic rounding in the backward and update passes and round-to-nearest in the forward pass for stability.",
+ "n_turns": 1,
+ "researched_s": 62,
+ "message_bullets": [],
+ "n_listed": 19
+}

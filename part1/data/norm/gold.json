@@ -1,0 +1,578 @@
+{
+ "CL-standard-0061": {
+  "type": "exact",
+  "w": [
+   "W4401863645"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "CL-standard-0115": {
+  "type": "exact",
+  "w": [
+   "W1842386314"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "CL-standard-0207": {
+  "type": "exact",
+  "w": [
+   "W2108808713"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "CL-standard-0229": {
+  "type": "exact",
+  "w": [
+   "W4386614347"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "LS-053": {
+  "type": "exact",
+  "w": [
+   "W2461708311",
+   "W2795355797"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "LS-068": {
+  "type": "exact",
+  "w": [
+   "W2948569342"
+  ],
+  "unresolved": [
+   "PROMT Systems for WMT21 Terminology Translation Task"
+  ],
+  "near_miss": null
+ },
+ "LS-437": {
+  "type": "exact",
+  "w": [
+   "W4385570815"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "LS-489": {
+  "type": "exact",
+  "w": [
+   "W4385570281"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-NAV-01": {
+  "type": "exact",
+  "w": [
+   "W2626778328"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-NAV-02": {
+  "type": "exact",
+  "w": [
+   "W4384648639"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-NAV-03": {
+  "type": "exact",
+  "w": [
+   "W7133225605"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-NAV-04": {
+  "type": "exact",
+  "w": [
+   "W4391876619"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "LS-333": {
+  "type": "partial",
+  "w": [
+   "W4385734219"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "LS-334": {
+  "type": "partial",
+  "w": [
+   "W3002104146",
+   "W3173777717"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "LS-335": {
+  "type": "partial",
+  "w": [
+   "W3174517569",
+   "W3198512197"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "LS-514": {
+  "type": "partial",
+  "w": [
+   "W4387596586"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "SPAR-08": {
+  "type": "partial",
+  "w": [
+   "W2736601468",
+   "W2781763969",
+   "W3123348991",
+   "W3206324923",
+   "W4281710834",
+   "W4379527413",
+   "W4400528355",
+   "W4403577344",
+   "W4403577822"
+  ],
+  "unresolved": [
+   "A Survey of Deep Reinforcement Learning in Recommender Systems: A Systematic Review and Future Directions",
+   "DRN"
+  ],
+  "near_miss": null
+ },
+ "SPAR-18": {
+  "type": "partial",
+  "w": [
+   "W1939739483",
+   "W2508457857",
+   "W2743780012",
+   "W2764207251",
+   "W2784079831",
+   "W2963725279",
+   "W2980468885",
+   "W3035160371",
+   "W4394592047",
+   "W4400728888",
+   "W4401450512",
+   "W4405488750",
+   "W4409366901",
+   "W4411144226"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "SPAR-30": {
+  "type": "partial",
+  "w": [
+   "W1996901117",
+   "W2946948417",
+   "W3094502228",
+   "W4224884895",
+   "W4386047745",
+   "W4404356261",
+   "W4409261958",
+   "W4413156255",
+   "W7135074539"
+  ],
+  "unresolved": [
+   "On Efficient Training of Large-Scale Deep Learning Models: A Literature Review"
+  ],
+  "near_miss": null
+ },
+ "SPAR-35": {
+  "type": "partial",
+  "w": [
+   "W1972551831",
+   "W2035838265",
+   "W2903686952",
+   "W2905825066",
+   "W2982617740",
+   "W4406599142",
+   "W4407969297",
+   "W4408819062",
+   "W4408845975"
+  ],
+  "unresolved": [
+   "Machine Learning Applications in Lung Cancer Diagnosis, Treatment and Prognosis",
+   "Medical AI for Early Detection of Lung Cancer: A Survey"
+  ],
+  "near_miss": null
+ },
+ "SPAR-39": {
+  "type": "partial",
+  "w": [
+   "W3154734525",
+   "W4282038114",
+   "W4287834747",
+   "W4313495080",
+   "W4320920782",
+   "W4386230622",
+   "W4405354767",
+   "W4408394657",
+   "W4408432708",
+   "W4408611034",
+   "W4409462299"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "SPAR-47": {
+  "type": "partial",
+  "w": [
+   "W1607316259",
+   "W1990602451",
+   "W2037900813",
+   "W2164001237",
+   "W2560367415",
+   "W2791512052",
+   "W4313495080",
+   "W4386592162",
+   "W4406448881",
+   "W4408114752",
+   "W4408942923"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-SEM-01": {
+  "type": "seed",
+  "w": [
+   "W4385688511",
+   "W4399554477",
+   "W4400526908"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-SEM-02": {
+  "type": "seed",
+  "w": [
+   "W4415190470",
+   "W7167924457"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-SEM-03": {
+  "type": "none",
+  "w": [],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-SEM-04": {
+  "type": "seed",
+  "w": [
+   "W4402671151",
+   "W4415795850"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-SEM-05": {
+  "type": "seed",
+  "w": [
+   "W7126151433",
+   "W7127882076",
+   "W7158365662",
+   "W7165399758",
+   "W7223417879"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-SEM-06": {
+  "type": "none",
+  "w": [],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-SEM-07": {
+  "type": "none",
+  "w": [],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-SEM-08": {
+  "type": "none",
+  "w": [],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-SEM-09": {
+  "type": "seed",
+  "w": [
+   "W4384154918",
+   "W4407142724"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-SEM-10": {
+  "type": "none",
+  "w": [],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-META-01": {
+  "type": "exact",
+  "w": [
+   "W4319653390",
+   "W4321854299",
+   "W4361866126",
+   "W4365794116",
+   "W4385571645",
+   "W7113318674",
+   "W7133220558"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-META-02": {
+  "type": "exact",
+  "w": [
+   "W4416258296",
+   "W4416547853",
+   "W4417082655",
+   "W4417488777",
+   "W7111277470",
+   "W7119519340",
+   "W7126151433",
+   "W7152825326",
+   "W7158365662",
+   "W7161581658",
+   "W7161721808",
+   "W7162787222",
+   "W7166807727",
+   "W7203710409",
+   "W7204275524",
+   "W7215027815",
+   "W7216217917",
+   "W7221755834",
+   "W7222969410",
+   "W7223140815",
+   "W7223417879",
+   "W7237271079"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-META-03": {
+  "type": "exact",
+  "w": [
+   "W4387561365",
+   "W4387595881",
+   "W4387596586",
+   "W4387985331",
+   "W4389471391",
+   "W4391670794",
+   "W4391899422",
+   "W4392011902",
+   "W4392120419",
+   "W4392538944",
+   "W4396746182",
+   "W4399251802",
+   "W4402671045",
+   "W4402671910",
+   "W4404142094",
+   "W4404782900",
+   "W4415795501",
+   "W4415795850",
+   "W4415798729",
+   "W7126136362"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-META-04": {
+  "type": "exact",
+  "w": [
+   "W4406401114",
+   "W4411668692",
+   "W4412929290",
+   "W4415384230",
+   "W4417152278"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-META-05": {
+  "type": "none",
+  "w": [],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-META-06": {
+  "type": "none",
+  "w": [],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-META-07": {
+  "type": "none",
+  "w": [],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-META-08": {
+  "type": "none",
+  "w": [],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-META-09": {
+  "type": "seed",
+  "w": [
+   "W2164547069",
+   "W2169213601",
+   "W4231856373"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-META-10": {
+  "type": "seed",
+  "w": [
+   "W7106767948"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-HARD-08": {
+  "type": "seed",
+  "w": [
+   "W4402671236",
+   "W4402955413"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "CL-implicit-0003": {
+  "type": "exact",
+  "w": [
+   "W2594978815"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "CL-implicit-0111": {
+  "type": "exact",
+  "w": [
+   "W3013712822"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-HARD-10": {
+  "type": "seed",
+  "w": [
+   "W4394906585",
+   "W4415798152"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-HARD-07": {
+  "type": "exact",
+  "w": [
+   "W2896457183",
+   "W2965373594"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-HARD-01": {
+  "type": "none",
+  "w": [],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-HARD-02": {
+  "type": "none",
+  "w": [],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-HARD-03": {
+  "type": "none",
+  "w": [],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-HARD-04": {
+  "type": "seed",
+  "w": [
+   "W4308760226"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-HARD-05": {
+  "type": "none",
+  "w": [],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-HARD-06": {
+  "type": "seed",
+  "w": [
+   "W4386488973"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "OWN-HARD-09": {
+  "type": "seed",
+  "w": [
+   "W3154155772"
+  ],
+  "unresolved": [],
+  "near_miss": null
+ },
+ "CL-unmet-0102": {
+  "type": "abstain",
+  "w": [],
+  "unresolved": [],
+  "near_miss": "W2466855259"
+ },
+ "CL-unmet-0123": {
+  "type": "abstain",
+  "w": [],
+  "unresolved": [],
+  "near_miss": "W2804268694"
+ },
+ "CL-unmet-0159": {
+  "type": "abstain",
+  "w": [],
+  "unresolved": [],
+  "near_miss": "W3107000198"
+ },
+ "CL-unmet-0203": {
+  "type": "abstain",
+  "w": [],
+  "unresolved": [],
+  "near_miss": "W3175075785"
+ },
+ "CL-unmet-0253": {
+  "type": "abstain",
+  "w": [],
+  "unresolved": [],
+  "near_miss": "W4406653391"
+ },
+ "CL-unmet-0289": {
+  "type": "abstain",
+  "w": [],
+  "unresolved": [],
+  "near_miss": "W2963076262"
+ }
+}

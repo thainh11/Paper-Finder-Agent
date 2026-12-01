@@ -1,0 +1,14 @@
+# Python 3.12. Versions used for every reported run (2026-11). System tool: pdftotext (poppler-utils).
+fastapi==0.165.0
+uvicorn==0.54.0
+sse-starlette==3.7.1
+httpx==0.28.1
+requests==2.34.2
+openai==3.59.0
+langchain-core==1.8.5
+langchain-openai==1.8.5
+langgraph==1.2.24
+pydantic==2.14.4
+numpy==2.5.5
+pandas==3.1.1
+pyarrow==26.0.1

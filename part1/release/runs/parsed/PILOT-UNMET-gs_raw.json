@@ -1,0 +1,18 @@
+{
+ "system": "gs",
+ "results": [
+  {
+   "rank": 1,
+   "title": "Low-Precision Accelerators for Efficient Deep Learning Training",
+   "url": "https://theses.hal.science/tel-05452584/",
+   "authors": "SB Ali",
+   "year": 2025,
+   "venue": null,
+   "snippet": "… By varying stochastic rounding parameters and analyzing … Although denormalized values provide reduced precision , they … Round to Nearest minimizes rounding errors by rounding to …"
+  }
+ ],
+ "system_messages": [],
+ "trace": [],
+ "warnings": [],
+ "total_text": null
+}

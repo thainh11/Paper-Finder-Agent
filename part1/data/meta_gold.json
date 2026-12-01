@@ -1,0 +1,486 @@
+{
+ "OWN-META-01": {
+  "spec": "works with >=1 author record of Percy Liang AND >=1 of Tatsunori Hashimoto, publication_year=2023",
+  "pinned": {
+   "percy_liang": [
+    "A5025255782"
+   ],
+   "tatsunori_hashimoto": [
+    "A5015518638"
+   ]
+  },
+  "filter": "authorships.author.id:A5025255782,authorships.author.id:A5015518638,publication_year:2023",
+  "papers": [
+   {
+    "openalex": "W7133220558",
+    "doi": "https://doi.org/10.52202/075280-1308",
+    "arxiv": "https://arxiv.org/abs/2305.14387",
+    "title": "AlpacaFarm: A Simulation Framework for Methods that Learn from Human Feedback",
+    "year": 2023,
+    "venue": "neural information processing systems"
+   },
+   {
+    "openalex": "W4361866126",
+    "doi": "https://doi.org/10.48550/arxiv.2303.17548",
+    "arxiv": "https://arxiv.org/abs/2303.17548",
+    "title": "Whose Opinions Do Language Models Reflect?",
+    "year": 2023,
+    "venue": "International Conference on Machine Learning"
+   },
+   {
+    "openalex": "W4385571645",
+    "doi": "https://doi.org/10.18653/v1/2023.acl-long.687",
+    "arxiv": "https://arxiv.org/abs/2210.15097",
+    "title": "Contrastive Decoding: Open-ended Text Generation as Optimization",
+    "year": 2023,
+    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
+   },
+   {
+    "openalex": "W7113318674",
+    "doi": null,
+    "arxiv": null,
+    "title": "Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models",
+    "year": 2023,
+    "venue": "BOA (University of Milano-Bicocca)"
+   },
+   {
+    "openalex": "W4321854299",
+    "doi": "https://doi.org/10.48550/arxiv.2302.11861",
+    "arxiv": "https://arxiv.org/abs/2302.11861",
+    "title": "Out-of-Domain Robustness via Targeted Augmentations",
+    "year": 2023,
+    "venue": "International Conference on Machine Learning"
+   },
+   {
+    "openalex": "W4319653390",
+    "doi": "https://doi.org/10.48550/arxiv.2302.03068",
+    "arxiv": "https://arxiv.org/abs/2302.03068",
+    "title": "Evaluating Self-Supervised Learning via Risk Decomposition",
+    "year": 2023,
+    "venue": "International Conference on Machine Learning"
+   },
+   {
+    "openalex": "W4365794116",
+    "doi": "https://doi.org/10.2139/ssrn.4404340",
+    "arxiv": "https://arxiv.org/abs/2303.15715",
+    "title": "Foundation Models and Fair Use",
+    "year": 2023,
+    "venue": "SSRN Electronic Journal"
+   }
+  ],
+  "computed_at": "2026-11-23"
+ },
+ "OWN-META-02": {
+  "spec": "works citing both PaSa (arXiv:2501.10120) and LitSearch (arXiv:2407.18940)",
+  "pinned": {
+   "pasa": "W4412945469",
+   "litsearch": "W4404782900"
+  },
+  "filter": "cites:W4412945469,cites:W4404782900",
+  "papers": [
+   {
+    "openalex": "W4416547853",
+    "doi": "https://doi.org/10.18653/2026.emnlp-main.1285",
+    "arxiv": "https://arxiv.org/abs/2507.23276",
+    "title": "How Far Are AI Scientists from Changing the World? A Survey of Autonomous Scientific Discovery",
+    "year": 2026,
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+   },
+   {
+    "openalex": "W7152825326",
+    "doi": "https://doi.org/10.1145/3774904.3792597",
+    "arxiv": "https://arxiv.org/abs/2510.22242",
+    "title": "PaperAsk: A Benchmark for Reliability Evaluation of LLMs in Paper Search and Reading",
+    "year": 2026,
+    "venue": "International World Wide Web Conference (WWW)"
+   },
+   {
+    "openalex": "W7119519340",
+    "doi": "https://doi.org/10.48550/arxiv.2601.03260",
+    "arxiv": "https://arxiv.org/abs/2601.03260",
+    "title": "SciNet: Evaluating AI Agents in Relation-Aware Scientific Literature Retrieval",
+    "year": 2026,
+    "venue": "International Conference on Machine Learning"
+   },
+   {
+    "openalex": "W7161581658",
+    "doi": "https://doi.org/10.1145/3802008",
+    "arxiv": "https://arxiv.org/abs/2603.13774",
+    "title": "AgenticScholar: Agentic Data Management with Pipeline Orchestration for Scholarly Corpora",
+    "year": 2026,
+    "venue": "Proceedings of the ACM on Management of Data"
+   },
+   {
+    "openalex": "W7166807727",
+    "doi": "https://doi.org/10.18653/v1/2026.acl-long.798",
+    "arxiv": "https://arxiv.org/abs/2508.11116",
+    "title": "PaperRegister: Boosting Flexible-grained Paper Search via Hierarchical Register Indexing",
+    "year": 2026,
+    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
+   },
+   {
+    "openalex": "W7161721808",
+    "doi": "https://doi.org/10.48550/arxiv.2605.18661",
+    "arxiv": "https://arxiv.org/abs/2605.18661",
+    "title": "AI for Auto-Research: Roadmap & User Guide",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)"
+   },
+   {
+    "openalex": "W7158365662",
+    "doi": "https://doi.org/10.48550/arxiv.2604.25256",
+    "arxiv": "https://arxiv.org/abs/2604.25256",
+    "title": "AutoResearchBench: Benchmarking AI Agents on Complex Scientific Literature Discovery",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)"
+   },
+   {
+    "openalex": "W4417488777",
+    "doi": "https://doi.org/10.48550/arxiv.2507.15245",
+    "arxiv": "https://arxiv.org/abs/2507.15245",
+    "title": "SPAR: Scholar Paper Retrieval with LLM-based Agents for Enhanced Academic Search",
+    "year": 2025,
+    "venue": "arXiv (Cornell University)"
+   },
+   {
+    "openalex": "W7111277470",
+    "doi": "https://doi.org/10.48550/arxiv.2512.06879",
+    "arxiv": "https://arxiv.org/abs/2512.06879",
+    "title": "WisPaper: Your AI Scholar Search Engine",
+    "year": 2025,
+    "venue": "arXiv (Cornell University)"
+   },
+   {
+    "openalex": "W4416258296",
+    "doi": "https://doi.org/10.48550/arxiv.2509.18661",
+    "arxiv": "https://arxiv.org/abs/2509.18661",
+    "title": "Agentic AutoSurvey: Let LLMs Survey LLMs",
+    "year": 2025,
+    "venue": "Open Conference of AI Agents for Science"
+   },
+   {
+    "openalex": "W4417082655",
+    "doi": "https://doi.org/10.48550/arxiv.2510.20809",
+    "arxiv": "https://arxiv.org/abs/2510.20809",
+    "title": "Real Deep Research for AI, Robotics and Beyond",
+    "year": 2025,
+    "venue": "arXiv (Cornell University)"
+   },
+   {
+    "openalex": "W7126151433",
+    "doi": "https://doi.org/10.48550/arxiv.2601.21654",
+    "arxiv": "https://arxiv.org/abs/2601.21654",
+    "title": "ScholarGym: Benchmarking Large Language Model Capabilities in the Information-Gathering Stage of Deep Research",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)"
+   },
+   {
+    "openalex": "W7162787222",
+    "doi": "https://doi.org/10.48550/arxiv.2605.29234",
+    "arxiv": "https://arxiv.org/abs/2605.29234",
+    "title": "Rethinking Literature Search Evaluation: Deep Research Helps, and Human Citation Lists Are Not a Ground Truth",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)"
+   },
+   {
+    "openalex": "W7204275524",
+    "doi": "https://doi.org/10.48550/arxiv.2608.24809",
+    "arxiv": "https://arxiv.org/abs/2608.24809",
+    "title": "Structurally-bounded Agentic Graph Exploration for Evidence-Grounded Scholarly DeepSearch",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)"
+   },
+   {
+    "openalex": "W7216217917",
+    "doi": "https://doi.org/10.48550/arxiv.2610.02202",
+    "arxiv": "https://arxiv.org/abs/2610.02202",
+    "title": "ScholarCatalyst: A Benchmark for Retrieving Papers That Inspire New Research",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)"
+   },
+   {
+    "openalex": "W7203710409",
+    "doi": "https://doi.org/10.48550/arxiv.2608.15624",
+    "arxiv": "https://arxiv.org/abs/2608.15624",
+    "title": "Can Retrievers Find the Same Paper from Different Aspects? A Multi-Aspect Full-Paper Scientific Retrieval Benchmark",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)"
+   },
+   {
+    "openalex": "W7215027815",
+    "doi": "https://doi.org/10.48550/arxiv.2609.38670",
+    "arxiv": "https://arxiv.org/abs/2609.38670",
+    "title": "Where Scientific Search Agents Fail: Decision-Checkpoint Auditing of Exposure and Inspection Attempts",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)"
+   },
+   {
+    "openalex": "W7221755834",
+    "doi": "https://doi.org/10.48550/arxiv.2610.14393",
+    "arxiv": "https://arxiv.org/abs/2610.14393",
+    "title": "SciCurateBench: Curating Experimental Data from Heterogeneous Scientific Literature with Verbal-Action Agents",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)"
+   },
+   {
+    "openalex": "W7222969410",
+    "doi": "https://doi.org/10.48550/arxiv.2610.23299",
+    "arxiv": "https://arxiv.org/abs/2610.23299",
+    "title": "Optimist Deep Research: An Iterative, State-Centric Agent for Autonomous Literature Research",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)"
+   },
+   {
+    "openalex": "W7223140815",
+    "doi": "https://doi.org/10.48550/arxiv.2610.28085",
+    "arxiv": "https://arxiv.org/abs/2610.28085",
+    "title": "InsightRAG: Aggregating Distributed Scholarly Judgments for Scientific Survey Generation",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)"
+   },
+   {
+    "openalex": "W7223417879",
+    "doi": "https://doi.org/10.48550/arxiv.2610.28658",
+    "arxiv": "https://arxiv.org/abs/2610.28658",
+    "title": "CompLit: Scientific Literature Search Benchmarks Must Cover Implicit, Cumulative, and Unmet Needs",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)"
+   },
+   {
+    "openalex": "W7237271079",
+    "doi": "https://doi.org/10.48550/arxiv.2611.25845",
+    "arxiv": "https://arxiv.org/abs/2611.25845",
+    "title": "LINEAGE: A Benchmark for Empirical Lineage Retrieval in AI Scientific Literature",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)"
+   }
+  ],
+  "computed_at": "2026-11-23"
+ },
+ "OWN-META-03": {
+  "spec": "works by Danqi Chen (Princeton author record), publication_year=2024, deduplicated by title",
+  "pinned": {
+   "danqi_chen": [
+    "A5051064208"
+   ]
+  },
+  "filter": "authorships.author.id:A5051064208,publication_year:2024",
+  "excluded_misattributions": [
+   "clinical value of metagenomic sequencing"
+  ],
+  "papers": [
+   {
+    "openalex": "W4415795501",
+    "doi": "https://doi.org/10.52202/079017-3946",
+    "arxiv": "https://arxiv.org/abs/2405.14734",
+    "title": "SimPO: Simple Preference Optimization with a Reference-Free Reward",
+    "year": 2024,
+    "venue": "neural information processing systems"
+   },
+   {
+    "openalex": "W4391670794",
+    "doi": "https://doi.org/10.48550/arxiv.2402.04333",
+    "arxiv": "https://arxiv.org/abs/2402.04333",
+    "title": "LESS: Selecting Influential Data for Targeted Instruction Tuning",
+    "year": 2024,
+    "venue": "International Conference on Machine Learning"
+   },
+   {
+    "openalex": "W4387985331",
+    "doi": "https://doi.org/10.48550/arxiv.2310.16789",
+    "arxiv": "https://arxiv.org/abs/2310.16789",
+    "title": "Detecting Pretraining Data from Large Language Models",
+    "year": 2024,
+    "venue": "International Conference on Learning Representations"
+   },
+   {
+    "openalex": "W4415795850",
+    "doi": "https://doi.org/10.52202/079017-3609",
+    "arxiv": "https://arxiv.org/abs/2406.18521",
+    "title": "CharXiv: Charting Gaps in Realistic Chart Understanding in Multimodal LLMs",
+    "year": 2024,
+    "venue": "neural information processing systems"
+   },
+   {
+    "openalex": "W4387595881",
+    "doi": "https://doi.org/10.48550/arxiv.2310.06987",
+    "arxiv": "https://arxiv.org/abs/2310.06987",
+    "title": "Catastrophic Jailbreak of Open-source LLMs via Exploiting Generation",
+    "year": 2024,
+    "venue": "International Conference on Learning Representations"
+   },
+   {
+    "openalex": "W4387561365",
+    "doi": "https://doi.org/10.48550/arxiv.2310.06694",
+    "arxiv": "https://arxiv.org/abs/2310.06694",
+    "title": "Sheared LLaMA: Accelerating Language Model Pre-training via Structured Pruning",
+    "year": 2024,
+    "venue": "International Conference on Learning Representations"
+   },
+   {
+    "openalex": "W4387596586",
+    "doi": "https://doi.org/10.48550/arxiv.2310.07641",
+    "arxiv": "https://arxiv.org/abs/2310.07641",
+    "title": "Evaluating Large Language Models at Evaluating Instruction Following",
+    "year": 2024,
+    "venue": "International Conference on Learning Representations"
+   },
+   {
+    "openalex": "W4391899422",
+    "doi": "https://doi.org/10.48550/arxiv.2402.09739",
+    "arxiv": "https://arxiv.org/abs/2402.09739",
+    "title": "QuRating: Selecting High-Quality Data for Training Language Models",
+    "year": 2024,
+    "venue": "International Conference on Machine Learning"
+   },
+   {
+    "openalex": "W4404782900",
+    "doi": "https://doi.org/10.18653/v1/2024.emnlp-main.840",
+    "arxiv": "https://arxiv.org/abs/2407.18940",
+    "title": "LitSearch: A Retrieval Benchmark for Scientific Literature Search",
+    "year": 2024,
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+   },
+   {
+    "openalex": "W4402671910",
+    "doi": "https://doi.org/10.18653/v1/2024.acl-long.142",
+    "arxiv": "https://arxiv.org/abs/2402.16617",
+    "title": "Long-Context Language Modeling with Parallel Context Encoding",
+    "year": 2024,
+    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
+   },
+   {
+    "openalex": "W4415798729",
+    "doi": "https://doi.org/10.52202/079017-0587",
+    "arxiv": "https://arxiv.org/abs/2406.16778",
+    "title": "Finding Transformer Circuits With Edge Pruning",
+    "year": 2024,
+    "venue": "neural information processing systems"
+   },
+   {
+    "openalex": "W4392011902",
+    "doi": "https://doi.org/10.48550/arxiv.2402.11111",
+    "arxiv": "https://arxiv.org/abs/2402.11111",
+    "title": "Language Models as Science Tutors",
+    "year": 2024,
+    "venue": "International Conference on Machine Learning"
+   },
+   {
+    "openalex": "W4404142094",
+    "doi": "https://doi.org/10.1021/acs.estlett.4c00665",
+    "arxiv": null,
+    "title": "Enabling GPTs for Expert-Level Environmental Engineering Question Answering",
+    "year": 2024,
+    "venue": "Environmental Science & Technology Letters"
+   },
+   {
+    "openalex": "W7126136362",
+    "doi": null,
+    "arxiv": null,
+    "title": "Foundational Challenges in Assuring Alignment and Safety of Large Language Models",
+    "year": 2024,
+    "venue": "Newcastle University ePrints (Newcastle Univesity)"
+   },
+   {
+    "openalex": "W4389471391",
+    "doi": "https://doi.org/10.48550/arxiv.2312.03656",
+    "arxiv": "https://arxiv.org/abs/2312.03656",
+    "title": "Interpretability Illusions in the Generalization of Simplified Models",
+    "year": 2024,
+    "venue": "International Conference on Machine Learning"
+   },
+   {
+    "openalex": "W4402671045",
+    "doi": "https://doi.org/10.18653/v1/2024.acl-long.774",
+    "arxiv": "https://arxiv.org/abs/2403.03942",
+    "title": "The Heuristic Core: Understanding Subnetwork Generalization in Pretrained Language Models",
+    "year": 2024,
+    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
+   },
+   {
+    "openalex": "W4392538944",
+    "doi": "https://doi.org/10.48550/arxiv.2403.03187",
+    "arxiv": "https://arxiv.org/abs/2403.03187",
+    "title": "Reliable, Adaptable, and Attributable Language Models with Retrieval",
+    "year": 2024,
+    "venue": "arXiv (Cornell University)"
+   },
+   {
+    "openalex": "W4396746182",
+    "doi": "https://doi.org/10.48550/arxiv.2405.03133",
+    "arxiv": "https://arxiv.org/abs/2405.03133",
+    "title": "Lory: Fully Differentiable Mixture-of-Experts for Autoregressive Language Model Pre-training",
+    "year": 2024,
+    "venue": "arXiv (Cornell University)"
+   },
+   {
+    "openalex": "W4399251802",
+    "doi": "https://doi.org/10.48550/arxiv.2405.19524",
+    "arxiv": "https://arxiv.org/abs/2405.19524",
+    "title": "AI Risk Management Should Incorporate Both Safety and Security",
+    "year": 2024,
+    "venue": "arXiv (Cornell University)"
+   },
+   {
+    "openalex": "W4392120419",
+    "doi": "https://doi.org/10.48550/arxiv.2402.14073",
+    "arxiv": "https://arxiv.org/abs/2402.14073",
+    "title": "Improving Language Understanding from Screenshots",
+    "year": 2024,
+    "venue": "arXiv (Cornell University)"
+   }
+  ],
+  "computed_at": "2026-11-23"
+ },
+ "OWN-META-04": {
+  "spec": "works in Nature Machine Intelligence (ISSN 2522-5839), publication_year=2025, >=1 author affiliated with ETH Zurich (ROR 05a28rw58); research articles only",
+  "pinned": {
+   "source": "S2912241403",
+   "institution": "I35440088"
+  },
+  "filter": "primary_location.source.id:S2912241403,publication_year:2025,authorships.institutions.lineage:I35440088,type:article",
+  "papers": [
+   {
+    "openalex": "W4406401114",
+    "doi": "https://doi.org/10.1038/s42256-024-00964-x",
+    "arxiv": "https://arxiv.org/abs/2404.11341",
+    "title": "Causal chambers as a real-world physical testbed for AI methodology",
+    "year": 2025,
+    "venue": "Nature Machine Intelligence"
+   },
+   {
+    "openalex": "W4415384230",
+    "doi": "https://doi.org/10.1038/s42256-025-01124-5",
+    "arxiv": null,
+    "title": "Resolving data bias improves generalization in binding affinity prediction",
+    "year": 2025,
+    "venue": "Nature Machine Intelligence"
+   },
+   {
+    "openalex": "W4411668692",
+    "doi": "https://doi.org/10.1038/s42256-025-01054-2",
+    "arxiv": null,
+    "title": "Model-based reinforcement learning for ultrasound-driven autonomous microrobots",
+    "year": 2025,
+    "venue": "Nature Machine Intelligence"
+   },
+   {
+    "openalex": "W4412929290",
+    "doi": "https://doi.org/10.1038/s42256-025-01074-y",
+    "arxiv": null,
+    "title": "Histopathology-based protein multiplex generation using deep learning",
+    "year": 2025,
+    "venue": "Nature Machine Intelligence"
+   },
+   {
+    "openalex": "W4417152278",
+    "doi": "https://doi.org/10.1038/s42256-025-01149-w",
+    "arxiv": null,
+    "title": "Actor–critic networks with analogue memristors mimicking reward-based learning",
+    "year": 2025,
+    "venue": "Nature Machine Intelligence"
+   }
+  ],
+  "computed_at": "2026-11-23"
+ }
+}

@@ -1,0 +1,18 @@
+@page { size: A4; margin: 15mm 16mm; }
+body { font: 9.6pt/1.32 "Times New Roman", "Liberation Serif", serif; color: #111; max-width: none; margin: 0; }
+h1 { font-size: 14pt; margin: 0 0 4pt; }
+h2 { font-size: 11.5pt; margin: 9pt 0 3pt; }
+h3 { font-size: 10.2pt; margin: 6pt 0 2pt; }
+p { margin: 3pt 0; text-align: justify; }
+ul, ol { margin: 2pt 0 3pt; padding-left: 15pt; }
+li { margin: 0.6pt 0; }
+li > ul { margin: 0; }
+table { border-collapse: collapse; margin: 4pt auto; font-size: 8.3pt; line-height: 1.2; break-inside: avoid; }
+th, td { border-top: 0.5pt solid #999; border-bottom: 0.5pt solid #999; padding: 1.5pt 4pt; text-align: left; vertical-align: top; }
+th { background: #f0f0f0; }
+code { font-size: 8.4pt; font-family: "DejaVu Sans Mono", monospace; }
+pre.mermaid { text-align: center; margin: 4pt 0; background: none; }
+figure { margin: 5pt auto; text-align: center; }
+figure img { max-width: 80%; border: 0.5pt solid #ccc; }
+figcaption { font-size: 8.4pt; font-style: italic; margin-top: 2pt; }
+h2#references + ul { font-size: 8.4pt; line-height: 1.25; }

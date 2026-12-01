@@ -1,0 +1,247 @@
+{
+  "run_id": "R1-OWN-HARD-04-asta_diligent",
+  "condition": "asta_diligent",
+  "query_text": "Open-weight language models with more than 100 billion parameters whose pretraining data composition is publicly documented",
+  "started_at": "2026-11-25T10:00:03.681Z",
+  "latency_s": 297,
+  "system_reported_s": 215,
+  "account": "asta-signed-in",
+  "share_url": "https://asta.allen.ai/chat/00000000-0000-4000-8000-309d26b5bd15",
+  "raw_capture": [
+    "runs/raw/R1-OWN-HARD-04-asta_diligent.html"
+  ],
+  "system_messages": [
+    "An exhaustive search found 5 perfectly relevant papers on open-weight language models with more than 100 billion parameters and publicly documented pretraining data. Key examples include:",
+    "Several other papers are highly relevant but may not meet all criteria fully. If you need a comprehensive literature review or deeper analysis, switch to Deep search."
+  ],
+  "trace": [
+    "Running a deep search",
+    "Running similarity-based search",
+    "Expanding search criteria for \"open-weight language models with more than 100 billion parameters whose pretraining data composition is publicly documented\"",
+    "Searching using expanded criteria",
+    "Searching by keyword",
+    "Searching Semantic Scholar for \"open weight language models 100 billion parameters publicly documented pretraining data composition\"",
+    "Asking an LLM for suggested papers",
+    "Received 5 suggestions",
+    "Verifying the existence of 5 LLM suggested papers on Semantic Scholar",
+    "Following citations that were mentioned in relevant passages",
+    "Assessing relevance of snippets and documents",
+    "Found 8 relevant papers.",
+    "Found 1 perfectly relevant papers.",
+    "Running similarity-based search",
+    "Expanding search criteria for \"open-weight language models with more than 100 billion parameters whose pretraining data composition is publicly documented\"",
+    "Searching using expanded criteria",
+    "Following citations that were mentioned in relevant passages",
+    "Looking at papers that were cited by relevant papers",
+    "Looking at papers that cite promising papers",
+    "Assessing relevance of snippets and documents",
+    "Found 7 relevant papers.",
+    "Found 5 perfectly relevant papers.",
+    "Sorting and ranking papers",
+    "Finalizing search stage"
+  ],
+  "clarification_reply": null,
+  "results": [
+    {
+      "rank": 1,
+      "title": "BLOOM: A 176B-Parameter Open-Access Multilingual Language Model",
+      "url": "https://api.semanticscholar.org/CorpusId:253420279",
+      "authors": "Teven Le Scao, Angela Fan, Christopher Akiki, +96 authors, Peter Henderson",
+      "year": 2022,
+      "venue": "arXiv.org",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Releases an open-access 176B model and documents the ROOTS training corpus composition across many languages and sources."
+    },
+    {
+      "rank": 2,
+      "title": "The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only",
+      "url": "https://api.semanticscholar.org/CorpusId:259063761",
+      "authors": "Guilherme Penedo, Quentin Malartic, Daniel Hesslow, +5 authors, Julien Launay",
+      "year": 2023,
+      "venue": "arXiv.org",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Releases open-weight Falcon-related models and a public web-only pretraining dataset, while explicitly discussing 175B-parameter scaling and dataset composition."
+    },
+    {
+      "rank": 3,
+      "title": "The BigScience ROOTS Corpus: A 1.6TB Composite Multilingual Dataset",
+      "url": "https://api.semanticscholar.org/CorpusId:257378329",
+      "authors": "Hugo Laurençon, Lucile Saulnier, Thomas Wang, +50 authors, Yacine Jernite",
+      "year": 2023,
+      "venue": "Neural Information Processing Systems",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Documents the ROOTS pretraining corpus for BLOOM, an open-access 176B-parameter language model, and details the corpus creation and curation process."
+    },
+    {
+      "rank": 4,
+      "title": "Decoding the Diversity: A Review of the Indic AI Research Landscape",
+      "url": "https://api.semanticscholar.org/CorpusId:270521667",
+      "authors": "KJ Sankalp, Vinija Jain, S. Bhaduri, +1 authors, Aman Chadha",
+      "year": 2024,
+      "venue": "arXiv.org",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Uses BLOOM as a 176B open-access model and describes its ROOTS pretraining corpus composition in detail."
+    },
+    {
+      "rank": 5,
+      "title": "From Test-Taking to Test-Making: Examining LLM Authoring of Commonsense Assessment Items",
+      "url": "https://api.semanticscholar.org/CorpusId:273501773",
+      "authors": "Melissa Roemmele, Andrew S. Gordon",
+      "year": 2024,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "system_relevance": "Perfectly Relevant",
+      "system_explanation": "Uses multiple open-source LLMs, including BLOOM-176B, and describes their pretraining data sources and composition."
+    },
+    {
+      "rank": 6,
+      "title": "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
+      "url": "https://api.semanticscholar.org/CorpusId:270711474",
+      "authors": "Guilherme Penedo, Hynek Kydlícek, Loubna Ben Allal, +4 authors, Thomas Wolf",
+      "year": 2024,
+      "venue": "Neural Information Processing Systems",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 7,
+      "title": "Foundation models in robotics: Applications, challenges, and the future",
+      "url": "https://api.semanticscholar.org/CorpusId:266191787",
+      "authors": "R. Firoozi, Johnathan Tucker, Stephen Tian, +11 authors, Mac Schwager",
+      "year": 2023,
+      "venue": "Int. J. Robotics Res.",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 8,
+      "title": "What Language Model to Train if You Have One Million GPU Hours?",
+      "url": "https://api.semanticscholar.org/CorpusId:247625205",
+      "authors": "Teven Le Scao, Thomas Wang, Daniel Hesslow, +15 authors, Iz Beltagy",
+      "year": 2022,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 9,
+      "title": "A Survey of Large Language Models for European Languages",
+      "url": "https://api.semanticscholar.org/CorpusId:271963268",
+      "authors": "Wazir Ali, Sampo Pyysalo",
+      "year": 2024,
+      "venue": "arXiv.org",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 10,
+      "title": "Parameter-efficient fine-tuning of large language models using semantic knowledge tuning",
+      "url": "https://api.semanticscholar.org/CorpusId:273323811",
+      "authors": "Nusrat Jahan Prottasha, Asif Mahmud, Md. Shohanur Islam Sobuj, +3 authors, O. Garibay",
+      "year": 2024,
+      "venue": "Scientific Reports",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 11,
+      "title": "YAYI 2: Multilingual Open-Source Large Language Models",
+      "url": "https://api.semanticscholar.org/CorpusId:266521536",
+      "authors": "Yin Luo, Qing-Chao Kong, Nan Xu, +49 authors, D. Zeng",
+      "year": 2023,
+      "venue": "arXiv.org",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 12,
+      "title": "Approximating Language Model Training Data from Weights",
+      "url": "https://api.semanticscholar.org/CorpusId:279447721",
+      "authors": "J. X. Morris, J. Yin, Woojeong Kim, +1 authors, Alexander M. Rush",
+      "year": 2025,
+      "venue": "arXiv.org",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 13,
+      "title": "Augmented Large Language Models with Parametric Knowledge Guiding",
+      "url": "https://api.semanticscholar.org/CorpusId:258556855",
+      "authors": "Ziyang Luo, Can Xu, Pu Zhao, +4 authors, Daxin Jiang",
+      "year": 2023,
+      "venue": "arXiv.org",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 14,
+      "title": "Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling",
+      "url": "https://api.semanticscholar.org/CorpusId:257921893",
+      "authors": "Stella Biderman, Hailey Schoelkopf, Quentin Anthony, +9 authors, Oskar van der Wal",
+      "year": 2023,
+      "venue": "International Conference on Machine Learning",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Releases open-access model weights and detailed public training data/dataloader reconstruction, but the largest model is only 12B parameters."
+    },
+    {
+      "rank": 15,
+      "title": "PaLM: Scaling Language Modeling with Pathways",
+      "url": "https://api.semanticscholar.org/CorpusId:247951931",
+      "authors": "Aakanksha Chowdhery, Sharan Narang, J. Devlin, +63 authors, Noah Fiedel",
+      "year": 2022,
+      "venue": "Journal of machine learning research",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Uses a 540B dense language model and gives a detailed breakdown of the 780B-token pretraining mix across webpages, books, Wikipedia, news, code, and social media."
+    },
+    {
+      "rank": 16,
+      "title": "Skywork: A More Open Bilingual Foundation Model",
+      "url": "https://api.semanticscholar.org/CorpusId:264802115",
+      "authors": "Tian-Wen Wei, Liang Zhao, Li-Chang Zhang, +26 authors, Yahui Zhou",
+      "year": 2023,
+      "venue": "arXiv.org",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Releases Skywork-13B as an open model and documents training data composition in detail; the model is 13B, not over 100B."
+    },
+    {
+      "rank": 17,
+      "title": "The Llama 3 Herd of Models",
+      "url": "https://api.semanticscholar.org/CorpusId:271571434",
+      "authors": "Aaron Grattafiori, Abhimanyu Dubey, Abhinav Jauhri, +96 authors, Ju-Qing Jia",
+      "year": 2024,
+      "venue": null,
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 18,
+      "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+      "url": "https://api.semanticscholar.org/CorpusId:269613809",
+      "authors": "Zhihong Shao, Damai Dai, Daya Guo, +1 authors, Huajian Xin",
+      "year": 2024,
+      "venue": "arXiv.org",
+      "system_relevance": null,
+      "system_explanation": null
+    },
+    {
+      "rank": 19,
+      "title": "Impact of Pretraining Term Frequencies on Few-Shot Numerical Reasoning",
+      "url": "https://api.semanticscholar.org/CorpusId:256631096",
+      "authors": "Yasaman Razeghi, IV RobertL.Logan, Matt Gardner, Sameer Singh",
+      "year": 2022,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Uses publicly available models with released pretraining corpora, and analyzes how pretraining term frequencies affect few-shot numerical reasoning."
+    },
+    {
+      "rank": 20,
+      "title": "OpenCoder: The Open Cookbook for Top-Tier Code Large Language Models",
+      "url": "https://api.semanticscholar.org/CorpusId:273877989",
+      "authors": "Siming Huang, Tian-Hao Cheng, Jason Klein Liu, +22 authors, Zi-Li Wang",
+      "year": 2024,
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Releases model weights and detailed training data/pipeline for OpenCoder, including the RefineCode pretraining corpus; no explicit >100B parameter model size is stated."
+    }
+  ],
+  "notes": "Same thread as asta_fast. Follow-up verbatim. UI ran a deep search; the Deep search toggle was not clicked. Page says Researched for 3m 35s (system_reported_s=215) and lists 146 papers. At about 200s the steps were still assessing; the exhaustive summary and View 146 Papers were present at 297s, so latency_s is that first observation. HTML has the 146-paper list expanded. Both turns are in the page; the record is the last turn."
+}

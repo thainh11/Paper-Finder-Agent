@@ -1,0 +1,226 @@
+{
+  "run_id": "R1-OWN-HARD-03-scholar_labs",
+  "condition": "scholar_labs",
+  "query_text": "Fairness in recommender systems papers that do not focus on gender or race, for example popularity bias or provider-side fairness",
+  "started_at": "2026-11-25T09:54:17.935Z",
+  "latency_s": 6.479,
+  "system_reported_s": 6.459,
+  "more_results_clicks": 1,
+  "more_results_exhausted": false,
+  "account": "google-signed-in",
+  "share_url": "https://scholar.google.com/scholar_labs/search/session/1031241680807797345?hl=en",
+  "raw_capture": [
+    "runs/raw/R1-OWN-HARD-03-scholar_labs.html"
+  ],
+  "system_messages": [
+    "Found 20 relevant results"
+  ],
+  "trace": [
+    "Analyzing your question",
+    "Looking for results..."
+  ],
+  "clarification_reply": null,
+  "results": [
+    {
+      "rank": 1,
+      "title": "A survey on popularity bias in recommender systems: A. Klimashevskaia et al.",
+      "url": "https://link.springer.com/article/10.1007/s11257-024-09406-0",
+      "authors": "A Klimashevskaia , D Jannach , M Elahi …",
+      "year": 2024,
+      "venue": "User Modeling and User …",
+      "system_relevance": null,
+      "system_explanation": "Reviews existing approaches to detect, quantify, and mitigate popularity bias in recommender systems, which is a non-demographic fairness concern. Examines Stakeholder Value: Discusses how popularity bias can limit the value of recommendations for consumers and providers, touching upon provider-side fairness through the lens of long-tail visibility. Focuses on Fairness: Focuses exclusively on the problem of popularity bias and its relation to fairness, aligning with the request for non-gender/race-focused fairness topics."
+    },
+    {
+      "rank": 2,
+      "title": "A survey on the fairness of recommender systems",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3547333",
+      "authors": "Y Wang , W Ma , M Zhang , Y Liu, S Ma",
+      "year": 2023,
+      "venue": "ACM Transactions on …",
+      "system_relevance": null,
+      "system_explanation": "Reviews over 60 papers on fairness in recommender systems, including a summary of fairness definitions and a taxonomy of fairness methods. Addresses Item and User Fairness: Highlights the two-sided nature of recommender systems, serving both users and items, which necessitates considering user fairness and item fairness. Discusses Long-Tail Items: Explains that a fair recommender system can allocate more exposure to long-tail items, thereby alleviating the Matthew effect, which relates to popularity bias and provider-side fairness."
+    },
+    {
+      "rank": 3,
+      "title": "Fairness and diversity in recommender systems: a survey",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3664928",
+      "authors": "Y Zhao , Y Wang , Y Liu , X Cheng …",
+      "year": 2025,
+      "venue": "ACM Transactions on …",
+      "system_relevance": null,
+      "system_explanation": "Explores item-level fairness, which specifically addresses popularity bias by ensuring less popular items, often from smaller providers, receive adequate exposure rather than being dominated by highly popular recommendations. Fairness and Diversity: Discusses item-level fairness by clarifying that increasing aggregate diversity naturally improves exposure fairness, forcing systems to recommend unpopular items that contribute to overall system diversity. Broad Fairness View: Notes that fairness research extends beyond sensitive features like gender or race, encompassing a more comprehensive view of disparities, including those related to item popularity and provider fairness."
+    },
+    {
+      "rank": 4,
+      "title": "Cpfair: Personalized consumer and producer fairness re-ranking for recommender systems",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3477495.3531959",
+      "authors": "M Naghiaei , HA Rahmani , Y Deldjoo",
+      "year": 2022,
+      "venue": "Proceedings of the 45th …",
+      "system_relevance": null,
+      "system_explanation": "Presents an optimization-based re-ranking method that combines fairness considerations for both the consumer and the producer side within a unified objective framework. Improves Multi-Sided Fairness: Demonstrates that the proposed approach improves both consumer and producer fairness without negatively impacting the overall quality of recommendations. Addresses Popularity Bias: Focuses on minimizing disparate exposure bias for producers, specifically by dividing items into short-head and long-tail categories based on popularity scores."
+    },
+    {
+      "rank": 5,
+      "title": "Popularity-opportunity bias in collaborative filtering",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3437963.3441820",
+      "authors": "Z Zhu , Y He, X Zhao , Y Zhang , J Wang …",
+      "year": 2021,
+      "venue": "Proceedings of the 14th …",
+      "system_relevance": null,
+      "system_explanation": "Introduces the concept of “popularity-opportunity bias,” which occurs when, even if a user likes both items, the more popular item is more likely to be recommended than the less popular one. Harm to Providers: Investigates how this type of bias is harmful, negatively affecting the engagement of both users and item providers, thus addressing provider-side fairness. Empirical and Theoretical Study: Conducts a comprehensive empirical and theoretical study to identify and prove the existence of popularity-opportunity bias in fundamental matrix factorization models."
+    },
+    {
+      "rank": 6,
+      "title": "The connection between popularity bias, calibration, and fairness in recommendation",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3383313.3418487",
+      "authors": "H Abdollahpouri , M Mansoury , R Burke …",
+      "year": 2020,
+      "venue": "Proceedings of the 14th …",
+      "system_relevance": null,
+      "system_explanation": "Explores fairness in recommender systems by focusing on popularity bias and its effect on recommendation quality, specifically miscalibration, for different user groups. Fairness through Miscalibration: Uses miscalibration as a metric to measure how responsive a recommendation algorithm is to users’ true preferences and defines unfairness as delivering different degrees of miscalibration to different users. Disparate Impact of Bias: Demonstrates that different groups of users are affected differently by algorithmic popularity bias based on their interest in popular items, leading to disparate impacts and unfairness across groups."
+    },
+    {
+      "rank": 7,
+      "title": "A personalized framework for consumer and producer group fairness optimization in recommender systems",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3651167",
+      "authors": "HA Rahmani , M Naghiaei , Y Deldjoo",
+      "year": 2024,
+      "venue": "ACM Transactions on …",
+      "system_relevance": null,
+      "system_explanation": "Proposes CP-FairRank, an optimization-based re-ranking algorithm that integrates fairness constraints from both the consumer and producer side in a joint objective framework. Popularity Bias: Demonstrates that the system can jointly increase consumer and producer fairness when producer groups are defined according to their popularity level, addressing popularity bias. Exposure Fairness: Focuses on item exposure fairness, where producers and item providers seek increased visibility, explicitly addressing a non-race or non-gender fairness aspect."
+    },
+    {
+      "rank": 8,
+      "title": "The multisided complexity of fairness in recommender systems",
+      "url": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/21742",
+      "authors": "N Sonboli , R Burke , M Ekstrand , R Mehrotra",
+      "year": 2022,
+      "venue": "AI magazine",
+      "system_relevance": null,
+      "system_explanation": "Reviews recent work in multisided fairness in recommendation, discussing core ideas, techniques for measuring and enhancing fairness, and introducing future research directions. Fairness in Personalized Systems: Explains how the intersection of personalization and multisidedness makes fairness manifest itself differently in recommender systems compared to other machine learning settings. Popularity and Feedback Effects: Discusses feedback and popularity effects that can lead to unfair recommendation outcomes, addressing one of the non-gender/race biases mentioned in the research question."
+    },
+    {
+      "rank": 9,
+      "title": "Dynamic feedback loops in recommender systems: Analyzing fairness, popularity bias, and user group disparities",
+      "url": "https://link.springer.com/article/10.1007/s10844-026-01025-y",
+      "authors": "Y Zoralioglu , E Yalcin",
+      "year": 2026,
+      "venue": "Journal of Intelligent Information Systems",
+      "system_relevance": null,
+      "system_explanation": "Examines the interplay between popularity bias, calibration, accuracy, and beyond-accuracy performance within a novel dynamic feedback loop framework. Examines User Disparities: Models iterative interactions between recommendation algorithms and user profiles to analyze measures across user groups with varying preferences on popular items, namely Popular-, Diverse-, and Niche-focused users. Details Feedback Effects: Finds that feedback dynamics progressively disadvantage Niche-focused users over time by causing a deterioration in system alignment, while Popular-focused users remain aligned and Diverse-focused users gradually converge toward popularity-driven patterns."
+    },
+    {
+      "rank": 10,
+      "title": "A graph-based approach for mitigating multi-sided exposure bias in recommender systems",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3470948",
+      "authors": "M Mansoury , H Abdollahpouri , M Pechenizkiy …",
+      "year": 2021,
+      "venue": "ACM Transactions on …",
+      "system_relevance": null,
+      "system_explanation": "Focuses on supplier exposure fairness, which involves ensuring equitable coverage of items across all suppliers in recommendations, a type of provider-side fairness. Mitigating Popularity Bias: Aims to increase aggregate diversity to mitigate popularity bias and improve the coverage of long-tail items in recommendations, addressing non-demographic fairness concerns. Graph-Based Algorithm: Introduces FairMatch, a general graph-based algorithm that acts as a post-processing approach to improve exposure fairness for items and suppliers."
+    },
+    {
+      "rank": 11,
+      "title": "Performative debias with fair-exposure optimization driven by strategic agents in recommender systems",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3637528.3671786",
+      "authors": "Z Xiang, H Zhao, C Zhao, M He, J Fan",
+      "year": 2024,
+      "venue": "Proceedings of the 30th ACM …",
+      "system_relevance": null,
+      "system_explanation": "Develops a re-ranking approach with fair-exposure optimization that targets the producer side of two-sided markets in recommender systems. Popularity Bias Focus: Addresses the issue of popularity bias, which impairs the dynamics of two-sided markets by overshadowing long-tail items, a type of data bias. Dual-Objective Optimization: Presents a dual-objective optimization method employing differentiable ranking operators that simultaneously targets recommendation accuracy and fairness to enhance the visibility of tail items."
+    },
+    {
+      "rank": 12,
+      "title": "Fairness for All: Investigating Harms to Within-Group Individuals in Producer Fairness Re-ranking Optimization--A Reproducibility Study",
+      "url": "https://arxiv.org/abs/2309.09277",
+      "authors": "G Pellegrini , VM Faraco , Y Deldjoo",
+      "year": 2023,
+      "venue": "arXiv preprint arXiv:2309.09277",
+      "system_relevance": null,
+      "system_explanation": "Investigates the harms and consequences of producer-centered fairness re-ranking (PFR) on individuals within a group, focusing on the exposure of less popular items in sub-groups. Addresses Popularity Bias: Addresses biases such as popularity bias, which leads to an uneven distribution of recommendation exposure among producer groups, a focus that does not involve gender or race. Proposes PFR Amendment: Proposes an amendment to the PFR approach that regulates the number of colder items recommended by the system to balance accuracy and producer fairness."
+    },
+    {
+      "rank": 13,
+      "title": "Multisided fairness under limited item availability in recommender systems",
+      "url": "https://www.sciencedirect.com/science/article/pii/S002002552501062X",
+      "authors": "R Shafiloo , M Stratigi , J Peltonen , K Stefanidis",
+      "year": 2025,
+      "venue": "Information Sciences",
+      "system_relevance": null,
+      "system_explanation": "Models fairness across multiple stakeholders, specifically consumers and providers, which aligns with provider-side fairness concerns. Limited Item Allocation: Develops a novel algorithm to address the allocation challenge of limited items while jointly optimizing for fairness and relevance, a non-demographic fairness dimension. Mitigating Popularity Bias: Evaluates the method on real-world datasets, demonstrating its effectiveness in mitigating bias toward highly active users and dominant providers, which relates to popularity bias."
+    },
+    {
+      "rank": 14,
+      "title": "Towards Equitable Multi-Stakeholder Recommendation Systems through Fairness Utility Optimization",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11448164/",
+      "authors": "R Shrivastava , DS Sisodia …",
+      "year": 2025,
+      "venue": "2025 1st International …",
+      "system_relevance": null,
+      "system_explanation": "Addresses the fairness gap between consumer and provider preferences by developing two fairness-based utility functions: Exposure Fairness-based Utility (EFU) and Equitable Fairness-based Access Utility (EAU). Fairness Optimization Framework: Develops a Fairness Utility Optimization-based Recommendation Framework (FUORF) using evolutionary techniques to establish a balanced trade-off among conflicting fairness utilities of the stakeholders. Mitigating Popularity Bias: Mitigates biased recommendations by incorporating fairness-based constraints and specifically aims to avoid popularity bias."
+    },
+    {
+      "rank": 15,
+      "title": "A comparative evaluation of popularity debiasing methods for mitigating feedback loops in recommendation",
+      "url": "http://annalsofappliedsciences.com/index.php/aas/article/view/50",
+      "authors": "H Fu , R Tang",
+      "year": 2026,
+      "venue": "Annals of Applied Sciences",
+      "system_relevance": null,
+      "system_explanation": "Focuses on the issue of popularity bias in recommender systems, where items that receive more exposure accumulate more interactions, leading to reduced visibility for long-tail items. Compares Debiasing Methods: Compares eight representative configurations of debiasing methods, including reweighting, causal intervention, score regularization, and re-ranking, to assess their trade-offs between accuracy and beyond-accuracy goals such as catalogue coverage and exposure equality. Involves Supplier Fairness: Discusses provider fairness concerns by noting that a marketplace concerned with supplier fairness gains the most from aggressive personalized re-ranking, prioritizing long-tail reach over ranking precision."
+    },
+    {
+      "rank": 16,
+      "title": "Permutation-Aware Exposure Fairness Via Bi-Level Optimization for Provider in Recommender Systems",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11792961/",
+      "authors": "J Li, Z Cheng, R Hong , M Wang",
+      "year": 2026,
+      "venue": "IEEE Transactions on …",
+      "system_relevance": null,
+      "system_explanation": "Focuses on provider exposure fairness, aiming to ensure equitable exposure for item providers to foster long-term sustainability in recommender systems. PAEF Approach: Proposes a novel approach called Permutation-aware Exposure Fairness (PAEF) that enhances provider exposure fairness while maintaining recommendation accuracy. Bi-Level Optimization: Introduces a bi-level optimization strategy inspired by the Stackelberg game to jointly optimize recommendation accuracy and provider exposure fairness."
+    },
+    {
+      "rank": 17,
+      "title": "A two-stage calibration approach for mitigating bias and fairness in recommender systems",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3605098.3636092",
+      "authors": "R Souza , M Manzato",
+      "year": 2024,
+      "venue": "Proceedings of the 39th ACM/SIGAPP …",
+      "system_relevance": null,
+      "system_explanation": "Proposes a system calibration approach based on users' preferences for different levels of item popularity and genres to address popularity bias and unfairness. Post-Processing Mitigation: Evaluates a post-processing calibration stage, which can be combined with various recommendation models, to improve fairness and reduce popularity bias. Reduced Popularity Bias: Reports that the proposed approach reduced popularity bias and improved fairness, demonstrating an effective technique for non-demographic fairness concerns in recommendation."
+    },
+    {
+      "rank": 18,
+      "title": "Promoting two-sided fairness with adaptive weights for providers and customers in recommendation",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3640457.3688169",
+      "authors": "L Xu , Z Lin , J Wang , S Chen, WX Zhao …",
+      "year": 2024,
+      "venue": "Proceedings of the 18th …",
+      "system_relevance": null,
+      "system_explanation": "Proposes a training framework, Adaptive Weighting Towards Two-Sided Fairness-Aware Recommendation (Ada2Fair), to extend the accuracy-focused objective to a controllable preference learning loss. Two-Sided Fairness: Focuses on two-sided fairness in recommender systems, specifically addressing provider-side fairness (allocating fair exposure to providers) and customer-side fairness (reducing performance discrepancy among user groups). Addressing Niche Providers: Aims to boost the utility of niche providers and inactive customers, tackling issues like unpopular providers obtaining lower exposure and inactive customers receiving worse service, which relate to popularity bias and provider-side concerns."
+    },
+    {
+      "rank": 19,
+      "title": "Fairsort: Learning to fair rank for personalized recommendations in two-sided platforms",
+      "url": "https://ieeexplore.ieee.org/abstract/document/10772283/",
+      "authors": "G Wu, Z Feng , S Chen , H Wu , X Xue …",
+      "year": 2024,
+      "venue": "… on Knowledge and …",
+      "system_relevance": null,
+      "system_explanation": "Proposes a re-ranking model, FairSort, to achieve a trade-off solution among user-side fairness, provider-side fairness, and personalized recommendations utility, addressing two-sided fairness. Novel Re-ranking Perspective: Adopts a novel perspective by treating each recommendation list as a runway to achieve re-ranking for both-side fairness, moving away from the traditional knapsack problem formulation. Minimum Utility Guarantee: Guarantees a Minimum Utility Guarantee for personalized recommendations by designing a Binary Search approach, which provides more reliable recommendations than conventional greedy strategies."
+    },
+    {
+      "rank": 20,
+      "title": "Balanced quality score: Measuring popularity debiasing in recommendation",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3650043",
+      "authors": "E Coppolillo , M Minici , E Ritacco , L Caroprese …",
+      "year": 2024,
+      "venue": "ACM Transactions on …",
+      "system_relevance": null,
+      "system_explanation": "Addresses the issue of popularity bias in recommender systems, where popular items are disproportionately recommended at the expense of niche items. Balanced Quality Score (BQS): Introduces the Balanced Quality Score (BQS), a new metric designed to effectively assess debiasing techniques by jointly evaluating improved long-tail item exposure and overall recommendation accuracy. Provider-Side Fairness: Discusses the concept of fairness and equity in item exposure, aiming to provide meaningful parity of opportunity for items and their producers to reach users."
+    }
+  ],
+  "notes": "D11: More results clicked once after the first list. The page then showed Found 20 relevant results. latency_s stops at the first list (6.479s). system_reported_s is the session_data duration (6.459s). The button was still visible after the click; it was not clicked again. No clarification."
+}

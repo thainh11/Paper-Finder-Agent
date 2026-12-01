@@ -1,0 +1,220 @@
+{
+  "run_id": "PILOT-UNMET-asta_fast",
+  "condition": "asta_fast",
+  "query_text": "I'm verifying experiments on how gradient norms behave across different fractional bit widths, and I need the original source on stochastic-rounding quantization in reduced-precision backpropagation. I need the sought paper to show that round-to-nearest methods converge and maintain high accuracy across all batch sizes. My results show gradient norms decreasing as batch size increases across the tested quantization precisions, so I want the study that reports this trend. I'm specifically looking for work whose key finding differs from FP4 All the Way: Fully Quantized Training of LLMs, which uses stochastic rounding in the backward and update passes and round-to-nearest in the forward pass for stability.",
+  "started_at": "2026-11-25T08:37:28.946Z",
+  "latency_s": 62,
+  "account": "asta-signed-in",
+  "share_url": "https://asta.allen.ai/chat/00000000-0000-4000-8000-43a6fd34b9fc",
+  "raw_capture": [
+    "runs/raw/PILOT-UNMET-asta_fast.html"
+  ],
+  "system_messages": [
+    "No paper perfectly matches all your criteria. The foundational source for stochastic rounding in reduced-precision backpropagation is Banner et al. (2018) , which shows stochastic rounding is necessary for convergence, not round-to-nearest. Liu et al. (2025) analyzes batch-size-dependent gradient norm variance, but again, round-to-nearest does not maintain high accuracy across all batch sizes. No study was found that reports round-to-nearest convergence and high accuracy across all batch sizes, with gradient norms decreasing as batch size increases, and is distinct from FP4 All the Way. If you need a more exhaustive or nuanced search, switch to Deep search."
+  ],
+  "trace": [
+    "Analyzing fine-grained user intent",
+    "Interpreted intent: Look for a set of papers",
+    "Running a quick search",
+    "Running keyword and semantic searches",
+    "Following citations that were mentioned in relevant passages",
+    "Reranking candidate documents",
+    "Assessing relevance of retrieved papers",
+    "Sorting and ranking papers",
+    "Finalizing search stage"
+  ],
+  "clarification_reply": null,
+  "results": [
+    {
+      "rank": 1,
+      "title": "Scalable Methods for 8-bit Training of Neural Networks",
+      "url": "https://api.semanticscholar.org/CorpusId:44071489",
+      "authors": "Ron Banner, Itay Hubara, Elad Hoffer, Daniel Soudry",
+      "year": 2018,
+      "venue": "Neural Information Processing Systems",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Somewhat Relevant:Uses 8-bit quantization for weights, activations, and gradients, with stochastic rounding for convergence; this is the original Banner et al. 2018 paper, not FP4 All the Way."
+    },
+    {
+      "rank": 2,
+      "title": "Training with Fewer Bits: Unlocking Edge LLMs Training with Stochastic Rounding",
+      "url": "https://api.semanticscholar.org/CorpusId:282739550",
+      "authors": "Taowen Liu, Marta Andronic, Deniz Gündüz, G. Constantinides",
+      "year": 2025,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Somewhat Relevant:Uses stochastic rounding in low-precision backpropagation and proves batch-size-dependent variance reduction and convergence behavior; it is not the FP4 All the Way paper."
+    },
+    {
+      "rank": 3,
+      "title": "Deep Learning with Limited Numerical Precision",
+      "url": "https://api.semanticscholar.org/CorpusId:2547043",
+      "authors": "Suyog Gupta, Ankur Agrawal, K. Gopalakrishnan, P. Narayanan",
+      "year": 2015,
+      "venue": "International Conference on Machine Learning",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Somewhat Relevant:Uses stochastic rounding for low-precision training and reports little accuracy loss; not about round-to-nearest batch-size behavior or gradient-norm analysis."
+    },
+    {
+      "rank": 4,
+      "title": "Direct Quantized Training of Language Models with Stochastic Rounding",
+      "url": "https://api.semanticscholar.org/CorpusId:274581461",
+      "authors": "Kai-Yan Zhao, Tsuguchika Tabaru, K. Kobayashi, +2 Authors, Y. Tsuruoka",
+      "year": 2024,
+      "venue": "arXiv.org",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Somewhat Relevant:Uses stochastic rounding for direct low-precision training of LLMs and appears to be the original DQT paper, but it does not discuss round-to-nearest convergence or gradient-norm-vs-batch-size analysis."
+    },
+    {
+      "rank": 5,
+      "title": "On the convergence of the gradient descent method with stochastic fixed-point rounding errors under the Polyak–Łojasiewicz inequality",
+      "url": "https://api.semanticscholar.org/CorpusId:256105253",
+      "authors": "Lu Xia, Stefano Massei, M. Hochstenbach",
+      "year": 2023,
+      "venue": "Computational optimization and applications",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Somewhat Relevant:Uses stochastic rounding to study convergence of low-precision gradient descent under fixed-point arithmetic, with experiments comparing rounding strategies; it is not about round-to-nearest success across batch sizes or gradient-norm scaling."
+    },
+    {
+      "rank": 6,
+      "title": "ActNN: Reducing Training Memory Footprint via 2-Bit Activation Compressed Training",
+      "url": "https://api.semanticscholar.org/CorpusId:233444054",
+      "authors": "Jian-Fei Chen, Lian-Min Zheng, Zhe-Wei Yao, +3 Authors, Joseph E. Gonzalez",
+      "year": 2021,
+      "venue": "International Conference on Machine Learning",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Somewhat Relevant:Uses randomly quantized activations for memory-efficient backpropagation and analyzes convergence via gradient variance; it is ActNN, not FP4 All the Way."
+    },
+    {
+      "rank": 7,
+      "title": "Low-Precision Training of Large Language Models: Methods, Challenges, and Opportunities",
+      "url": "https://api.semanticscholar.org/CorpusId:278310867",
+      "authors": "Zhi-Wei Hao, Jian-Yuan Guo, Li Shen, +5 Authors, Da-Cheng Tao",
+      "year": 2025,
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Somewhat Relevant:Uses stochastic rounding in fixed-point training, discusses FP4/FP8 low-precision LLM training, and mentions batch-size scaling; it is a survey, not the original FP4 All the Way paper."
+    },
+    {
+      "rank": 8,
+      "title": "FP4 All the Way: Fully Quantized Training of LLMs",
+      "url": "https://api.semanticscholar.org/CorpusId:278905243",
+      "authors": "Brian Chmiel, Maxim Fishman, Ron Banner, Daniel Soudry",
+      "year": 2025,
+      "venue": "arXiv.org",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Somewhat Relevant:Uses stochastic rounding in backward/update passes and analyzes a gradient-noise threshold for low-precision training; also discusses round-to-nearest in a mixed rounding scheme."
+    },
+    {
+      "rank": 9,
+      "title": "Gradient Decomposition Methods for Training Neural Networks With Non-ideal Synaptic Devices",
+      "url": "https://api.semanticscholar.org/CorpusId:244501326",
+      "authors": "Junyun Zhao, Si-Yuan Huang, Osama Yousuf, +2 Authors, G. Adam",
+      "year": 2021,
+      "venue": "Frontiers in Neuroscience",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Somewhat Relevant:Uses stochastic rounding and compares it with round-to-nearest across batch sizes, showing improved learning-rate windows and near-software accuracy in memristor-based training."
+    },
+    {
+      "rank": 10,
+      "title": "PV-Tuning: Beyond Straight-Through Estimation for Extreme LLM Compression",
+      "url": "https://api.semanticscholar.org/CorpusId:269983422",
+      "authors": "V. Malinovskii, Denis Mazur, Ivan Ilin, +4 Authors, Peter Richtárik",
+      "year": 2024,
+      "venue": "Neural Information Processing Systems",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Somewhat Relevant:Uses stochastic rounding in low-precision training and discusses round-to-nearest updates, but it is about LLM compression fine-tuning rather than the FP4 training paper or batch-size/gradient-norm analysis."
+    },
+    {
+      "rank": 11,
+      "title": "A Statistical Framework for Low-bitwidth Training of Deep Neural Networks",
+      "url": "https://api.semanticscholar.org/CorpusId:225076422",
+      "authors": "Jian-Fei Chen, Yu Gai, Zhe-Wei Yao, +1 Authors, Joseph E. Gonzalez",
+      "year": 2020,
+      "venue": "Neural Information Processing Systems",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Somewhat Relevant:Analyzes low-bitwidth fully quantized training and gradient quantization variance; not focused on round-to-nearest convergence or batch-size gradient-norm trends."
+    },
+    {
+      "rank": 12,
+      "title": "Mixed Precision Training With 8-bit Floating Point",
+      "url": "https://api.semanticscholar.org/CorpusId:168170068",
+      "authors": "Naveen Mellempudi, S. Srinivasan, Dipankar Das, Bharat Kaul",
+      "year": 2019,
+      "venue": "arXiv.org",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Somewhat Relevant:Uses stochastic rounding on activations and gradients for low-precision training, and reports RNE results with strong accuracy on ImageNet, but does not discuss batch-size gradient norms or FP4 LLM training."
+    },
+    {
+      "rank": 13,
+      "title": "Q-GaLore: Quantized GaLore with INT4 Projection and Layer-Adaptive Low-Rank Gradients",
+      "url": "https://api.semanticscholar.org/CorpusId:271097500",
+      "authors": "Zhenyu (Allen) Zhang, A. Jaiswal, Lu Yin, +3 Authors, Zhang-Yang Wang",
+      "year": 2024,
+      "venue": "CPAL",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Somewhat Relevant:Uses stochastic rounding for low-precision weight updates in Q-GaLore; mentions round-to-nearest only as a contrast, with no batch-size gradient-norm analysis."
+    },
+    {
+      "rank": 14,
+      "title": "Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference",
+      "url": "https://api.semanticscholar.org/CorpusId:39867659",
+      "authors": "Benoit Jacob, S. Kligys, Bo Chen, +4 Authors, D. Kalenichenko",
+      "year": 2017,
+      "venue": "2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Somewhat Relevant:Uses quantization-aware training for integer-only inference, but not stochastic-rounding backpropagation or batch-size/gradient-norm analyses; this is the original 2017 paper, not FP4 All the Way."
+    },
+    {
+      "rank": 15,
+      "title": "A Simple and Efficient Stochastic Rounding Method for Training Neural Networks in Low Precision",
+      "url": "https://api.semanticscholar.org/CorpusId:232352310",
+      "authors": "Lu Xia, M. Anthonissen, M. Hochstenbach, B. Koren",
+      "year": 2021,
+      "venue": "arXiv.org",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Somewhat Relevant:Uses stochastic rounding for low-precision neural network training and reports faster convergence and higher accuracy than round-to-nearest, but does not discuss batch-size gradient norms or LLM FP4 training."
+    },
+    {
+      "rank": 16,
+      "title": "Binarized Neural Networks",
+      "url": "https://api.semanticscholar.org/CorpusId:6453539",
+      "authors": "Itay Hubara, Daniel Soudry, Ran El-Yaniv",
+      "year": 2016,
+      "venue": "arXiv.org",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Somewhat Relevant:Uses stochastic binarization with straight-through backpropagation for 1-bit training, but does not study round-to-nearest convergence or batch-size gradient norms."
+    },
+    {
+      "rank": 17,
+      "title": "Revisiting BFloat16 Training",
+      "url": "https://api.semanticscholar.org/CorpusId:222310619",
+      "authors": "Pedram Zamirai, Jian Zhang, Christopher R. Aberger, C. De Sa",
+      "year": 2020,
+      "venue": "arXiv.org",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Somewhat Relevant:Uses stochastic rounding to improve pure 16-bit training accuracy, and discusses nearest-rounding behavior in backpropagation, but does not study batch-size gradient norms or FP4 LLM training."
+    },
+    {
+      "rank": 18,
+      "title": "Hadamard Domain Training with Integers for Class Incremental Quantized Learning",
+      "url": "https://api.semanticscholar.org/CorpusId:263671632",
+      "authors": "Martin Schiemer, Clemens J. S. Schaefer, J. Vap, +3 Authors, Siddharth Joshi",
+      "year": 2023,
+      "venue": "arXiv.org",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Somewhat Relevant:Uses stochastic rounding in integer fully quantized training and reports low accuracy loss with 4-bit matrix multiplications; it is not about batch-size gradient-norm analysis or the FP4 LLM paper."
+    },
+    {
+      "rank": 19,
+      "title": "HLHLp: Quantized Neural Networks Training for Reaching Flat Minima in Loss Surface",
+      "url": "https://api.semanticscholar.org/CorpusId:214138662",
+      "authors": "Sung-Ho Shin, Jinhwan Park, Yoonho Boo, Wonyong Sung",
+      "year": 2020,
+      "venue": "AAAI Conference on Artificial Intelligence",
+      "system_relevance": "Somewhat Relevant",
+      "system_explanation": "Somewhat Relevant:Uses alternating high-low precision training to improve quantized neural network performance and cites stochastic rounding, but does not study round-to-nearest backpropagation or batch-size gradient norms."
+    }
+  ],
+  "notes": "Standard search selected on this new thread (D10). The product line 'Researched for 1m 2s' is 62 seconds and is not the SOP stopwatch: at 98.4s after submit the page was still on 'Finalizing search stage' with no paper headings. The 19-paper list was present on the next read; the exact second it appeared was not captured. latency_s keeps the product figure for this pilot row. Round 1 stores the stopwatch in latency_s. All 19 papers are Somewhat Relevant, including FP4 All the Way at rank 8. Asta's answer says no paper matches every criterion. Credits stayed at 1,000. No clarification question. HTML saved: runs/raw/PILOT-UNMET-asta_fast.html. Scripts, styles, and svg removed."
+}

@@ -1,0 +1,189 @@
+{
+ "system": "gs",
+ "results": [
+  {
+   "rank": 1,
+   "title": "Segment anything",
+   "url": "https://ieeexplore.ieee.org/abstract/document/10378323/",
+   "authors": "A Kirillov , E Mintun , N Ravi , H Mao …",
+   "year": 2023,
+   "venue": "2023 IEEE/CVF …",
+   "snippet": "… the Segment Anything Model (SAM) and corresponding dataset (SA-1B) of 1B masks and 11M images at segment - anything .com … We recommend reading the full paper at: arxiv.org/abs/…"
+  },
+  {
+   "rank": 2,
+   "title": "A comprehensive survey on segment anything model for vision and beyond",
+   "url": "https://arxiv.org/abs/2305.08196",
+   "authors": "C Zhang , L Liu , Y Cui, G Huang , W Lin , Y Yang …",
+   "year": 2023,
+   "venue": "arXiv preprint arXiv …",
+   "snippet": "… As the first to comprehensively review the progress of segmenting anything task for vision and beyond based on the … paper list and a project summary to reflect the dynamic progress of …"
+  },
+  {
+   "rank": 3,
+   "title": "Segment anything: A review",
+   "url": "https://map.researchcommons.org/mjcsc/vol4/iss1/11/",
+   "authors": "F Hazzaa , I Udoidiong…",
+   "year": 2024,
+   "venue": "… Journal of Computer …",
+   "snippet": "… paper , we take a systematic approach to evaluating the capabilities (and prospects) of Segment Anything … By splitting our methodology into sections as they relate to the paper , we aim to …"
+  },
+  {
+   "rank": 4,
+   "title": "Segment anything, from space?",
+   "url": "https://ieeexplore.ieee.org/abstract/document/10483606/",
+   "authors": "S Ren , F Luzi , S Lahrichi , K Kassaw …",
+   "year": 2024,
+   "venue": "2024 IEEE/CVF …",
+   "snippet": "… following papers [40], [30], [59], and [4]. For … In this work, we investigate whether the recentlyproposed Segment Anything Model (SAM) [25] generalizes well to tasks involving overhead …"
+  },
+  {
+   "rank": 5,
+   "title": "Segment anything is not always perfect: An investigation of sam on different real-world applications",
+   "url": "https://link.springer.com/article/10.1007/s11633-023-1385-0",
+   "authors": "W Ji , J Li , Q Bi , T Liu , W Li , L Cheng",
+   "year": 2024,
+   "venue": null,
+   "snippet": "… 1 Results of segment anything model (SAM[2]) on various real… The ground truth is masked with image for reference purpose … The views and conclusions contained in this paper are those …"
+  },
+  {
+   "rank": 6,
+   "title": "Segment anything without supervision",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/fa7f64b45970e6a7f8824781e7e01501-Abstract-Conference.html",
+   "authors": "XD Wang , J Yang , T Darrell",
+   "year": 2024,
+   "venue": "Advances in Neural …",
+   "snippet": "… question addressed in this paper : Can we “ segment anything ” without … the paper fully disclose all the information needed to reproduce the main experimental results of the paper to the …"
+  },
+  {
+   "rank": 7,
+   "title": "Fast segment anything",
+   "url": "https://arxiv.org/abs/2306.12156",
+   "authors": "X Zhao , W Ding , Y An , Y Du , T Yu , M Li, M Tang …",
+   "year": 2023,
+   "venue": "arXiv preprint arXiv …",
+   "snippet": "… cations for the segment anything model, in this paper we design a real-time solution for the segment anything task, FastSAM. We decouple the segment anything task into two sequential …"
+  },
+  {
+   "rank": 8,
+   "title": "Segment anything in high quality",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/5f828e38160f31935cfe9f67503ad17c-Abstract-Conference.html",
+   "authors": "L Ke , M Ye , M Danelljan , YW Tai …",
+   "year": 2023,
+   "venue": "Advances in Neural …",
+   "snippet": "… HQ-SAM is only trained on the introduced detaset of 44k … show the efficacy of HQ-SAM in a suite of 10 diverse segmentation … with the zero-shot evaluation datasets adopted in our paper . …"
+  },
+  {
+   "rank": 9,
+   "title": "An empirical study on the robustness of the segment anything model (sam)",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0031320324004369",
+   "authors": "Y Wang , Y Zhao , L Petzold",
+   "year": 2024,
+   "venue": "Pattern Recognition",
+   "snippet": "… We evaluate the Segment Anything Model within the context of zero-shot learning, examining its … relationships that could have appeared to influence the work reported in this paper . …"
+  },
+  {
+   "rank": 10,
+   "title": "The Segment Anything Model (SAM) for accelerating the smart farming revolution",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2772375523001958",
+   "authors": "A Carraro , M Sozzi , F Marinello",
+   "year": 2023,
+   "venue": "Smart agricultural technology",
+   "snippet": "… the performance of the Segment Anything Model (SAM) for the problem of semantic segmentation of objects in the … Therefore, the problem considered in this paper is creating a binary …"
+  },
+  {
+   "rank": 11,
+   "title": "Stable segment anything model",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/78288ef33b18a351c3cd679dc9a15c8d-Abstract-Conference.html",
+   "authors": "Q Fan , X Tao , L Ke , M Ye , D Zhang…",
+   "year": 2025,
+   "venue": "International …",
+   "snippet": "… paper presents the first comprehensive analysis on SAM’s … We evaluate the segmentation accuracy and stability of the ViT… insert the uniform noise with the noise scale 0.4 into the box …"
+  },
+  {
+   "rank": 12,
+   "title": "Remote SAMsing: From segment anything to segment everything",
+   "url": "https://www.sciencedirect.com/science/article/pii/S1569843226004449",
+   "authors": "OLF de Carvalho , OA de Carvalho Júnior …",
+   "year": 2026,
+   "venue": "International Journal of …",
+   "snippet": "… reconciled into a globally consistent segmentation . This paper presents Remote SAMsing, an … , so the majority of segments retain high quality while achieving near-complete coverage. …"
+  },
+  {
+   "rank": 13,
+   "title": "Segment Anything in Context with Vision Foundation Models: Y. Liu et al.",
+   "url": "https://link.springer.com/article/10.1007/s11263-025-02517-0",
+   "authors": "Y Liu , M Zhu , H Chen , X Wang, B Feng , H Wang…",
+   "year": 2025,
+   "venue": "International Journal of …",
+   "snippet": "… segment anything by using in-context examples without training. Additionally, we design three effective components within the … To fully harness the potential of VFMs and address the …"
+  },
+  {
+   "rank": 14,
+   "title": "Segment Anything Model",
+   "url": "https://books.google.com/books?hl=en&lr=&id=3cG8EQAAQBAJ&oi=fnd&pg=PA27&dq=the+Segment+Anything+paper&ots=l-Zi9AX76F&sig=0Mk_VCj-Ix_4JpL6sbTnrwjlUB4",
+   "authors": "G Zhou, J Feng¹, H Jiang¹, G Zhang…",
+   "year": 2026,
+   "venue": "Advances in Remote …",
+   "snippet": "… This paper introduces an iterative pseudo label generation (IPG) framework for hyperspectral image classification. The proposed approach integrates the Segment Anything Model (SAM…"
+  },
+  {
+   "rank": 15,
+   "title": "Segment anything model for medical image segmentation: Current applications and future directions",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0010482524003226",
+   "authors": "Y Zhang , Z Shen , R Jiao",
+   "year": 2024,
+   "venue": "Computers in Biology and Medicine",
+   "snippet": "… The recent introduction of the Segment Anything Model (SAM… of the prompt-driven paradigm into the domain of image … this paper , we aim to summarize recent efforts to extend the …"
+  },
+  {
+   "rank": 16,
+   "title": "X-sam: From segment anything to any segmentation",
+   "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39822",
+   "authors": "H Wang , L Qiao , Z Jie , Z Huang , C Feng …",
+   "year": 2026,
+   "venue": "Proceedings of the …",
+   "snippet": "… that extends the segmentation paradigm from segment anything to any segmentation . Our … settings described in the corresponding papers and repositories. More implementation …"
+  },
+  {
+   "rank": 17,
+   "title": "Segment anything model for medical image analysis: an experimental study",
+   "url": "https://www.sciencedirect.com/science/article/pii/S1361841523001780",
+   "authors": "MA Mazurowski , H Dong , H Gu , J Yang , N Konz …",
+   "year": 2023,
+   "venue": "Medical Image …",
+   "snippet": "… the new Segment Anything Model for the segmentation of medical images. We reached the … personal relationships that could have appeared to influence the work reported in this paper . …"
+  },
+  {
+   "rank": 18,
+   "title": "Segment anything model can not segment anything: Assessing ai foundation model's generalizability in permafrost mapping",
+   "url": "https://www.mdpi.com/2072-4292/16/5/797",
+   "authors": "W Li , CY Hsu , S Wang , Y Yang , H Lee , A Liljedahl …",
+   "year": 2024,
+   "venue": "Remote Sensing",
+   "snippet": "… , and open-sourceness, in this paper , we select the SAM model to assess its performance in … To emphasize, the instance segmentation pipeline developed in this paper has maximized …"
+  },
+  {
+   "rank": 19,
+   "title": "From sam to cams: Exploring segment anything model for weakly supervised semantic segmentation",
+   "url": "https://ieeexplore.ieee.org/abstract/document/10658447/",
+   "authors": "H Kweon , KJ Yoon",
+   "year": 2024,
+   "venue": "2024 IEEE/CVF Conference on Computer …",
+   "snippet": "… In line with this philosophy, this paper explores the utilization of … the segment -everything at the logit level, we focus on guiding the classifier to learn the concept of segmentation at the …"
+  },
+  {
+   "rank": 20,
+   "title": "Sam-path: A segment anything model for semantic segmentation in digital pathology",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-031-47401-9_16",
+   "authors": "J Zhang , K Ma , S Kapse, J Saltz …",
+   "year": 2023,
+   "venue": "… Conference on Medical …",
+   "snippet": "… task is to predict its corresponding segmentation map y with the same resolution as x. Each … In this paper , we introduced a novel fine-tuning approach using trainable class prompts to …"
+  }
+ ],
+ "system_messages": [],
+ "trace": [],
+ "warnings": [],
+ "total_text": "About 1,270,000 results ( 0.23 sec)"
+}
